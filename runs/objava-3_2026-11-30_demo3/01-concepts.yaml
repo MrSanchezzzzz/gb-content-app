@@ -1,0 +1,87 @@
+brief:
+  product: Hidrolizirani kolagen RunCollg® - GymBeam, okus naranče (500 g)
+  type: story
+  goal: product interest
+  audience: Aktivne žene 25–40 koje paze na prehranu i vole jednostavne jutarnje rutine
+  season: studeni 2026., kraj godine i ulazak u prosinac
+  notes: 'Jutarnja rutina / smoothie s okusom naranče u 4–5 story kadrova, završni kadar sa stickerom
+    (poll ili link na proizvod). Kolagen nema odobrenu zdravstvenu tvrdnju: bez obećanja za kožu, zglobove
+    ili kosu; govori o rutini, okusu i ''uz aktivan život''. Max ~15 riječi po kadru.'
+concepts:
+- id: C1
+  title: Orange morning smoothie
+  angle: lifestyle
+  concept: 'A 5-frame morning story in a bright kitchen: the pouch on the counter in sunlight, a scoop
+    going into a blender with orange slices, the finished orange smoothie next to the pouch, then a poll
+    sticker. Simple, appetising and easy to copy.'
+  highlights:
+    hook_hr: Jutro koje miriše na naranču 🍊
+    key_message_hr: RunCollg® kolagen s okusom naranče lako se uklopi u vašu jutarnju rutinu.
+    product_facts:
+    - fact: Hidrolizirani kolagen RunCollg®
+      source: 'label: assets/products/runcollg-collagen-orange-500g.png + source filename ''hydrolyzed_collagen'''
+    - fact: Okus naranče
+      source: 'label: assets/products/runcollg-collagen-orange-500g.png'
+    - fact: 500 g
+      source: 'label: assets/products/runcollg-collagen-orange-500g.png'
+    visual_idea: Bright home kitchen, morning window light, white counter, fresh orange halves, glass
+      blender, the real pouch cut-out label to camera. Text in dark rounded pills; final frame on solid
+      brand orange with poll sticker area.
+    cta_hr: 'Anketa: smoothie ili voda s kolagenom? · 🛒 Link u bio'
+    why_it_fits: 'Matches the feed''s bright-kitchen product-in-use shots (feed-2.png) and the ''Probajte
+      ga u…'' usage-idea captions; #gbwomen audience.'
+  goal_fit: Showing exactly how to use the product lowers the barrier to buying; the poll and link sticker
+    turn interest into taps.
+  risks: No skin/joint/hair promises and no 'za mladoliku kožu'. No serving size (not verified). Pouch
+    must be the real cut-out; liquids should not cover the label.
+- id: C2
+  title: What's in the pouch?
+  angle: educational
+  concept: 'A short quiz story: ''Što znači hidrolizirani?'' with a quiz sticker, then a plain explanation
+    (protein broken into smaller pieces, dissolves easily in drinks), then the orange flavour and 500
+    g pouch, ending on the link sticker.'
+  highlights:
+    hook_hr: 'Kviz: što znači „hidrolizirani“ kolagen?'
+    key_message_hr: Hidrolizirani kolagen RunCollg® lako se miješa u napitke, s okusom naranče.
+    product_facts:
+    - fact: Hidrolizirani kolagen RunCollg®
+      source: 'label: assets/products/runcollg-collagen-orange-500g.png + source filename ''hydrolyzed_collagen'''
+    - fact: Okus naranče
+      source: 'label: assets/products/runcollg-collagen-orange-500g.png'
+    - fact: 500 g
+      source: 'label: assets/products/runcollg-collagen-orange-500g.png'
+    visual_idea: Clean orange-gradient studio with reflective floor (feed-3.png Manuka style), pouch hero,
+      quiz sticker area, Inter explainer text.
+    cta_hr: Odgovorite u kvizu 👆 · 🛒 Link u bio
+    why_it_fits: Uses the brand's educational, explain-the-ingredient tone (beta glucan post) and the
+      orange studio hero from the feed.
+  goal_fit: Quiz stickers drive taps, but the explainer is more education than purchase intent.
+  risks: '''Dissolves easily'' is an [A] product property; would need checking or softer wording. Any
+    benefit wording risks an unauthorised collagen claim.'
+- id: C3
+  title: Cosy winter morning
+  angle: seasonal
+  concept: 'A cosy December morning: snow light at the window, a warm mug of tea, and an orange smoothie
+    as the ''summer in a glass'' contrast, with the pouch on a wooden table. Frames move from cold outside
+    to bright orange inside.'
+  highlights:
+    hook_hr: Vani prosinac, u čaši ljeto 🍊
+    key_message_hr: Okus naranče za zimska jutra uz aktivan život.
+    product_facts:
+    - fact: Okus naranče
+      source: 'label: assets/products/runcollg-collagen-orange-500g.png'
+    - fact: Hidrolizirani kolagen RunCollg®
+      source: 'label: assets/products/runcollg-collagen-orange-500g.png'
+    - fact: 500 g
+      source: 'label: assets/products/runcollg-collagen-orange-500g.png'
+    visual_idea: Wintry window with soft blue light, warm interior, wooden table, knitted textures, orange
+      accents, pouch label to camera.
+    cta_hr: 'Anketa: ljeto u čaši ili topli čaj? · 🛒 Link u bio'
+    why_it_fits: Seasonal mood like the feed's holiday posts and the 'hladniji mjeseci' captions.
+  goal_fit: Strong mood and seasonality, but a weaker how-to, so less direct path to purchase than C1.
+  risks: Must not imply the smoothie warms or protects in winter. Keep the orange colours from clashing
+    with the packaging orange-red.
+recommendation:
+  pick: C1
+  reason: It shows the product in use exactly like the feed's home-kitchen posts, makes the orange flavour
+    the hero, and has the clearest path from interest to the link sticker without any risky claims.

@@ -1,0 +1,164 @@
+format: post
+concept_id: C1
+variants:
+- id: P1
+  name: Office | gym split
+  idea: 'A true diptych: bright office meeting on the left, moody gym on the right, the can standing on
+    the seam in the middle with an orange ILI badge.'
+  image:
+    prompt: 'Realistic photo diptych split vertically down the middle, left half: bright modern office
+      meeting table with an open laptop, notebook and a coffee cup in cool daylight, right half: industrial
+      gym with dumbbells on a rubber floor in warm evening light, clear empty space at the centre bottom
+      on the seam for a slim drink can, colour palette white, charcoal, warm orange #FF8C32 and muted
+      mauve accents, 35mm photography, shallow depth of field, no people, no text, no logos, no packaging,
+      4:5'
+    negative_prompt: text, letters, logos, labels, product packaging, extra fingers, distorted hands,
+      plastic skin, impossible proportions, airbrushed abs, overly sexualised poses, stock-photo smiles,
+      neon cyberpunk, other brand logos, alcohol, children
+    aspect_ratio: '4:5'
+    product_placement: centre, standing on the seam, 40% canvas height, label facing camera, soft shadow,
+      light from left
+    people: none
+  layout:
+    background_treatment: photo full-bleed, 25% dark gradient on the top third for the headline
+    headline_hr: Sastanak **ili** trening?
+    subline_hr: Kada vama treba više budnosti?
+    spec_list_hr: &id001
+    - 2500 mg BCAA
+    - 400 mg L-karnitina
+    - 180 mg kofeina
+    - 0 šećera
+    - 330 ml
+    badge_hr: ILI
+    fonts: Anton for the headline, Inter 500/600 for subline, specs and legal
+    logo: gymbeam-logo-white.svg, bottom-left, 20%
+    legal_hr: Visok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.
+  caption_hr: 'Sastanak ili trening: kad vama treba energija? ⚡
+
+    MOXY Power+ s okusom šumskog voća ima 180 mg kofeina, 2500 mg BCAA i 400 mg L-karnitina, bez šećera.
+
+    Kofein doprinosi povećanju budnosti, a trenutak birate vi.
+
+    Napišite nam u komentarima: sastanak ili trening? 💬
+
+
+    Visok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.
+
+    '
+  hashtags:
+  - '#gymbeamhr'
+  - '#gbfit'
+  - '#gbig'
+  alt_text_hr: Fotografija podijeljena na dvije polovice, lijevo uredski stol s laptopom, desno teretana
+    s bučicama, a u sredini limenka MOXY Power+ Wild Berries s pitanjem Sastanak ili trening.
+  goal_fit: A binary question with two pictured answers makes commenting a one-word action; the split
+    image explains the question even without reading.
+  self_check:
+    facts_verified: true
+    no_invented_prices_quotes: true
+    claims_compliant: true
+    vi_form_and_diacritics: true
+    prompt_has_no_text_or_logo: true
+- id: P2
+  name: Desk at 17:30
+  idea: 'One scene instead of two: a desk at 17:30 with a packed gym bag by the chair, so the question
+    becomes 9:00 or 18:00.'
+  image:
+    prompt: 'Realistic phone-style photo, eye-level, office desk in late-afternoon golden light at 17:30,
+      closed laptop, packed sports bag and a towel on the chair beside the desk, a wall clock out of focus,
+      clear empty space on the right third of the desk for a slim drink can, colour palette white, charcoal,
+      warm orange #FF8C32 accents, 35mm photography, shallow depth of field, no people, no text, no logos,
+      no packaging, 4:5'
+    negative_prompt: text, letters, logos, labels, product packaging, extra fingers, distorted hands,
+      plastic skin, impossible proportions, airbrushed abs, overly sexualised poses, stock-photo smiles,
+      neon cyberpunk, other brand logos, alcohol, children
+    aspect_ratio: '4:5'
+    product_placement: right third, on the desk, 38% canvas height, label facing camera, light from left
+    people: none
+  layout:
+    background_treatment: photo full-bleed, 30% dark overlay on the left half for text
+    headline_hr: '**9:00** ili **18:00**?'
+    subline_hr: Napišite kada vama treba budnost.
+    spec_list_hr: *id001
+    badge_hr: ''
+    fonts: Anton for the headline, Inter 500/600 for subline, specs and legal
+    logo: gymbeam-logo-white.svg, bottom-left, 20%
+    legal_hr: Visok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.
+  caption_hr: '9:00 ili 18:00: kad vama treba energija? ⏰
+
+    MOXY Power+ s okusom šumskog voća ima 180 mg kofeina, 2500 mg BCAA i 400 mg L-karnitina, bez šećera.
+
+    Kofein doprinosi povećanju budnosti, a trenutak birate vi.
+
+    Napišite nam u komentarima: 9:00 ili 18:00? 💬
+
+
+    Visok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.
+
+    '
+  hashtags:
+  - '#gymbeamhr'
+  - '#gbfit'
+  - '#gbig'
+  alt_text_hr: Uredski stol u kasnopopodnevnom svjetlu sa sportskom torbom i limenkom MOXY Power+ Wild
+    Berries te pitanjem 9:00 ili 18:00.
+  goal_fit: Times are an easy one-word answer and feel personal; slightly less visual than P1 because
+    only one of the two moments is shown.
+  self_check:
+    facts_verified: true
+    no_invented_prices_quotes: true
+    claims_compliant: true
+    vi_form_and_diacritics: true
+    prompt_has_no_text_or_logo: true
+- id: P3
+  name: Two-colour graphic split
+  idea: 'No photo: a flat graphic split, orange panel SASTANAK on the left and charcoal panel TRENING
+    on the right, can centred. Fast to produce and fully repeatable.'
+  image:
+    prompt: ''
+    negative_prompt: text, letters, logos, labels, product packaging, extra fingers, distorted hands,
+      plastic skin, impossible proportions, airbrushed abs, overly sexualised poses, stock-photo smiles,
+      neon cyberpunk, other brand logos, alcohol, children
+    aspect_ratio: '4:5'
+    product_placement: centre, 46% canvas height, label facing camera, soft drop shadow
+    people: none
+  layout:
+    background_treatment: 'flat graphic: left half orange #FF8C32 panel, right half charcoal #2B2B2B panel,
+      no photo'
+    headline_hr: '**Sastanak** ili **trening**?'
+    subline_hr: Za koji trenutak birate MOXY Power+?
+    spec_list_hr: *id001
+    badge_hr: ILI
+    fonts: Anton for the headline, Inter 500/600 for subline, specs and legal
+    logo: gymbeam-logo-white.svg, bottom-center, 20%
+    legal_hr: Visok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.
+  caption_hr: 'Sastanak ili trening: kad vama treba energija? ⚡
+
+    MOXY Power+ s okusom šumskog voća ima 180 mg kofeina, 2500 mg BCAA i 400 mg L-karnitina, bez šećera.
+
+    Kofein doprinosi povećanju budnosti, a trenutak birate vi.
+
+    Napišite nam u komentarima: sastanak ili trening? 💬
+
+
+    Visok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.
+
+    '
+  hashtags:
+  - '#gymbeamhr'
+  - '#gbfit'
+  - '#gbig'
+  alt_text_hr: Grafika podijeljena na narančastu i tamnosivu polovicu s natpisima sastanak i trening,
+    u sredini limenka MOXY Power+ Wild Berries.
+  goal_fit: Same one-word comment mechanic as P1; strong in the grid but less lifestyle than the feed's
+    photo posts.
+  self_check:
+    facts_verified: true
+    no_invented_prices_quotes: true
+    claims_compliant: true
+    vi_form_and_diacritics: true
+    prompt_has_no_text_or_logo: true
+recommendation:
+  pick: P1
+  reason: It pictures both answers, matches the feed's two photo styles (office/home and gym), and turns
+    the comment into a one-word choice. P3 is the fallback if no image model is available.

@@ -1,0 +1,98 @@
+brief:
+  product: Magnezijev kelat - GymBeam (180 kapsula)
+  type: carousel
+  goal: education/saves
+  audience: Zaposleni rekreativci 25–40 koji treniraju 3–4x tjedno i osjećaju umor krajem godine
+  season: studeni 2026., kraj godine i ulazak u prosinac
+  notes: 'Myth vs fact / ''3 stvari koje niste znali'' format. Ključna poruka: bisglicinat (kelat) oblik
+    magnezija. Koristi samo odobrene tvrdnje iz guidelines 4.4 (umor i iscrpljenost, funkcija mišića).
+    Bez tvrdnji o snu i bez doza po porciji. Numeriraj slajdove, zadnji slajd CTA ''spremi za kasnije''
+    + logo.'
+concepts:
+- id: C1
+  title: 'Magnesium: myth vs fact'
+  angle: educational
+  concept: A 6-slide myth-vs-fact carousel on the black feed template. Each middle slide busts one common
+    belief about magnesium with a label fact or an authorised claim, and the real tub appears on slide
+    1 and 5. Viewers save it as a quick reference before stocking up for winter.
+  highlights:
+    hook_hr: 3 mita o magneziju koja i dalje slušamo
+    key_message_hr: 'Magnezij doprinosi smanjenju umora i iscrpljenosti, a oblik je važan: ovaj je bisglicinat.'
+    product_facts:
+    - fact: 'Magnesium Chelate, form: bisglycinate'
+      source: 'label: assets/products/magnesium-chelate-180-caps.png'
+    - fact: 180 kapsula, net wt. 162 g
+      source: 'label: assets/products/magnesium-chelate-180-caps.png'
+    - fact: Magnezij doprinosi smanjenju umora i iscrpljenosti
+      source: guidelines.md 4.4 (EU Reg. 432/2012)
+    - fact: Magnezij doprinosi normalnoj funkciji mišića
+      source: guidelines.md 4.4 (EU Reg. 432/2012)
+    - fact: Magnezij doprinosi normalnoj funkciji živčanog sustava
+      source: guidelines.md 4.4 (EU Reg. 432/2012)
+    visual_idea: Black background with subtle grid, kicker 'MIT ILI ČINJENICA' top-left, white logo top-right,
+      heavy condensed headlines with orange key words, MIT in grey strikethrough vs ČINJENICA in an orange-red
+      label-style box echoing 'BISGLYCINATE'. Real tub cut-out on a tilted white card on slides 1 and
+      5. Counter 01 / 06. No people.
+    cta_hr: Spremite objavu za kasnije 📌
+    why_it_fits: Reuses the feed's own educational carousel template (Horoskopski znakovi, feed-5.png)
+      and the brand's benefit-plus-proof voice; magnesium is a top-5 bestseller.
+  goal_fit: Myth-busting lists are reference content people save; the counter and 'spremite' CTA make
+    saving the obvious action.
+  risks: Myths must be framed as habits or beliefs, never as competitor claims. No absorption or 'better
+    than' claims about bisglycinate (not verified). No sleep claim. Use only 4.4 wording.
+- id: C2
+  title: Year-end tiredness, ranked
+  angle: humour
+  concept: A relatable carousel ranking 'stages of December tiredness' (deadlines, holiday parties, the
+    gym still at 7 am), one stage per slide with a short funny line, ending on the magnesium tub and the
+    authorised tiredness claim. Light self-aware humour, then a useful fact.
+  highlights:
+    hook_hr: 'Faze prosinačkog umora: u kojoj ste vi?'
+    key_message_hr: Kad je kraj godine naporan, magnezij doprinosi smanjenju umora i iscrpljenosti.
+    product_facts:
+    - fact: Magnezij doprinosi smanjenju umora i iscrpljenosti
+      source: guidelines.md 4.4 (EU Reg. 432/2012)
+    - fact: 'Magnesium Chelate, form: bisglycinate'
+      source: 'label: assets/products/magnesium-chelate-180-caps.png'
+    - fact: 180 kapsula
+      source: 'label: assets/products/magnesium-chelate-180-caps.png'
+    visual_idea: 'Black template with one bold number per slide (01–04), each stage illustrated with a
+      small photographic scene card (desk at night, gym bag by the door, wrapped gifts). Final slide:
+      tub cut-out on an orange-red block, claim in Inter.'
+    cta_hr: Spremite objavu i pošaljite kolegi koji je u fazi 4 📌
+    why_it_fits: Mirrors the feed's listicle-humour carousel (Horoskopski znakovi) and the guideline's
+      one-light-line humour rule; seasonal hook fits December.
+  goal_fit: Humour drives shares, the saveable final slide drives saves; but saves are secondary to shares
+    here, so it fits the goal less directly than C1.
+  risks: Humour must not mock bodies or promise energy ('više energije za 7 dana' is not allowed). Only
+    the 4.4 tiredness wording on the product slide.
+- id: C3
+  title: Winter routine checklist
+  angle: lifestyle
+  concept: 'A calm ''zimska rutina za aktivne'' checklist: 5 everyday habits for training through winter
+    (plan workouts, warm up longer, eat regular meals, hydrate, keep magnesium in the daily routine),
+    one per slide, with warm photographic backgrounds and the tub on the routine slide.'
+  highlights:
+    hook_hr: Zimska rutina za sve koji treniraju i u prosincu
+    key_message_hr: Male navike drže ritam treninga, a magnezij doprinosi normalnoj funkciji mišića.
+    product_facts:
+    - fact: Magnezij doprinosi normalnoj funkciji mišića
+      source: guidelines.md 4.4 (EU Reg. 432/2012)
+    - fact: 'Magnesium Chelate, form: bisglycinate'
+      source: 'label: assets/products/magnesium-chelate-180-caps.png'
+    - fact: 180 kapsula
+      source: 'label: assets/products/magnesium-chelate-180-caps.png'
+    visual_idea: Warm photographic scenes (window light, gym bag, water bottle, tub on a kitchen counter
+      next to a planner), orange kicker band, Inter checklist ticks. Light background, which the guidelines
+      allow alongside dark.
+    cta_hr: Spremite objavu za kasnije 📌
+    why_it_fits: Follows the brand's 'for every sport' everyday-people positioning and the routine framing
+      seen in captions ('Uvedite vitamine u svoju rutinu').
+  goal_fit: Checklists are saveable; however the product is only one of five tips, so the magnesium message
+    is weaker.
+  risks: General wellness tips must stay generic (no medical advice, no hydration or warm-up numbers).
+    Avoid implying magnesium helps sleep in an 'evening' framing.
+recommendation:
+  pick: C1
+  reason: It fits the education/saves goal most directly, puts the bisglycinate key message front and
+    centre, and reuses the real feed carousel template, so it looks native to @gymbeamhr.

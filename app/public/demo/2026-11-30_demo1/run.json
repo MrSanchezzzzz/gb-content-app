@@ -1,0 +1,720 @@
+{
+  "id": "2026-11-30_demo1",
+  "createdAt": "2026-11-30T15:35:00.000Z",
+  "updatedAt": "2026-11-30T16:45:00.000Z",
+  "brief": {
+    "postNumber": "1",
+    "product": "assets/products/magnesium-chelate-180-caps-transparent.png",
+    "productName": "Magnezijev kelat - GymBeam (180 kapsula)",
+    "type": "carousel",
+    "goal": "education/saves",
+    "audience": "Zaposleni rekreativci 25–40 koji treniraju 3–4x tjedno i osjećaju umor krajem godine",
+    "season": "studeni 2026., kraj godine i ulazak u prosinac",
+    "notes": "Myth vs fact / '3 stvari koje niste znali' format. Ključna poruka: bisglicinat (kelat) oblik magnezija. Koristi samo odobrene tvrdnje iz guidelines 4.4 (umor i iscrpljenost, funkcija mišića). Bez tvrdnji o snu i bez doza po porciji. Numeriraj slajdove, zadnji slajd CTA 'spremi za kasnije' + logo.",
+    "links": "https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/ · https://gymbeam.hr/bestselleri",
+    "slides": "6",
+    "duration": "15",
+    "production": "motion-graphics",
+    "references": []
+  },
+  "briefConfirmed": true,
+  "log": [
+    {
+      "at": "2026-11-30T15:31:14.000Z",
+      "phase": "brief",
+      "kind": "human",
+      "detail": {
+        "choice": "brief approved by Kazinaki"
+      }
+    },
+    {
+      "at": "2026-11-30T15:45:00.000Z",
+      "phase": "analysis",
+      "kind": "llm",
+      "detail": {
+        "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+        "prompt": "Phase 2: Brand analysis.\nUsing the input files and the attached @gymbeamhr feed screenshots, write a concise brand analysis\nfor the brief below (Markdown, max ~450 words, English with Croatian examples quoted as-is).\nCover: tone of voice, audience, recurring themes, visual style and colours, how products and people\nare shown, and 3–5 concrete implications for this brief. Mark each point [V] (verified, cite the file\nor URL) or [A] (assumption). List any source you could not access.\n\nBrief:\nProduct: Magnezijev kelat - GymBeam (180 kapsula)\nFormat type: carousel\nGoal: education/saves\nAudience: Zaposleni rekreativci 25–40 koji treniraju 3–4x tjedno i osjećaju umor krajem godine\nSeason / date: studeni 2026., kraj godine i ulazak u prosinac\nLinks / sources: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/ · https://gymbeam.hr/bestselleri\nExtra notes: Myth vs fact / '3 stvari koje niste znali' format. Ključna poruka: bisglicinat (kelat) oblik magnezija. Koristi samo odobrene tvrdnje iz guidelines 4.4 (umor i iscrpljenost, funkcija mišića). Bez tvrdnji o snu i bez doza po porciji. Numeriraj slajdove, zadnji slajd CTA 'spremi za kasnije' + logo.",
+        "inputs": "system context files + 6 feed screenshots + product packshot"
+      }
+    },
+    {
+      "at": "2026-11-30T15:55:00.000Z",
+      "phase": "plan",
+      "kind": "llm",
+      "detail": {
+        "template": "01-concepts.md",
+        "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+        "prompt": "You are a senior social media creative for GymBeam Hrvatska (@gymbeamhr).\nRead the input files listed above first. guidelines.md is binding: any concept\nthat breaks section 1 (non-negotiables) is invalid.\n\nBrief\n- Product: Magnezijev kelat - GymBeam (180 kapsula)\n- Format type: carousel\n- Goal: education/saves\n- Audience: Zaposleni rekreativci 25–40 koji treniraju 3–4x tjedno i osjećaju umor krajem godine\n- Season / date: studeni 2026., kraj godine i ulazak u prosinac\n- Extra notes: Myth vs fact / '3 stvari koje niste znali' format. Ključna poruka: bisglicinat (kelat) oblik magnezija. Koristi samo odobrene tvrdnje iz guidelines 4.4 (umor i iscrpljenost, funkcija mišića). Bez tvrdnji o snu i bez doza po porciji. Numeriraj slajdove, zadnji slajd CTA 'spremi za kasnije' + logo.\nLinks: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/ · https://gymbeam.hr/bestselleri\n\nTask\nPropose exactly 3 concept variants for one Instagram carousel that serves the goal.\nMake the 3 clearly different in angle (e.g. one educational, one humorous/relatable,\none lifestyle/aspirational), not three wordings of the same idea.\n\nRules\n- Use only product facts you can see on the label or in the input files. List each\n  fact you use with its source. If a fact is not verified, do not use it.\n- Health claims only with the wording in guidelines.md 4.4. Collagen: no health claims.\n  MOXY: caffeine warning required.\n- No prices, discounts, codes, dates or real-person quotes unless given in Extra notes.\n- Copy snippets in Croatian, formal \"vi\". Everything else in English.\n- Each concept must be producible with: an image model for the scene, the real\n  product cut-out composited in, and text/logo added in layout.\n\nOutput\nReturn ONLY the YAML below, no prose before or after. Save it as\nruns/2026-11-30_demo1/01-concepts.yaml.\nFollow exactly this YAML schema:\n```yaml\nbrief:\n  product: \"\"\n  type: \"\"            # post | carousel | reel | story\n  goal: \"\"\n  audience: \"\"\n  season: \"\"\n  notes: \"\"\nconcepts:\n  - id: C1\n    title: \"\"                 # 2–5 words, English\n    angle: \"\"                 # educational | humour | lifestyle | seasonal | meme | ...\n    concept: \"\"               # 2–3 sentences: what the viewer sees and why they care\n    highlights:\n      hook_hr: \"\"             # first line / first frame text, Croatian, ≤ 80 chars\n      key_message_hr: \"\"      # one sentence the viewer should remember\n      product_facts:          # only verified facts\n        - fact: \"\"\n          source: \"\"          # e.g. \"label: assets/products/moxy-...png\" or a URL\n      visual_idea: \"\"         # setting, product placement, people (if any), palette\n      cta_hr: \"\"              # matched to goal, using guidelines.md section 3 phrasings\n      why_it_fits: \"\"         # 1–2 sentences linking to brand evidence (feed/research)\n    goal_fit: \"\"              # how it moves the stated goal (saves, comments, clicks...)\n    risks: \"\"                 # compliance or production risks and how to avoid them\n  - id: C2\n    # same fields\n  - id: C3\n    # same fields\nrecommendation:\n  pick: C1                   # the model's pick\n  reason: \"\"\n```"
+      }
+    },
+    {
+      "at": "2026-11-30T15:35:56.000Z",
+      "phase": "plan",
+      "kind": "human",
+      "detail": {
+        "pick": "C1",
+        "edits": "",
+        "modelPick": "C1"
+      }
+    },
+    {
+      "at": "2026-11-30T16:10:00.000Z",
+      "phase": "copy",
+      "kind": "llm",
+      "detail": {
+        "template": "recipe/templates/02-carousel.md",
+        "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+        "prompt": "You are a senior social media creative and art director for GymBeam Hrvatska (@gymbeamhr).\nRead the input files first. guidelines.md is binding.\n\nChosen concept:\nid: C1\ntitle: 'Magnesium: myth vs fact'\nangle: educational\nconcept: A 6-slide myth-vs-fact carousel on the black feed template. Each middle slide busts one common\n  belief about magnesium with a label fact or an authorised claim, and the real tub appears on slide 1\n  and 5. Viewers save it as a quick reference before stocking up for winter.\nhighlights:\n  hook_hr: 3 mita o magneziju koja i dalje slušamo\n  key_message_hr: 'Magnezij doprinosi smanjenju umora i iscrpljenosti, a oblik je važan: ovaj je bisglicinat.'\n  product_facts:\n  - fact: 'Magnesium Chelate, form: bisglycinate'\n    source: 'label: assets/products/magnesium-chelate-180-caps.png'\n  - fact: 180 kapsula, net wt. 162 g\n    source: 'label: assets/products/magnesium-chelate-180-caps.png'\n  - fact: Magnezij doprinosi smanjenju umora i iscrpljenosti\n    source: guidelines.md 4.4 (EU Reg. 432/2012)\n  - fact: Magnezij doprinosi normalnoj funkciji mišića\n    source: guidelines.md 4.4 (EU Reg. 432/2012)\n  - fact: Magnezij doprinosi normalnoj funkciji živčanog sustava\n    source: guidelines.md 4.4 (EU Reg. 432/2012)\n  visual_idea: Black background with subtle grid, kicker 'MIT ILI ČINJENICA' top-left, white logo top-right,\n    heavy condensed headlines with orange key words, MIT in grey strikethrough vs ČINJENICA in an orange-red\n    label-style box echoing 'BISGLYCINATE'. Real tub cut-out on a tilted white card on slides 1 and 5.\n    Counter 01 / 06. No people.\n  cta_hr: Spremite objavu za kasnije 📌\n  why_it_fits: Reuses the feed's own educational carousel template (Horoskopski znakovi, feed-5.png) and\n    the brand's benefit-plus-proof voice; magnesium is a top-5 bestseller.\ngoal_fit: Myth-busting lists are reference content people save; the counter and 'spremite' CTA make saving\n  the obvious action.\nrisks: Myths must be framed as habits or beliefs, never as competitor claims. No absorption or 'better\n  than' claims about bisglycinate (not verified). No sleep claim. Use only 4.4 wording.\n\nExtra suggestions from the user:\n(not given)\n\nTask\nTurn the chosen concept into 3 carousel variants of 6 slides each\n(1080×1350). Slide 1 is the hook and must work alone in the feed. The last slide\nis the CTA with the logo. Every slide uses one shared template so the set looks\nlike one piece. Reuse one scene/background across slides where possible to keep\ngeneration cheap and consistent; packshots on cards are fine.\n\nRules\n- Propose exactly 3 content variants that all execute the chosen concept but differ\n  in hook, visual composition and copy angle.\n- All on-image text and captions in Croatian, formal \"vi\", correct diacritics,\n  numbers with a space before units (\"180 mg\", \"do 80 %\").\n- Captions follow guidelines.md section 3: hook line with end emoji, 1–2 fact\n  sentences, optional ✅ list, one CTA matched to the goal, 2–6 lowercase hashtags\n  starting with #gymbeamhr and a #gb… segment tag.\n- Only verified product facts; health claims only per guidelines.md 4.4.\n- Image prompts describe the SCENE ONLY (guidelines.md 6.2): English, no text,\n  no logos, no packaging. Mark exactly where the real product cut-out goes.\n- Text and logo are placed in layout, so specify them in the layout fields,\n  never inside image prompts.\n- Fill in the self-check honestly. If any item fails, fix the variant before output.\n- Return ONLY the YAML, no prose.\n\nFollow exactly this YAML schema:\n```yaml\nformat: carousel\nconcept_id: C1\nvariants:\n  - id: K1\n    name: \"\"\n    idea: \"\"\n    template:                       # shared by all slides\n      background: \"\"                # e.g. \"solid #111, or scene photo with 60% dark overlay\"\n      grid: \"\"                      # margins, kicker top-left, logo top-right, counter bottom-right\n      fonts: \"\"\n      colours: \"\"\n      logo: \"\"                      # file + position + width\n    slides:\n      - n: 1\n        role: hook                  # hook | point | fact | example | summary | cta\n        kicker_hr: \"\"               # small uppercase, optional\n        headline_hr: \"\"             # orange keywords in **double asterisks**\n        body_hr: \"\"                 # ≤ 25 words\n        visual: \"\"                  # what's on the slide: product cut-out, icon, scene crop\n        image_prompt: \"\"            # only if this slide needs a new generated scene; else \"\"\n        footer_hr: \"\"               # e.g. \"LISTAJTE →\"\n      - n: 2\n      # ... up to 6\n    caption_hr: |\n      ...\n    hashtags: [\"#gymbeamhr\", \"#gb...\"]\n    alt_text_hr: \"\"\n    goal_fit: \"\"\n    self_check:\n      facts_verified: true\n      no_invented_prices_quotes: true\n      claims_compliant: true\n      vi_form_and_diacritics: true\n      prompt_has_no_text_or_logo: true\n      slide1_works_alone: true\n  - id: K2\n  - id: K3\nrecommendation:\n  pick: K1\n  reason: \"\"\n```"
+      }
+    },
+    {
+      "at": "2026-11-30T15:38:54.000Z",
+      "phase": "copy",
+      "kind": "human",
+      "detail": {
+        "pick": "K1",
+        "edits": "",
+        "modelPick": "K1"
+      }
+    },
+    {
+      "at": "2026-11-30T16:25:00.000Z",
+      "phase": "visuals",
+      "kind": "human",
+      "detail": {
+        "edit": "slide 2: hide product (visual says no product)"
+      }
+    },
+    {
+      "at": "2026-11-30T16:40:00.000Z",
+      "phase": "qa",
+      "kind": "human",
+      "detail": {
+        "edit": "slide 1 body proofreading: 'koliko ih vi još vjerujete' -> 'u koliko njih još vjerujete'"
+      }
+    },
+    {
+      "at": "2026-11-30T16:45:00.000Z",
+      "phase": "qa",
+      "kind": "llm",
+      "detail": {
+        "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+        "prompt": "Phase 6: QA. You are a strict reviewer for GymBeam HR.\nCheck the attached final rendered slides and the caption below against guidelines.md section 9\n(and sections 1–4). Also proofread the Croatian (spelling, diacritics, formal \"vi\") without rewriting style.\n\nPost format: carousel\nGoal: education/saves\nProduct: Magnezijev kelat - GymBeam (180 kapsula)\nCaption:\n3 mita o magneziju koja i dalje slušamo 💪\nMagnezij doprinosi smanjenju umora i iscrpljenosti te normalnoj funkciji mišića.\nGymBeam Magnesium Chelate je magnezij u obliku bisglicinata, 180 kapsula u pakiranju.\n✅ provjerite oblik magnezija na etiketi\n✅ uvedite ga u svoju dnevnu rutinu\n📌 Spremite objavu za kasnije\n\n#gymbeamhr #gbhealthy #gbfit\n\nReturn ONLY YAML:\nchecks:\n  - item: \"\"        # checklist item, shortened\n    result: pass    # pass | fail | n/a\n    note: \"\"        # what you saw; for fail, the exact fix\nproofreading:\n  - original: \"\"\n    fix: \"\"\n    why: \"\"\nverdict: ready      # ready | fix-needed\nsummary: \"\""
+      }
+    }
+  ],
+  "analysis": {
+    "text": "# Brand analysis: Post 1, Magnesium Chelate carousel (education/saves)\n\n**Tone of voice**\n- [V] Brand posts use formal \"vi\" and speak as \"mi\": \"Uvedite vitamine u svoju rutinu ove sezone 💪\", \"Napišite nam u komentarima 💬\" (research/feed-captions.md #3, #4).\n- [V] Benefit first, then proof with numbers; one light line of humour at most (guidelines.md §2; gymbeam.hr Just Whey page).\n- [V] Education posts list benefits with ✅ ticks and end with a question or \"Link u bio\" (feed-captions.md #4, beta glucan).\n\n**Audience**\n- [V] Broad, not only bodybuilders: the shop sorts by goals like \"Pospješiti regeneraciju\" and \"Poboljšati performanse\" (https://gymbeam.hr/).\n- [V] Magnezijev kelat is in the top 5 bestsellers, so it is a familiar product to the audience (https://gymbeam.hr/bestselleri).\n- [A] The brief's persona, busy recreational trainees aged 25 to 40 who feel tired at year end, fits the \"everyday health-conscious\" blog audience.\n\n**Recurring themes**\n- [V] Seasonal routines and stocking up before the holidays (\"Blagdani su pred vratima\", feed-captions.md #2). Black Friday ends 30.11, so no discount talk after that (guidelines.md §1.2).\n\n**Visual style and colours**\n- [V feed] The educational carousel template is the \"Horoskopski znakovi\" post: black background, small tracked kicker top-left (\"HOROSKOPSKO IZDANJE\"), white logo top-right, heavy condensed headline with orange key words, packshots on tilted white cards, italic serif tagline, footer CTA with arrow and a \"01 / 13\" counter (feed-5.png).\n- [V] Packaging: white tub, orange-red #E8512A stripe with grey, \"BISGLYCINATE\" in white on an orange-red box (packshot).\n\n**How products and people are shown**\n- [V feed] Products are held, used or placed on a counter with the label facing camera (feed-1.png, feed-4.png). Studio hero shots on warm orange gradients also appear (feed-3.png, Manuka honey).\n- People are optional for this post; a carousel can rely on the real packshot.\n\n**Implications for this brief**\n1. Reuse the black carousel template (kicker, counter \"01 / 06\", orange key words) so the post looks native to the feed. [V feed]\n2. Make \"BISGLYCINATE\" the visual hook: echo the label's orange-red box behind the key word on the slides. [V packshot]\n3. Claims: only \"Magnezij doprinosi smanjenju umora i iscrpljenosti\" and \"…normalnoj funkciji mišića\" (guidelines.md §4.4). No sleep, no dose per capsule (label back not checked, §10). [R]\n4. Myth-vs-fact framing should debunk habits, not promise results, e.g. \"Mit: svi oblici magnezija su isti.\" [A, phrasing to verify in phase 4]\n5. Save CTA \"Spremite objavu za kasnije 📌\" on the last slide plus logo; hashtags #gymbeamhr #gbhealthy #gbfit. [A, save CTA not seen in samples]\n\n**Sources not accessible**\n- Instagram cannot be scraped; the feed was read from 6 screenshots and 8 pasted captions. The magnesium product page (mg per serving) and the back label were not checked.\n",
+    "source": "generated"
+  },
+  "concepts": {
+    "raw": "brief:\n  product: Magnezijev kelat - GymBeam (180 kapsula)\n  type: carousel\n  goal: education/saves\n  audience: Zaposleni rekreativci 25–40 koji treniraju 3–4x tjedno i osjećaju umor krajem godine\n  season: studeni 2026., kraj godine i ulazak u prosinac\n  notes: 'Myth vs fact / ''3 stvari koje niste znali'' format. Ključna poruka: bisglicinat (kelat) oblik\n    magnezija. Koristi samo odobrene tvrdnje iz guidelines 4.4 (umor i iscrpljenost, funkcija mišića).\n    Bez tvrdnji o snu i bez doza po porciji. Numeriraj slajdove, zadnji slajd CTA ''spremi za kasnije''\n    + logo.'\nconcepts:\n- id: C1\n  title: 'Magnesium: myth vs fact'\n  angle: educational\n  concept: A 6-slide myth-vs-fact carousel on the black feed template. Each middle slide busts one common\n    belief about magnesium with a label fact or an authorised claim, and the real tub appears on slide\n    1 and 5. Viewers save it as a quick reference before stocking up for winter.\n  highlights:\n    hook_hr: 3 mita o magneziju koja i dalje slušamo\n    key_message_hr: 'Magnezij doprinosi smanjenju umora i iscrpljenosti, a oblik je važan: ovaj je bisglicinat.'\n    product_facts:\n    - fact: 'Magnesium Chelate, form: bisglycinate'\n      source: 'label: assets/products/magnesium-chelate-180-caps.png'\n    - fact: 180 kapsula, net wt. 162 g\n      source: 'label: assets/products/magnesium-chelate-180-caps.png'\n    - fact: Magnezij doprinosi smanjenju umora i iscrpljenosti\n      source: guidelines.md 4.4 (EU Reg. 432/2012)\n    - fact: Magnezij doprinosi normalnoj funkciji mišića\n      source: guidelines.md 4.4 (EU Reg. 432/2012)\n    - fact: Magnezij doprinosi normalnoj funkciji živčanog sustava\n      source: guidelines.md 4.4 (EU Reg. 432/2012)\n    visual_idea: Black background with subtle grid, kicker 'MIT ILI ČINJENICA' top-left, white logo top-right,\n      heavy condensed headlines with orange key words, MIT in grey strikethrough vs ČINJENICA in an orange-red\n      label-style box echoing 'BISGLYCINATE'. Real tub cut-out on a tilted white card on slides 1 and\n      5. Counter 01 / 06. No people.\n    cta_hr: Spremite objavu za kasnije 📌\n    why_it_fits: Reuses the feed's own educational carousel template (Horoskopski znakovi, feed-5.png)\n      and the brand's benefit-plus-proof voice; magnesium is a top-5 bestseller.\n  goal_fit: Myth-busting lists are reference content people save; the counter and 'spremite' CTA make\n    saving the obvious action.\n  risks: Myths must be framed as habits or beliefs, never as competitor claims. No absorption or 'better\n    than' claims about bisglycinate (not verified). No sleep claim. Use only 4.4 wording.\n- id: C2\n  title: Year-end tiredness, ranked\n  angle: humour\n  concept: A relatable carousel ranking 'stages of December tiredness' (deadlines, holiday parties, the\n    gym still at 7 am), one stage per slide with a short funny line, ending on the magnesium tub and the\n    authorised tiredness claim. Light self-aware humour, then a useful fact.\n  highlights:\n    hook_hr: 'Faze prosinačkog umora: u kojoj ste vi?'\n    key_message_hr: Kad je kraj godine naporan, magnezij doprinosi smanjenju umora i iscrpljenosti.\n    product_facts:\n    - fact: Magnezij doprinosi smanjenju umora i iscrpljenosti\n      source: guidelines.md 4.4 (EU Reg. 432/2012)\n    - fact: 'Magnesium Chelate, form: bisglycinate'\n      source: 'label: assets/products/magnesium-chelate-180-caps.png'\n    - fact: 180 kapsula\n      source: 'label: assets/products/magnesium-chelate-180-caps.png'\n    visual_idea: 'Black template with one bold number per slide (01–04), each stage illustrated with a\n      small photographic scene card (desk at night, gym bag by the door, wrapped gifts). Final slide:\n      tub cut-out on an orange-red block, claim in Inter.'\n    cta_hr: Spremite objavu i pošaljite kolegi koji je u fazi 4 📌\n    why_it_fits: Mirrors the feed's listicle-humour carousel (Horoskopski znakovi) and the guideline's\n      one-light-line humour rule; seasonal hook fits December.\n  goal_fit: Humour drives shares, the saveable final slide drives saves; but saves are secondary to shares\n    here, so it fits the goal less directly than C1.\n  risks: Humour must not mock bodies or promise energy ('više energije za 7 dana' is not allowed). Only\n    the 4.4 tiredness wording on the product slide.\n- id: C3\n  title: Winter routine checklist\n  angle: lifestyle\n  concept: 'A calm ''zimska rutina za aktivne'' checklist: 5 everyday habits for training through winter\n    (plan workouts, warm up longer, eat regular meals, hydrate, keep magnesium in the daily routine),\n    one per slide, with warm photographic backgrounds and the tub on the routine slide.'\n  highlights:\n    hook_hr: Zimska rutina za sve koji treniraju i u prosincu\n    key_message_hr: Male navike drže ritam treninga, a magnezij doprinosi normalnoj funkciji mišića.\n    product_facts:\n    - fact: Magnezij doprinosi normalnoj funkciji mišića\n      source: guidelines.md 4.4 (EU Reg. 432/2012)\n    - fact: 'Magnesium Chelate, form: bisglycinate'\n      source: 'label: assets/products/magnesium-chelate-180-caps.png'\n    - fact: 180 kapsula\n      source: 'label: assets/products/magnesium-chelate-180-caps.png'\n    visual_idea: Warm photographic scenes (window light, gym bag, water bottle, tub on a kitchen counter\n      next to a planner), orange kicker band, Inter checklist ticks. Light background, which the guidelines\n      allow alongside dark.\n    cta_hr: Spremite objavu za kasnije 📌\n    why_it_fits: Follows the brand's 'for every sport' everyday-people positioning and the routine framing\n      seen in captions ('Uvedite vitamine u svoju rutinu').\n  goal_fit: Checklists are saveable; however the product is only one of five tips, so the magnesium message\n    is weaker.\n  risks: General wellness tips must stay generic (no medical advice, no hydration or warm-up numbers).\n    Avoid implying magnesium helps sleep in an 'evening' framing.\nrecommendation:\n  pick: C1\n  reason: It fits the education/saves goal most directly, puts the bisglycinate key message front and\n    centre, and reuses the real feed carousel template, so it looks native to @gymbeamhr.\n",
+    "parsed": {
+      "brief": {
+        "product": "Magnezijev kelat - GymBeam (180 kapsula)",
+        "type": "carousel",
+        "goal": "education/saves",
+        "audience": "Zaposleni rekreativci 25–40 koji treniraju 3–4x tjedno i osjećaju umor krajem godine",
+        "season": "studeni 2026., kraj godine i ulazak u prosinac",
+        "notes": "Myth vs fact / '3 stvari koje niste znali' format. Ključna poruka: bisglicinat (kelat) oblik magnezija. Koristi samo odobrene tvrdnje iz guidelines 4.4 (umor i iscrpljenost, funkcija mišića). Bez tvrdnji o snu i bez doza po porciji. Numeriraj slajdove, zadnji slajd CTA 'spremi za kasnije' + logo."
+      },
+      "concepts": [
+        {
+          "id": "C1",
+          "title": "Magnesium: myth vs fact",
+          "angle": "educational",
+          "concept": "A 6-slide myth-vs-fact carousel on the black feed template. Each middle slide busts one common belief about magnesium with a label fact or an authorised claim, and the real tub appears on slide 1 and 5. Viewers save it as a quick reference before stocking up for winter.",
+          "highlights": {
+            "hook_hr": "3 mita o magneziju koja i dalje slušamo",
+            "key_message_hr": "Magnezij doprinosi smanjenju umora i iscrpljenosti, a oblik je važan: ovaj je bisglicinat.",
+            "product_facts": [
+              {
+                "fact": "Magnesium Chelate, form: bisglycinate",
+                "source": "label: assets/products/magnesium-chelate-180-caps.png"
+              },
+              {
+                "fact": "180 kapsula, net wt. 162 g",
+                "source": "label: assets/products/magnesium-chelate-180-caps.png"
+              },
+              {
+                "fact": "Magnezij doprinosi smanjenju umora i iscrpljenosti",
+                "source": "guidelines.md 4.4 (EU Reg. 432/2012)"
+              },
+              {
+                "fact": "Magnezij doprinosi normalnoj funkciji mišića",
+                "source": "guidelines.md 4.4 (EU Reg. 432/2012)"
+              },
+              {
+                "fact": "Magnezij doprinosi normalnoj funkciji živčanog sustava",
+                "source": "guidelines.md 4.4 (EU Reg. 432/2012)"
+              }
+            ],
+            "visual_idea": "Black background with subtle grid, kicker 'MIT ILI ČINJENICA' top-left, white logo top-right, heavy condensed headlines with orange key words, MIT in grey strikethrough vs ČINJENICA in an orange-red label-style box echoing 'BISGLYCINATE'. Real tub cut-out on a tilted white card on slides 1 and 5. Counter 01 / 06. No people.",
+            "cta_hr": "Spremite objavu za kasnije 📌",
+            "why_it_fits": "Reuses the feed's own educational carousel template (Horoskopski znakovi, feed-5.png) and the brand's benefit-plus-proof voice; magnesium is a top-5 bestseller."
+          },
+          "goal_fit": "Myth-busting lists are reference content people save; the counter and 'spremite' CTA make saving the obvious action.",
+          "risks": "Myths must be framed as habits or beliefs, never as competitor claims. No absorption or 'better than' claims about bisglycinate (not verified). No sleep claim. Use only 4.4 wording."
+        },
+        {
+          "id": "C2",
+          "title": "Year-end tiredness, ranked",
+          "angle": "humour",
+          "concept": "A relatable carousel ranking 'stages of December tiredness' (deadlines, holiday parties, the gym still at 7 am), one stage per slide with a short funny line, ending on the magnesium tub and the authorised tiredness claim. Light self-aware humour, then a useful fact.",
+          "highlights": {
+            "hook_hr": "Faze prosinačkog umora: u kojoj ste vi?",
+            "key_message_hr": "Kad je kraj godine naporan, magnezij doprinosi smanjenju umora i iscrpljenosti.",
+            "product_facts": [
+              {
+                "fact": "Magnezij doprinosi smanjenju umora i iscrpljenosti",
+                "source": "guidelines.md 4.4 (EU Reg. 432/2012)"
+              },
+              {
+                "fact": "Magnesium Chelate, form: bisglycinate",
+                "source": "label: assets/products/magnesium-chelate-180-caps.png"
+              },
+              {
+                "fact": "180 kapsula",
+                "source": "label: assets/products/magnesium-chelate-180-caps.png"
+              }
+            ],
+            "visual_idea": "Black template with one bold number per slide (01–04), each stage illustrated with a small photographic scene card (desk at night, gym bag by the door, wrapped gifts). Final slide: tub cut-out on an orange-red block, claim in Inter.",
+            "cta_hr": "Spremite objavu i pošaljite kolegi koji je u fazi 4 📌",
+            "why_it_fits": "Mirrors the feed's listicle-humour carousel (Horoskopski znakovi) and the guideline's one-light-line humour rule; seasonal hook fits December."
+          },
+          "goal_fit": "Humour drives shares, the saveable final slide drives saves; but saves are secondary to shares here, so it fits the goal less directly than C1.",
+          "risks": "Humour must not mock bodies or promise energy ('više energije za 7 dana' is not allowed). Only the 4.4 tiredness wording on the product slide."
+        },
+        {
+          "id": "C3",
+          "title": "Winter routine checklist",
+          "angle": "lifestyle",
+          "concept": "A calm 'zimska rutina za aktivne' checklist: 5 everyday habits for training through winter (plan workouts, warm up longer, eat regular meals, hydrate, keep magnesium in the daily routine), one per slide, with warm photographic backgrounds and the tub on the routine slide.",
+          "highlights": {
+            "hook_hr": "Zimska rutina za sve koji treniraju i u prosincu",
+            "key_message_hr": "Male navike drže ritam treninga, a magnezij doprinosi normalnoj funkciji mišića.",
+            "product_facts": [
+              {
+                "fact": "Magnezij doprinosi normalnoj funkciji mišića",
+                "source": "guidelines.md 4.4 (EU Reg. 432/2012)"
+              },
+              {
+                "fact": "Magnesium Chelate, form: bisglycinate",
+                "source": "label: assets/products/magnesium-chelate-180-caps.png"
+              },
+              {
+                "fact": "180 kapsula",
+                "source": "label: assets/products/magnesium-chelate-180-caps.png"
+              }
+            ],
+            "visual_idea": "Warm photographic scenes (window light, gym bag, water bottle, tub on a kitchen counter next to a planner), orange kicker band, Inter checklist ticks. Light background, which the guidelines allow alongside dark.",
+            "cta_hr": "Spremite objavu za kasnije 📌",
+            "why_it_fits": "Follows the brand's 'for every sport' everyday-people positioning and the routine framing seen in captions ('Uvedite vitamine u svoju rutinu')."
+          },
+          "goal_fit": "Checklists are saveable; however the product is only one of five tips, so the magnesium message is weaker.",
+          "risks": "General wellness tips must stay generic (no medical advice, no hydration or warm-up numbers). Avoid implying magnesium helps sleep in an 'evening' framing."
+        }
+      ],
+      "recommendation": {
+        "pick": "C1",
+        "reason": "It fits the education/saves goal most directly, puts the bisglycinate key message front and centre, and reuses the real feed carousel template, so it looks native to @gymbeamhr."
+      }
+    },
+    "prompt": "You are a senior social media creative for GymBeam Hrvatska (@gymbeamhr).\nRead the input files listed above first. guidelines.md is binding: any concept\nthat breaks section 1 (non-negotiables) is invalid.\n\nBrief\n- Product: Magnezijev kelat - GymBeam (180 kapsula)\n- Format type: carousel\n- Goal: education/saves\n- Audience: Zaposleni rekreativci 25–40 koji treniraju 3–4x tjedno i osjećaju umor krajem godine\n- Season / date: studeni 2026., kraj godine i ulazak u prosinac\n- Extra notes: Myth vs fact / '3 stvari koje niste znali' format. Ključna poruka: bisglicinat (kelat) oblik magnezija. Koristi samo odobrene tvrdnje iz guidelines 4.4 (umor i iscrpljenost, funkcija mišića). Bez tvrdnji o snu i bez doza po porciji. Numeriraj slajdove, zadnji slajd CTA 'spremi za kasnije' + logo.\nLinks: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/ · https://gymbeam.hr/bestselleri\n\nTask\nPropose exactly 3 concept variants for one Instagram carousel that serves the goal.\nMake the 3 clearly different in angle (e.g. one educational, one humorous/relatable,\none lifestyle/aspirational), not three wordings of the same idea.\n\nRules\n- Use only product facts you can see on the label or in the input files. List each\n  fact you use with its source. If a fact is not verified, do not use it.\n- Health claims only with the wording in guidelines.md 4.4. Collagen: no health claims.\n  MOXY: caffeine warning required.\n- No prices, discounts, codes, dates or real-person quotes unless given in Extra notes.\n- Copy snippets in Croatian, formal \"vi\". Everything else in English.\n- Each concept must be producible with: an image model for the scene, the real\n  product cut-out composited in, and text/logo added in layout.\n\nOutput\nReturn ONLY the YAML below, no prose before or after. Save it as\nruns/2026-11-30_demo1/01-concepts.yaml.\nFollow exactly this YAML schema:\n```yaml\nbrief:\n  product: \"\"\n  type: \"\"            # post | carousel | reel | story\n  goal: \"\"\n  audience: \"\"\n  season: \"\"\n  notes: \"\"\nconcepts:\n  - id: C1\n    title: \"\"                 # 2–5 words, English\n    angle: \"\"                 # educational | humour | lifestyle | seasonal | meme | ...\n    concept: \"\"               # 2–3 sentences: what the viewer sees and why they care\n    highlights:\n      hook_hr: \"\"             # first line / first frame text, Croatian, ≤ 80 chars\n      key_message_hr: \"\"      # one sentence the viewer should remember\n      product_facts:          # only verified facts\n        - fact: \"\"\n          source: \"\"          # e.g. \"label: assets/products/moxy-...png\" or a URL\n      visual_idea: \"\"         # setting, product placement, people (if any), palette\n      cta_hr: \"\"              # matched to goal, using guidelines.md section 3 phrasings\n      why_it_fits: \"\"         # 1–2 sentences linking to brand evidence (feed/research)\n    goal_fit: \"\"              # how it moves the stated goal (saves, comments, clicks...)\n    risks: \"\"                 # compliance or production risks and how to avoid them\n  - id: C2\n    # same fields\n  - id: C3\n    # same fields\nrecommendation:\n  pick: C1                   # the model's pick\n  reason: \"\"\n```"
+  },
+  "conceptChoice": {
+    "id": "C1",
+    "edits": ""
+  },
+  "variants": {
+    "raw": "format: carousel\nconcept_id: C1\nvariants:\n- id: K1\n  name: Strikethrough myths\n  idea: 'Classic myth/fact: each myth slide shows the myth in grey strikethrough and the fact below it\n    in white, with the orange-red label box on the word ČINJENICA.'\n  template:\n    background: 'solid #111111 with a subtle 1 px charcoal grid (#1E1E1E), no photo'\n    grid: 64 px margins; kicker top-left; logo top-right; headline upper third; product card lower right;\n      footer bottom-left; counter bottom-right\n    fonts: Anton for headlines (uppercase off, title case), Inter 500 for body, Inter 600 tracked uppercase\n      22 px for kicker/footer\n    colours: 'white #FFFFFF text, orange #FF8C32 key words, packaging orange-red #E8512A only for the\n      label-style box, grey #8A8A8A for struck-through myths'\n    logo: gymbeam-logo-white.svg, top-right, 20%\n  slides:\n  - n: 1\n    role: hook\n    kicker_hr: MIT ILI ČINJENICA\n    headline_hr: 3 mita o **magneziju** koja i dalje slušamo\n    body_hr: Listajte i provjerite koliko ih vi još vjerujete.\n    visual: product cut-out (tub) on a tilted white card, lower right\n    image_prompt: ''\n    footer_hr: LISTAJTE →\n  - n: 2\n    role: point\n    kicker_hr: MIT 1\n    headline_hr: Magnezij trebaju **samo sportaši**\n    body_hr: 'Činjenica: magnezij doprinosi smanjenju umora i iscrpljenosti, a umor ne bira samo sportaše.'\n    visual: myth line in grey strikethrough, ČINJENICA in orange-red box, no product\n    image_prompt: ''\n    footer_hr: LISTAJTE →\n  - n: 3\n    role: point\n    kicker_hr: MIT 2\n    headline_hr: Magnezij je **samo za grčeve**\n    body_hr: 'Činjenica: magnezij doprinosi normalnoj funkciji mišića i živčanog sustava.'\n    visual: myth in grey strikethrough, fact in white, small muscle line icon\n    image_prompt: ''\n    footer_hr: LISTAJTE →\n  - n: 4\n    role: point\n    kicker_hr: MIT 3\n    headline_hr: Svi oblici magnezija **su isti**\n    body_hr: 'Činjenica: postoje različiti oblici, npr. citrat, oksid i bisglicinat. Na etiketi provjerite\n      koji uzimate.'\n    visual: 'three outlined pills labelled in layout: CITRAT, OKSID, BISGLICINAT (last one orange)'\n    image_prompt: ''\n    footer_hr: LISTAJTE →\n  - n: 5\n    role: fact\n    kicker_hr: NAŠ IZBOR\n    headline_hr: Magnesium Chelate u obliku **bisglicinata**\n    body_hr: 'GymBeam Magnesium Chelate: magnezij bisglicinat, 180 kapsula u pakiranju.'\n    visual: product cut-out (tub) large on a tilted white card, label facing camera; BISGLICINAT in orange-red\n      box\n    image_prompt: ''\n    footer_hr: LISTAJTE →\n  - n: 6\n    role: cta\n    kicker_hr: ZA KASNIJE\n    headline_hr: Spremite objavu i **podsjetite se**\n    body_hr: Pošaljite je i nekome tko još vjeruje u mit broj 1.\n    visual: product cut-out small, lower right; logo top-right\n    image_prompt: ''\n    footer_hr: GYMBEAM.HR\n  caption_hr: '3 mita o magneziju koja i dalje slušamo 💪\n\n    Magnezij doprinosi smanjenju umora i iscrpljenosti te normalnoj funkciji mišića.\n\n    GymBeam Magnesium Chelate je magnezij u obliku bisglicinata, 180 kapsula u pakiranju.\n\n    ✅ provjerite oblik magnezija na etiketi\n\n    ✅ uvedite ga u svoju dnevnu rutinu\n\n    📌 Spremite objavu za kasnije\n\n    '\n  hashtags:\n  - '#gymbeamhr'\n  - '#gbhealthy'\n  - '#gbfit'\n  alt_text_hr: 'Karusel od 6 slajdova na crnoj podlozi: tri mita o magneziju precrtana sivo i činjenice\n    ispod njih, bijela bočica GymBeam Magnesium Chelate s natpisom Bisglycinate i poziv na spremanje objave.'\n  goal_fit: Three numbered myth/fact pairs are reference content people save; slide 6 asks for the save\n    explicitly and the counter promises a finite, skimmable read.\n  self_check:\n    facts_verified: true\n    no_invented_prices_quotes: true\n    claims_compliant: true\n    vi_form_and_diacritics: true\n    prompt_has_no_text_or_logo: true\n    slide1_works_alone: true\n- id: K2\n  name: True or false quiz\n  idea: 'Same three myths, posed as a quiz: each slide is a statement with TOČNO / NETOČNO, and the answer\n    sits in the body. The hook invites viewers to score themselves.'\n  template:\n    background: 'solid #111111, no photo; a large orange #FF8C32 question mark watermark at 6% opacity\n      behind the headline'\n    grid: 64 px margins; kicker top-left; logo top-right; headline upper third; product card lower right;\n      footer bottom-left; counter bottom-right\n    fonts: Anton for headlines (uppercase off, title case), Inter 500 for body, Inter 600 tracked uppercase\n      22 px for kicker/footer\n    colours: 'white #FFFFFF text, orange #FF8C32 key words, packaging orange-red #E8512A only for the\n      label-style box, grey #8A8A8A for struck-through myths'\n    logo: gymbeam-logo-white.svg, top-right, 20%\n  slides:\n  - n: 1\n    role: hook\n    kicker_hr: KVIZ\n    headline_hr: Točno ili netočno? **3 tvrdnje** o magneziju\n    body_hr: Brojite svoje točne odgovore.\n    visual: product cut-out on a tilted white card, lower right\n    image_prompt: ''\n    footer_hr: LISTAJTE →\n  - n: 2\n    role: point\n    kicker_hr: TVRDNJA 1 / 3\n    headline_hr: „Magnezij trebaju samo sportaši.” **NETOČNO**\n    body_hr: Magnezij doprinosi smanjenju umora i iscrpljenosti, kod svih s punim rasporedom.\n    visual: NETOČNO in orange-red box, no product\n    image_prompt: ''\n    footer_hr: ''\n  - n: 3\n    role: point\n    kicker_hr: TVRDNJA 2 / 3\n    headline_hr: „Magnezij je samo za grčeve.” **NETOČNO**\n    body_hr: Magnezij doprinosi normalnoj funkciji mišića i živčanog sustava.\n    visual: NETOČNO in orange-red box, no product\n    image_prompt: ''\n    footer_hr: ''\n  - n: 4\n    role: point\n    kicker_hr: TVRDNJA 3 / 3\n    headline_hr: „Svi oblici magnezija su isti.” **NETOČNO**\n    body_hr: Postoje citrat, oksid, bisglicinat i drugi. Oblik piše na etiketi.\n    visual: NETOČNO in orange-red box, three outlined pills\n    image_prompt: ''\n    footer_hr: ''\n  - n: 5\n    role: fact\n    kicker_hr: BISGLICINAT\n    headline_hr: Ovo piše na **našoj etiketi**\n    body_hr: 'GymBeam Magnesium Chelate: bisglicinat, 180 kapsula.'\n    visual: product cut-out large, label facing camera\n    image_prompt: ''\n    footer_hr: ''\n  - n: 6\n    role: cta\n    kicker_hr: VAŠ REZULTAT\n    headline_hr: Koliko ste **pogodili**?\n    body_hr: Spremite objavu i pokažite je prijatelju.\n    visual: product cut-out small; logo top-right\n    image_prompt: ''\n    footer_hr: GYMBEAM.HR\n  caption_hr: 'Točno ili netočno? Testirajte se u 3 tvrdnje o magneziju 🧠\n\n    Magnezij doprinosi smanjenju umora i iscrpljenosti te normalnoj funkciji mišića.\n\n    GymBeam Magnesium Chelate je magnezij u obliku bisglicinata, 180 kapsula.\n\n    Napišite nam rezultat u komentarima 💬 i spremite objavu za kasnije 📌\n\n    '\n  hashtags:\n  - '#gymbeamhr'\n  - '#gbhealthy'\n  - '#gbig'\n  alt_text_hr: Kviz karusel na crnoj podlozi s tri tvrdnje o magneziju označene kao netočno, bočica GymBeam\n    Magnesium Chelate i pitanje koliko ste pogodili.\n  goal_fit: Quizzes earn saves and comments, but the caption splits the CTA between comments and saves,\n    so it serves the saves goal a little less directly than K1.\n  self_check:\n    facts_verified: true\n    no_invented_prices_quotes: true\n    claims_compliant: true\n    vi_form_and_diacritics: true\n    prompt_has_no_text_or_logo: true\n    slide1_works_alone: true\n- id: K3\n  name: Kitchen-counter photo set\n  idea: Same myth/fact copy over one photographic scene (tub on a kitchen counter, morning light) with\n    a dark overlay, so the carousel feels like lifestyle rather than a graphic.\n  template:\n    background: one generated scene photo reused on all slides with a 60% dark overlay; slide 1 at 35%\n      overlay\n    grid: 64 px margins; kicker top-left; logo top-right; headline upper third; product card lower right;\n      footer bottom-left; counter bottom-right\n    fonts: Anton for headlines (uppercase off, title case), Inter 500 for body, Inter 600 tracked uppercase\n      22 px for kicker/footer\n    colours: 'white #FFFFFF text, orange #FF8C32 key words, packaging orange-red #E8512A only for the\n      label-style box, grey #8A8A8A for struck-through myths'\n    logo: gymbeam-logo-white.svg, top-right, 20%\n  slides:\n  - n: 1\n    role: hook\n    kicker_hr: MIT ILI ČINJENICA\n    headline_hr: 3 mita o **magneziju**\n    body_hr: Listajte do kraja.\n    visual: product cut-out on the counter, right third\n    image_prompt: 'Realistic lifestyle photo, eye-level, bright minimalist kitchen counter in soft morning\n      window light from the left, glass of water and a small plant, clear empty space on the right third\n      of the counter for a white supplement tub, colour palette white, warm orange #FF8C32 accents and\n      charcoal, 35mm photography, shallow depth of field, no text, no logos, no packaging, 4:5'\n    footer_hr: LISTAJTE →\n  - n: 2\n    role: point\n    kicker_hr: MIT 1\n    headline_hr: Magnezij trebaju **samo sportaši**\n    body_hr: Magnezij doprinosi smanjenju umora i iscrpljenosti, kod svih s punim rasporedom.\n    visual: scene crop, no product\n    image_prompt: ''\n    footer_hr: ''\n  - n: 3\n    role: point\n    kicker_hr: MIT 2\n    headline_hr: Magnezij je **samo za grčeve**\n    body_hr: Magnezij doprinosi normalnoj funkciji mišića i živčanog sustava.\n    visual: scene crop, no product\n    image_prompt: ''\n    footer_hr: ''\n  - n: 4\n    role: point\n    kicker_hr: MIT 3\n    headline_hr: Svi oblici **su isti**\n    body_hr: Postoje različiti oblici. Na etiketi provjerite koji uzimate.\n    visual: scene crop, no product\n    image_prompt: ''\n    footer_hr: ''\n  - n: 5\n    role: fact\n    kicker_hr: NAŠ IZBOR\n    headline_hr: '**Bisglicinat**, 180 kapsula'\n    body_hr: GymBeam Magnesium Chelate.\n    visual: product cut-out large on the counter, label facing camera\n    image_prompt: ''\n    footer_hr: ''\n  - n: 6\n    role: cta\n    kicker_hr: ZA KASNIJE\n    headline_hr: Spremite **objavu**\n    body_hr: Pošaljite je nekome tko još vjeruje u mit broj 1.\n    visual: product cut-out small\n    image_prompt: ''\n    footer_hr: GYMBEAM.HR\n  caption_hr: '3 mita o magneziju koja i dalje slušamo 💪\n\n    Magnezij doprinosi smanjenju umora i iscrpljenosti te normalnoj funkciji mišića.\n\n    GymBeam Magnesium Chelate: magnezij u obliku bisglicinata, 180 kapsula.\n\n    📌 Spremite objavu za kasnije\n\n    '\n  hashtags:\n  - '#gymbeamhr'\n  - '#gbhealthy'\n  - '#gbfit'\n  alt_text_hr: Karusel s fotografijom kuhinjskog pulta u jutarnjem svjetlu i bočicom GymBeam Magnesium\n    Chelate, uz tri mita o magneziju i činjenice.\n  goal_fit: Saveable myth list like K1; the photo makes it warmer but text over a photo is harder to read\n    and needs one generated scene.\n  self_check:\n    facts_verified: true\n    no_invented_prices_quotes: true\n    claims_compliant: true\n    vi_form_and_diacritics: true\n    prompt_has_no_text_or_logo: true\n    slide1_works_alone: true\nrecommendation:\n  pick: K1\n  reason: Most faithful to the feed's black carousel template, the clearest myth/fact read for saving,\n    and it needs no generated scene, so the result is fully repeatable.\n",
+    "parsed": {
+      "format": "carousel",
+      "concept_id": "C1",
+      "variants": [
+        {
+          "id": "K1",
+          "name": "Strikethrough myths",
+          "idea": "Classic myth/fact: each myth slide shows the myth in grey strikethrough and the fact below it in white, with the orange-red label box on the word ČINJENICA.",
+          "template": {
+            "background": "solid #111111 with a subtle 1 px charcoal grid (#1E1E1E), no photo",
+            "grid": "64 px margins; kicker top-left; logo top-right; headline upper third; product card lower right; footer bottom-left; counter bottom-right",
+            "fonts": "Anton for headlines (uppercase off, title case), Inter 500 for body, Inter 600 tracked uppercase 22 px for kicker/footer",
+            "colours": "white #FFFFFF text, orange #FF8C32 key words, packaging orange-red #E8512A only for the label-style box, grey #8A8A8A for struck-through myths",
+            "logo": "gymbeam-logo-white.svg, top-right, 20%"
+          },
+          "slides": [
+            {
+              "n": 1,
+              "role": "hook",
+              "kicker_hr": "MIT ILI ČINJENICA",
+              "headline_hr": "3 mita o **magneziju** koja i dalje slušamo",
+              "body_hr": "Listajte i provjerite koliko ih vi još vjerujete.",
+              "visual": "product cut-out (tub) on a tilted white card, lower right",
+              "image_prompt": "",
+              "footer_hr": "LISTAJTE →"
+            },
+            {
+              "n": 2,
+              "role": "point",
+              "kicker_hr": "MIT 1",
+              "headline_hr": "Magnezij trebaju **samo sportaši**",
+              "body_hr": "Činjenica: magnezij doprinosi smanjenju umora i iscrpljenosti, a umor ne bira samo sportaše.",
+              "visual": "myth line in grey strikethrough, ČINJENICA in orange-red box, no product",
+              "image_prompt": "",
+              "footer_hr": "LISTAJTE →"
+            },
+            {
+              "n": 3,
+              "role": "point",
+              "kicker_hr": "MIT 2",
+              "headline_hr": "Magnezij je **samo za grčeve**",
+              "body_hr": "Činjenica: magnezij doprinosi normalnoj funkciji mišića i živčanog sustava.",
+              "visual": "myth in grey strikethrough, fact in white, small muscle line icon",
+              "image_prompt": "",
+              "footer_hr": "LISTAJTE →"
+            },
+            {
+              "n": 4,
+              "role": "point",
+              "kicker_hr": "MIT 3",
+              "headline_hr": "Svi oblici magnezija **su isti**",
+              "body_hr": "Činjenica: postoje različiti oblici, npr. citrat, oksid i bisglicinat. Na etiketi provjerite koji uzimate.",
+              "visual": "three outlined pills labelled in layout: CITRAT, OKSID, BISGLICINAT (last one orange)",
+              "image_prompt": "",
+              "footer_hr": "LISTAJTE →"
+            },
+            {
+              "n": 5,
+              "role": "fact",
+              "kicker_hr": "NAŠ IZBOR",
+              "headline_hr": "Magnesium Chelate u obliku **bisglicinata**",
+              "body_hr": "GymBeam Magnesium Chelate: magnezij bisglicinat, 180 kapsula u pakiranju.",
+              "visual": "product cut-out (tub) large on a tilted white card, label facing camera; BISGLICINAT in orange-red box",
+              "image_prompt": "",
+              "footer_hr": "LISTAJTE →"
+            },
+            {
+              "n": 6,
+              "role": "cta",
+              "kicker_hr": "ZA KASNIJE",
+              "headline_hr": "Spremite objavu i **podsjetite se**",
+              "body_hr": "Pošaljite je i nekome tko još vjeruje u mit broj 1.",
+              "visual": "product cut-out small, lower right; logo top-right",
+              "image_prompt": "",
+              "footer_hr": "GYMBEAM.HR"
+            }
+          ],
+          "caption_hr": "3 mita o magneziju koja i dalje slušamo 💪\nMagnezij doprinosi smanjenju umora i iscrpljenosti te normalnoj funkciji mišića.\nGymBeam Magnesium Chelate je magnezij u obliku bisglicinata, 180 kapsula u pakiranju.\n✅ provjerite oblik magnezija na etiketi\n✅ uvedite ga u svoju dnevnu rutinu\n📌 Spremite objavu za kasnije\n",
+          "hashtags": [
+            "#gymbeamhr",
+            "#gbhealthy",
+            "#gbfit"
+          ],
+          "alt_text_hr": "Karusel od 6 slajdova na crnoj podlozi: tri mita o magneziju precrtana sivo i činjenice ispod njih, bijela bočica GymBeam Magnesium Chelate s natpisom Bisglycinate i poziv na spremanje objave.",
+          "goal_fit": "Three numbered myth/fact pairs are reference content people save; slide 6 asks for the save explicitly and the counter promises a finite, skimmable read.",
+          "self_check": {
+            "facts_verified": true,
+            "no_invented_prices_quotes": true,
+            "claims_compliant": true,
+            "vi_form_and_diacritics": true,
+            "prompt_has_no_text_or_logo": true,
+            "slide1_works_alone": true
+          }
+        },
+        {
+          "id": "K2",
+          "name": "True or false quiz",
+          "idea": "Same three myths, posed as a quiz: each slide is a statement with TOČNO / NETOČNO, and the answer sits in the body. The hook invites viewers to score themselves.",
+          "template": {
+            "background": "solid #111111, no photo; a large orange #FF8C32 question mark watermark at 6% opacity behind the headline",
+            "grid": "64 px margins; kicker top-left; logo top-right; headline upper third; product card lower right; footer bottom-left; counter bottom-right",
+            "fonts": "Anton for headlines (uppercase off, title case), Inter 500 for body, Inter 600 tracked uppercase 22 px for kicker/footer",
+            "colours": "white #FFFFFF text, orange #FF8C32 key words, packaging orange-red #E8512A only for the label-style box, grey #8A8A8A for struck-through myths",
+            "logo": "gymbeam-logo-white.svg, top-right, 20%"
+          },
+          "slides": [
+            {
+              "n": 1,
+              "role": "hook",
+              "kicker_hr": "KVIZ",
+              "headline_hr": "Točno ili netočno? **3 tvrdnje** o magneziju",
+              "body_hr": "Brojite svoje točne odgovore.",
+              "visual": "product cut-out on a tilted white card, lower right",
+              "image_prompt": "",
+              "footer_hr": "LISTAJTE →"
+            },
+            {
+              "n": 2,
+              "role": "point",
+              "kicker_hr": "TVRDNJA 1 / 3",
+              "headline_hr": "„Magnezij trebaju samo sportaši.” **NETOČNO**",
+              "body_hr": "Magnezij doprinosi smanjenju umora i iscrpljenosti, kod svih s punim rasporedom.",
+              "visual": "NETOČNO in orange-red box, no product",
+              "image_prompt": "",
+              "footer_hr": ""
+            },
+            {
+              "n": 3,
+              "role": "point",
+              "kicker_hr": "TVRDNJA 2 / 3",
+              "headline_hr": "„Magnezij je samo za grčeve.” **NETOČNO**",
+              "body_hr": "Magnezij doprinosi normalnoj funkciji mišića i živčanog sustava.",
+              "visual": "NETOČNO in orange-red box, no product",
+              "image_prompt": "",
+              "footer_hr": ""
+            },
+            {
+              "n": 4,
+              "role": "point",
+              "kicker_hr": "TVRDNJA 3 / 3",
+              "headline_hr": "„Svi oblici magnezija su isti.” **NETOČNO**",
+              "body_hr": "Postoje citrat, oksid, bisglicinat i drugi. Oblik piše na etiketi.",
+              "visual": "NETOČNO in orange-red box, three outlined pills",
+              "image_prompt": "",
+              "footer_hr": ""
+            },
+            {
+              "n": 5,
+              "role": "fact",
+              "kicker_hr": "BISGLICINAT",
+              "headline_hr": "Ovo piše na **našoj etiketi**",
+              "body_hr": "GymBeam Magnesium Chelate: bisglicinat, 180 kapsula.",
+              "visual": "product cut-out large, label facing camera",
+              "image_prompt": "",
+              "footer_hr": ""
+            },
+            {
+              "n": 6,
+              "role": "cta",
+              "kicker_hr": "VAŠ REZULTAT",
+              "headline_hr": "Koliko ste **pogodili**?",
+              "body_hr": "Spremite objavu i pokažite je prijatelju.",
+              "visual": "product cut-out small; logo top-right",
+              "image_prompt": "",
+              "footer_hr": "GYMBEAM.HR"
+            }
+          ],
+          "caption_hr": "Točno ili netočno? Testirajte se u 3 tvrdnje o magneziju 🧠\nMagnezij doprinosi smanjenju umora i iscrpljenosti te normalnoj funkciji mišića.\nGymBeam Magnesium Chelate je magnezij u obliku bisglicinata, 180 kapsula.\nNapišite nam rezultat u komentarima 💬 i spremite objavu za kasnije 📌\n",
+          "hashtags": [
+            "#gymbeamhr",
+            "#gbhealthy",
+            "#gbig"
+          ],
+          "alt_text_hr": "Kviz karusel na crnoj podlozi s tri tvrdnje o magneziju označene kao netočno, bočica GymBeam Magnesium Chelate i pitanje koliko ste pogodili.",
+          "goal_fit": "Quizzes earn saves and comments, but the caption splits the CTA between comments and saves, so it serves the saves goal a little less directly than K1.",
+          "self_check": {
+            "facts_verified": true,
+            "no_invented_prices_quotes": true,
+            "claims_compliant": true,
+            "vi_form_and_diacritics": true,
+            "prompt_has_no_text_or_logo": true,
+            "slide1_works_alone": true
+          }
+        },
+        {
+          "id": "K3",
+          "name": "Kitchen-counter photo set",
+          "idea": "Same myth/fact copy over one photographic scene (tub on a kitchen counter, morning light) with a dark overlay, so the carousel feels like lifestyle rather than a graphic.",
+          "template": {
+            "background": "one generated scene photo reused on all slides with a 60% dark overlay; slide 1 at 35% overlay",
+            "grid": "64 px margins; kicker top-left; logo top-right; headline upper third; product card lower right; footer bottom-left; counter bottom-right",
+            "fonts": "Anton for headlines (uppercase off, title case), Inter 500 for body, Inter 600 tracked uppercase 22 px for kicker/footer",
+            "colours": "white #FFFFFF text, orange #FF8C32 key words, packaging orange-red #E8512A only for the label-style box, grey #8A8A8A for struck-through myths",
+            "logo": "gymbeam-logo-white.svg, top-right, 20%"
+          },
+          "slides": [
+            {
+              "n": 1,
+              "role": "hook",
+              "kicker_hr": "MIT ILI ČINJENICA",
+              "headline_hr": "3 mita o **magneziju**",
+              "body_hr": "Listajte do kraja.",
+              "visual": "product cut-out on the counter, right third",
+              "image_prompt": "Realistic lifestyle photo, eye-level, bright minimalist kitchen counter in soft morning window light from the left, glass of water and a small plant, clear empty space on the right third of the counter for a white supplement tub, colour palette white, warm orange #FF8C32 accents and charcoal, 35mm photography, shallow depth of field, no text, no logos, no packaging, 4:5",
+              "footer_hr": "LISTAJTE →"
+            },
+            {
+              "n": 2,
+              "role": "point",
+              "kicker_hr": "MIT 1",
+              "headline_hr": "Magnezij trebaju **samo sportaši**",
+              "body_hr": "Magnezij doprinosi smanjenju umora i iscrpljenosti, kod svih s punim rasporedom.",
+              "visual": "scene crop, no product",
+              "image_prompt": "",
+              "footer_hr": ""
+            },
+            {
+              "n": 3,
+              "role": "point",
+              "kicker_hr": "MIT 2",
+              "headline_hr": "Magnezij je **samo za grčeve**",
+              "body_hr": "Magnezij doprinosi normalnoj funkciji mišića i živčanog sustava.",
+              "visual": "scene crop, no product",
+              "image_prompt": "",
+              "footer_hr": ""
+            },
+            {
+              "n": 4,
+              "role": "point",
+              "kicker_hr": "MIT 3",
+              "headline_hr": "Svi oblici **su isti**",
+              "body_hr": "Postoje različiti oblici. Na etiketi provjerite koji uzimate.",
+              "visual": "scene crop, no product",
+              "image_prompt": "",
+              "footer_hr": ""
+            },
+            {
+              "n": 5,
+              "role": "fact",
+              "kicker_hr": "NAŠ IZBOR",
+              "headline_hr": "**Bisglicinat**, 180 kapsula",
+              "body_hr": "GymBeam Magnesium Chelate.",
+              "visual": "product cut-out large on the counter, label facing camera",
+              "image_prompt": "",
+              "footer_hr": ""
+            },
+            {
+              "n": 6,
+              "role": "cta",
+              "kicker_hr": "ZA KASNIJE",
+              "headline_hr": "Spremite **objavu**",
+              "body_hr": "Pošaljite je nekome tko još vjeruje u mit broj 1.",
+              "visual": "product cut-out small",
+              "image_prompt": "",
+              "footer_hr": "GYMBEAM.HR"
+            }
+          ],
+          "caption_hr": "3 mita o magneziju koja i dalje slušamo 💪\nMagnezij doprinosi smanjenju umora i iscrpljenosti te normalnoj funkciji mišića.\nGymBeam Magnesium Chelate: magnezij u obliku bisglicinata, 180 kapsula.\n📌 Spremite objavu za kasnije\n",
+          "hashtags": [
+            "#gymbeamhr",
+            "#gbhealthy",
+            "#gbfit"
+          ],
+          "alt_text_hr": "Karusel s fotografijom kuhinjskog pulta u jutarnjem svjetlu i bočicom GymBeam Magnesium Chelate, uz tri mita o magneziju i činjenice.",
+          "goal_fit": "Saveable myth list like K1; the photo makes it warmer but text over a photo is harder to read and needs one generated scene.",
+          "self_check": {
+            "facts_verified": true,
+            "no_invented_prices_quotes": true,
+            "claims_compliant": true,
+            "vi_form_and_diacritics": true,
+            "prompt_has_no_text_or_logo": true,
+            "slide1_works_alone": true
+          }
+        }
+      ],
+      "recommendation": {
+        "pick": "K1",
+        "reason": "Most faithful to the feed's black carousel template, the clearest myth/fact read for saving, and it needs no generated scene, so the result is fully repeatable."
+      }
+    },
+    "prompt": "You are a senior social media creative and art director for GymBeam Hrvatska (@gymbeamhr).\nRead the input files first. guidelines.md is binding.\n\nChosen concept:\nid: C1\ntitle: 'Magnesium: myth vs fact'\nangle: educational\nconcept: A 6-slide myth-vs-fact carousel on the black feed template. Each middle slide busts one common\n  belief about magnesium with a label fact or an authorised claim, and the real tub appears on slide 1\n  and 5. Viewers save it as a quick reference before stocking up for winter.\nhighlights:\n  hook_hr: 3 mita o magneziju koja i dalje slušamo\n  key_message_hr: 'Magnezij doprinosi smanjenju umora i iscrpljenosti, a oblik je važan: ovaj je bisglicinat.'\n  product_facts:\n  - fact: 'Magnesium Chelate, form: bisglycinate'\n    source: 'label: assets/products/magnesium-chelate-180-caps.png'\n  - fact: 180 kapsula, net wt. 162 g\n    source: 'label: assets/products/magnesium-chelate-180-caps.png'\n  - fact: Magnezij doprinosi smanjenju umora i iscrpljenosti\n    source: guidelines.md 4.4 (EU Reg. 432/2012)\n  - fact: Magnezij doprinosi normalnoj funkciji mišića\n    source: guidelines.md 4.4 (EU Reg. 432/2012)\n  - fact: Magnezij doprinosi normalnoj funkciji živčanog sustava\n    source: guidelines.md 4.4 (EU Reg. 432/2012)\n  visual_idea: Black background with subtle grid, kicker 'MIT ILI ČINJENICA' top-left, white logo top-right,\n    heavy condensed headlines with orange key words, MIT in grey strikethrough vs ČINJENICA in an orange-red\n    label-style box echoing 'BISGLYCINATE'. Real tub cut-out on a tilted white card on slides 1 and 5.\n    Counter 01 / 06. No people.\n  cta_hr: Spremite objavu za kasnije 📌\n  why_it_fits: Reuses the feed's own educational carousel template (Horoskopski znakovi, feed-5.png) and\n    the brand's benefit-plus-proof voice; magnesium is a top-5 bestseller.\ngoal_fit: Myth-busting lists are reference content people save; the counter and 'spremite' CTA make saving\n  the obvious action.\nrisks: Myths must be framed as habits or beliefs, never as competitor claims. No absorption or 'better\n  than' claims about bisglycinate (not verified). No sleep claim. Use only 4.4 wording.\n\nExtra suggestions from the user:\n(not given)\n\nTask\nTurn the chosen concept into 3 carousel variants of 6 slides each\n(1080×1350). Slide 1 is the hook and must work alone in the feed. The last slide\nis the CTA with the logo. Every slide uses one shared template so the set looks\nlike one piece. Reuse one scene/background across slides where possible to keep\ngeneration cheap and consistent; packshots on cards are fine.\n\nRules\n- Propose exactly 3 content variants that all execute the chosen concept but differ\n  in hook, visual composition and copy angle.\n- All on-image text and captions in Croatian, formal \"vi\", correct diacritics,\n  numbers with a space before units (\"180 mg\", \"do 80 %\").\n- Captions follow guidelines.md section 3: hook line with end emoji, 1–2 fact\n  sentences, optional ✅ list, one CTA matched to the goal, 2–6 lowercase hashtags\n  starting with #gymbeamhr and a #gb… segment tag.\n- Only verified product facts; health claims only per guidelines.md 4.4.\n- Image prompts describe the SCENE ONLY (guidelines.md 6.2): English, no text,\n  no logos, no packaging. Mark exactly where the real product cut-out goes.\n- Text and logo are placed in layout, so specify them in the layout fields,\n  never inside image prompts.\n- Fill in the self-check honestly. If any item fails, fix the variant before output.\n- Return ONLY the YAML, no prose.\n\nFollow exactly this YAML schema:\n```yaml\nformat: carousel\nconcept_id: C1\nvariants:\n  - id: K1\n    name: \"\"\n    idea: \"\"\n    template:                       # shared by all slides\n      background: \"\"                # e.g. \"solid #111, or scene photo with 60% dark overlay\"\n      grid: \"\"                      # margins, kicker top-left, logo top-right, counter bottom-right\n      fonts: \"\"\n      colours: \"\"\n      logo: \"\"                      # file + position + width\n    slides:\n      - n: 1\n        role: hook                  # hook | point | fact | example | summary | cta\n        kicker_hr: \"\"               # small uppercase, optional\n        headline_hr: \"\"             # orange keywords in **double asterisks**\n        body_hr: \"\"                 # ≤ 25 words\n        visual: \"\"                  # what's on the slide: product cut-out, icon, scene crop\n        image_prompt: \"\"            # only if this slide needs a new generated scene; else \"\"\n        footer_hr: \"\"               # e.g. \"LISTAJTE →\"\n      - n: 2\n      # ... up to 6\n    caption_hr: |\n      ...\n    hashtags: [\"#gymbeamhr\", \"#gb...\"]\n    alt_text_hr: \"\"\n    goal_fit: \"\"\n    self_check:\n      facts_verified: true\n      no_invented_prices_quotes: true\n      claims_compliant: true\n      vi_form_and_diacritics: true\n      prompt_has_no_text_or_logo: true\n      slide1_works_alone: true\n  - id: K2\n  - id: K3\nrecommendation:\n  pick: K1\n  reason: \"\"\n```"
+  },
+  "variantChoice": {
+    "id": "K1",
+    "edits": ""
+  },
+  "frames": [
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": true,
+        "x": 70,
+        "y": 94,
+        "h": 42
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "MIT ILI ČINJENICA",
+      "headline": "3 mita o **magneziju** koja i dalje slušamo",
+      "body": "Listajte i provjerite u koliko njih još vjerujete.",
+      "specs": [],
+      "badge": "",
+      "footer": "LISTAJTE →",
+      "legal": "",
+      "counter": "01 / 06",
+      "sceneId": null
+    },
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": false,
+        "x": 70,
+        "y": 94,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "MIT 1",
+      "headline": "Magnezij trebaju **samo sportaši**",
+      "body": "Činjenica: magnezij doprinosi smanjenju umora i iscrpljenosti, a umor ne bira samo sportaše.",
+      "specs": [],
+      "badge": "",
+      "footer": "LISTAJTE →",
+      "legal": "",
+      "counter": "02 / 06",
+      "sceneId": null
+    },
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": false,
+        "x": 70,
+        "y": 94,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "MIT 2",
+      "headline": "Magnezij je **samo za grčeve**",
+      "body": "Činjenica: magnezij doprinosi normalnoj funkciji mišića i živčanog sustava.",
+      "specs": [],
+      "badge": "",
+      "footer": "LISTAJTE →",
+      "legal": "",
+      "counter": "03 / 06",
+      "sceneId": null
+    },
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": false,
+        "x": 70,
+        "y": 94,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "MIT 3",
+      "headline": "Svi oblici magnezija **su isti**",
+      "body": "Činjenica: postoje različiti oblici, npr. citrat, oksid i bisglicinat. Na etiketi provjerite koji uzimate.",
+      "specs": [],
+      "badge": "",
+      "footer": "LISTAJTE →",
+      "legal": "",
+      "counter": "04 / 06",
+      "sceneId": null
+    },
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": true,
+        "x": 70,
+        "y": 94,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "NAŠ IZBOR",
+      "headline": "Magnesium Chelate u obliku **bisglicinata**",
+      "body": "GymBeam Magnesium Chelate: magnezij bisglicinat, 180 kapsula u pakiranju.",
+      "specs": [],
+      "badge": "",
+      "footer": "LISTAJTE →",
+      "legal": "",
+      "counter": "05 / 06",
+      "sceneId": null
+    },
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": true,
+        "x": 70,
+        "y": 94,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "ZA KASNIJE",
+      "headline": "Spremite objavu i **podsjetite se**",
+      "body": "Pošaljite je i nekome tko još vjeruje u mit broj 1.",
+      "specs": [],
+      "badge": "",
+      "footer": "GYMBEAM.HR",
+      "legal": "",
+      "counter": "06 / 06",
+      "sceneId": null
+    }
+  ],
+  "scenes": [],
+  "caption": "3 mita o magneziju koja i dalje slušamo 💪\nMagnezij doprinosi smanjenju umora i iscrpljenosti te normalnoj funkciji mišića.\nGymBeam Magnesium Chelate je magnezij u obliku bisglicinata, 180 kapsula u pakiranju.\n✅ provjerite oblik magnezija na etiketi\n✅ uvedite ga u svoju dnevnu rutinu\n📌 Spremite objavu za kasnije\n\n#gymbeamhr #gbhealthy #gbfit",
+  "qa": {
+    "checks": {
+      "Every number and claim matches the label table (4.1) or a cited source": true,
+      "No prices, discounts, codes, dates or quotes not given in the brief": true,
+      "Health claims use only 4.4 wording; no medical, sleep, skin or weight-loss promises": true,
+      "MOXY caffeine warning present if MOXY appears": true,
+      "Product cut-out and logo are the original asset files, unaltered (compare side by side at 100%)": true,
+      "People look photographically real; no AI artefacts (hands, teeth, eyes, warped objects, gibberish text)": true,
+      "Colours from section 5; one dominant orange per element": true,
+      "Logo placement, size and clear space OK; one logo per slide": true,
+      "Light direction and shadow on the composited product match the scene": true,
+      "Person identity consistent across slides/frames (if any)": true,
+      "Standard Croatian, correct diacritics, formal \"vi\" throughout": true,
+      "Hook ≤ ~80 characters with an end emoji; one CTA matching the goal; 2–6 lowercase hashtags starting with #gymbeamhr + a #gb… segment tag": true,
+      "Spelling and grammar checked (read aloud once; second-pass with a model asked only to find errors, not rewrite)": true,
+      "On-image text matches caption facts exactly": true,
+      "Correct size and aspect ratio (section 7); text inside safe zones": true,
+      "Files named `post-<n>_<format>_<slide>.png` (e.g. `post-1_carousel_03.png`), PNG or JPG ≥ 1080 px wide": true,
+      "Caption saved as `post-<n>_caption.txt`; goal, format and rationale noted": true,
+      "Generation log (6.4) saved with the post": true
+    },
+    "notes": "Rendered with the app's compositor in headless Chrome. Slide 2: product hidden by hand. Slide 1 body grammar fix from QA.",
+    "review": "checks:\n  - item: Numbers and claims match label table 4.1\n    result: pass\n    note: \"Only 'bisglicinat' and '180 kapsula' from the label; no dose per capsule.\"\n  - item: No prices, discounts, codes, dates or quotes\n    result: pass\n    note: None present on slides or in caption.\n  - item: Health claims only in 4.4 wording\n    result: pass\n    note: \"'doprinosi smanjenju umora i iscrpljenosti' and 'doprinosi normalnoj funkciji mišića i živčanog sustava' match 4.4. No sleep claim. Slide 4 names other forms without any superiority claim.\"\n  - item: MOXY caffeine warning\n    result: n/a\n    note: MOXY not shown.\n  - item: Product cut-out and logo are original files\n    result: pass\n    note: \"Original magnesium-chelate-180-caps-transparent.png and gymbeam-logo-white-1080.png, unaltered. The cut-out has a faint white fringe at its base on the black background (asset matting); acceptable, kept by user decision.\"\n  - item: People photographically real, no AI artefacts\n    result: n/a\n    note: No people and no generated scene.\n  - item: Colours from section 5\n    result: pass\n    note: \"#111 background, white text, #FF8C32 key words; one orange per element.\"\n  - item: Logo placement and size, one per slide\n    result: pass\n    note: White logo top-right on all 6 slides, ~20% width, clear space OK.\n  - item: Light and shadow on composited product\n    result: pass\n    note: Flat dark background; packshot's own soft shadow reads naturally.\n  - item: Person identity consistent\n    result: n/a\n    note: No people.\n  - item: Standard Croatian, diacritics, formal vi\n    result: pass\n    note: \"Formal 'vi' throughout (Listajte, provjerite, Spremite, Pošaljite). Diacritics render correctly; in Anton the caron on Š/Č sits close to the line above (cosmetic).\"\n  - item: Hook, CTA, hashtags\n    result: pass\n    note: \"Hook 39 chars with 💪; one save CTA 📌; #gymbeamhr #gbhealthy #gbfit.\"\n  - item: Spelling and grammar\n    result: pass\n    note: Slide 1 body fixed (see proofreading); no other errors found.\n  - item: On-image text matches caption facts\n    result: pass\n    note: Bisglicinat, 180 kapsula and both claims identical on slides and in caption.\n  - item: Size, aspect ratio, safe zones\n    result: pass\n    note: 6 × 1080×1350; text inside 72 px margins and the 3:4 grid crop.\n  - item: File naming\n    result: pass\n    note: post-1_carousel_01.png … post-1_carousel_06.png.\n  - item: Caption file and rationale\n    result: pass\n    note: post-1_caption.txt and README with goal, format, rationale.\n  - item: Generation log saved\n    result: pass\n    note: generation-log.json and run.json included; no image model used for this post.\nproofreading:\n  - original: \"Listajte i provjerite koliko ih vi još vjerujete.\"\n    fix: \"Listajte i provjerite u koliko njih još vjerujete.\"\n    why: \"'vjerovati' takes 'u + akuzativ' or the dative, not the accusative 'ih'. Applied before export.\"\nverdict: ready\nsummary: \"Compliant and on-brand. One grammar fix on slide 1 applied. Cosmetic: tight Anton diacritics and a slight cut-out fringe, both accepted. Note: the strikethrough-myth styling from K1 is not supported by the compositor, so myths render as orange headlines.\"\n"
+  },
+  "demo": true
+}

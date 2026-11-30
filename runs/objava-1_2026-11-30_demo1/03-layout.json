@@ -1,0 +1,179 @@
+{
+  "frames": [
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": true,
+        "x": 70,
+        "y": 94,
+        "h": 42
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "MIT ILI ČINJENICA",
+      "headline": "3 mita o **magneziju** koja i dalje slušamo",
+      "body": "Listajte i provjerite u koliko njih još vjerujete.",
+      "specs": [],
+      "badge": "",
+      "footer": "LISTAJTE →",
+      "legal": "",
+      "counter": "01 / 06",
+      "sceneId": null
+    },
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": false,
+        "x": 70,
+        "y": 94,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "MIT 1",
+      "headline": "Magnezij trebaju **samo sportaši**",
+      "body": "Činjenica: magnezij doprinosi smanjenju umora i iscrpljenosti, a umor ne bira samo sportaše.",
+      "specs": [],
+      "badge": "",
+      "footer": "LISTAJTE →",
+      "legal": "",
+      "counter": "02 / 06",
+      "sceneId": null
+    },
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": false,
+        "x": 70,
+        "y": 94,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "MIT 2",
+      "headline": "Magnezij je **samo za grčeve**",
+      "body": "Činjenica: magnezij doprinosi normalnoj funkciji mišića i živčanog sustava.",
+      "specs": [],
+      "badge": "",
+      "footer": "LISTAJTE →",
+      "legal": "",
+      "counter": "03 / 06",
+      "sceneId": null
+    },
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": false,
+        "x": 70,
+        "y": 94,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "MIT 3",
+      "headline": "Svi oblici magnezija **su isti**",
+      "body": "Činjenica: postoje različiti oblici, npr. citrat, oksid i bisglicinat. Na etiketi provjerite koji uzimate.",
+      "specs": [],
+      "badge": "",
+      "footer": "LISTAJTE →",
+      "legal": "",
+      "counter": "04 / 06",
+      "sceneId": null
+    },
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": true,
+        "x": 70,
+        "y": 94,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "NAŠ IZBOR",
+      "headline": "Magnesium Chelate u obliku **bisglicinata**",
+      "body": "GymBeam Magnesium Chelate: magnezij bisglicinat, 180 kapsula u pakiranju.",
+      "specs": [],
+      "badge": "",
+      "footer": "LISTAJTE →",
+      "legal": "",
+      "counter": "05 / 06",
+      "sceneId": null
+    },
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "dark",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/magnesium-chelate-180-caps-transparent.png",
+        "show": true,
+        "x": 70,
+        "y": 94,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-right",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "ZA KASNIJE",
+      "headline": "Spremite objavu i **podsjetite se**",
+      "body": "Pošaljite je i nekome tko još vjeruje u mit broj 1.",
+      "specs": [],
+      "badge": "",
+      "footer": "GYMBEAM.HR",
+      "legal": "",
+      "counter": "06 / 06",
+      "sceneId": null
+    }
+  ],
+  "scenes": []
+}

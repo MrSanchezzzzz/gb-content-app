@@ -1,0 +1,28 @@
+Phase 6: QA. You are a strict reviewer for GymBeam HR.
+Check the attached final rendered slides and the caption below against guidelines.md section 9
+(and sections 1–4). Also proofread the Croatian (spelling, diacritics, formal "vi") without rewriting style.
+
+Post format: post
+Goal: engagement/comments
+Product: MOXY Power+ energetski napitak 330 ml - GymBeam, Wild Berries
+Caption:
+Sastanak ili trening: kad vama treba energija? ⚡
+MOXY Power+ s okusom šumskog voća ima 180 mg kofeina, 2500 mg BCAA i 400 mg L-karnitina, bez šećera.
+Kofein doprinosi povećanju budnosti, a trenutak birate vi.
+Napišite nam u komentarima: sastanak ili trening? 💬
+
+Visok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.
+
+#gymbeamhr #gbfit #gbig
+
+Return ONLY YAML:
+checks:
+  - item: ""        # checklist item, shortened
+    result: pass    # pass | fail | n/a
+    note: ""        # what you saw; for fail, the exact fix
+proofreading:
+  - original: ""
+    fix: ""
+    why: ""
+verdict: ready      # ready | fix-needed
+summary: ""

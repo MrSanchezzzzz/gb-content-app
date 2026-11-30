@@ -1,0 +1,15 @@
+Phase 2: Brand analysis.
+Using the input files and the attached @gymbeamhr feed screenshots, write a concise brand analysis
+for the brief below (Markdown, max ~450 words, English with Croatian examples quoted as-is).
+Cover: tone of voice, audience, recurring themes, visual style and colours, how products and people
+are shown, and 3–5 concrete implications for this brief. Mark each point [V] (verified, cite the file
+or URL) or [A] (assumption). List any source you could not access.
+
+Brief:
+Product: Hidrolizirani kolagen RunCollg® - GymBeam, okus naranče (500 g)
+Format type: story
+Goal: product interest
+Audience: Aktivne žene 25–40 koje paze na prehranu i vole jednostavne jutarnje rutine
+Season / date: studeni 2026., kraj godine i ulazak u prosinac
+Links / sources: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/
+Extra notes: Jutarnja rutina / smoothie s okusom naranče u 4–5 story kadrova, završni kadar sa stickerom (poll ili link na proizvod). Kolagen nema odobrenu zdravstvenu tvrdnju: bez obećanja za kožu, zglobove ili kosu; govori o rutini, okusu i 'uz aktivan život'. Max ~15 riječi po kadru.

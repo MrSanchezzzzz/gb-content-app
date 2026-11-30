@@ -1,0 +1,180 @@
+{
+  "frames": [
+    {
+      "w": 1080,
+      "h": 1920,
+      "bg": "scene",
+      "overlay": 0.55,
+      "product": {
+        "file": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+        "show": true,
+        "x": 72,
+        "y": 78,
+        "h": 40
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-left",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "Jutro koje miriše na **naranču**",
+      "body": "",
+      "specs": [],
+      "badge": "",
+      "footer": "",
+      "legal": "",
+      "counter": "1/5",
+      "sceneId": "S1"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "bg": "scene",
+      "overlay": 0.55,
+      "product": {
+        "file": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+        "show": true,
+        "x": 28,
+        "y": 78,
+        "h": 32
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-left",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "Dodajte RunCollg® kolagen u **smoothie**",
+      "body": "",
+      "specs": [],
+      "badge": "",
+      "footer": "",
+      "legal": "",
+      "counter": "2/5",
+      "sceneId": "S2"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "bg": "scene",
+      "overlay": 0.55,
+      "product": {
+        "file": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+        "show": true,
+        "x": 72,
+        "y": 78,
+        "h": 36
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-left",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "**500 g** s okusom naranče",
+      "body": "",
+      "specs": [],
+      "badge": "",
+      "footer": "",
+      "legal": "",
+      "counter": "3/5",
+      "sceneId": "S3"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "bg": "scene",
+      "overlay": 0.7,
+      "product": {
+        "file": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+        "show": false,
+        "x": 50,
+        "y": 78,
+        "h": 32
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-left",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "Kako vi pijete **kolagen?** Smoothie ili voda?",
+      "body": "",
+      "specs": [],
+      "badge": "",
+      "footer": "",
+      "legal": "",
+      "counter": "4/5",
+      "sceneId": "S3"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "bg": "orange",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+        "show": true,
+        "x": 50,
+        "y": 70,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "bottom-center",
+        "width": 40
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "RunCollg® kolagen, okus naranče. Link u bio",
+      "body": "",
+      "specs": [],
+      "badge": "",
+      "footer": "",
+      "legal": "",
+      "counter": "5/5"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, two fresh orange halves and a wooden cutting board, clear empty space on the right half of the counter for a stand-up pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+      "negative": "",
+      "aspect": "9:16",
+      "attempts": [
+        "uploaded:scenes/S1.png"
+      ],
+      "selected": 0
+    },
+    {
+      "id": "S2",
+      "prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, glass blender jar with orange slices and ice cubes, a measuring scoop resting beside it, clear empty space on the left for a pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+      "negative": "",
+      "aspect": "9:16",
+      "attempts": [
+        "uploaded:scenes/S2.png"
+      ],
+      "selected": 0
+    },
+    {
+      "id": "S3",
+      "prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, tall glass of creamy orange smoothie with a paper straw and an orange slice on the rim, clear empty space on the right for a pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+      "negative": "",
+      "aspect": "9:16",
+      "attempts": [
+        "uploaded:scenes/S3.png"
+      ],
+      "selected": 0
+    }
+  ]
+}

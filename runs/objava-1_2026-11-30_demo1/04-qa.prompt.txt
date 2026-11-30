@@ -1,0 +1,28 @@
+Phase 6: QA. You are a strict reviewer for GymBeam HR.
+Check the attached final rendered slides and the caption below against guidelines.md section 9
+(and sections 1–4). Also proofread the Croatian (spelling, diacritics, formal "vi") without rewriting style.
+
+Post format: carousel
+Goal: education/saves
+Product: Magnezijev kelat - GymBeam (180 kapsula)
+Caption:
+3 mita o magneziju koja i dalje slušamo 💪
+Magnezij doprinosi smanjenju umora i iscrpljenosti te normalnoj funkciji mišića.
+GymBeam Magnesium Chelate je magnezij u obliku bisglicinata, 180 kapsula u pakiranju.
+✅ provjerite oblik magnezija na etiketi
+✅ uvedite ga u svoju dnevnu rutinu
+📌 Spremite objavu za kasnije
+
+#gymbeamhr #gbhealthy #gbfit
+
+Return ONLY YAML:
+checks:
+  - item: ""        # checklist item, shortened
+    result: pass    # pass | fail | n/a
+    note: ""        # what you saw; for fail, the exact fix
+proofreading:
+  - original: ""
+    fix: ""
+    why: ""
+verdict: ready      # ready | fix-needed
+summary: ""

@@ -1,0 +1,196 @@
+format: reel
+concept_id: C1
+variants:
+- id: R1
+  name: Step-by-step smoothie
+  idea: 'Four calm frames that show exactly how the pouch fits into a morning: counter, blender, glass,
+    poll.'
+  duration_s: 15
+  production: motion-graphics
+  audio: soft upbeat acoustic morning track from the Instagram library
+  voiceover_hr: ''
+  shots:
+  - t: 0.0–3.0
+    visual: pouch on a sunny kitchen counter with orange halves
+    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning
+      window light from the left, white counter, two fresh orange halves and a wooden cutting board, clear
+      empty space on the right half of the counter for a stand-up pouch, colour palette white, warm orange
+      #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging,
+      9:16'
+    motion: slow push-in
+    on_screen_text_hr: Jutro koje miriše na **naranču**
+    product: composited cut-out, right, 40% frame height
+  - t: 3.0–6.0
+    visual: blender with orange slices and ice, ready to blend
+    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning
+      window light from the left, white counter, glass blender jar with orange slices and ice cubes, a
+      measuring scoop resting beside it, clear empty space on the left for a pouch, colour palette white,
+      warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos,
+      no packaging, 9:16'
+    motion: gentle pan right
+    on_screen_text_hr: Dodajte RunCollg® kolagen u **smoothie**
+    product: composited cut-out, left, 32% frame height
+  - t: 6.0–10.0
+    visual: finished orange smoothie in a tall glass next to the pouch
+    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning
+      window light from the left, white counter, tall glass of creamy orange smoothie with a paper straw
+      and an orange slice on the rim, clear empty space on the right for a pouch, colour palette white,
+      warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos,
+      no packaging, 9:16'
+    motion: slow zoom out
+    on_screen_text_hr: Okus naranče, **500 g** u pakiranju
+    product: composited cut-out, right, 36% frame height
+  - t: 10.0–13.0
+    visual: same glass, poll sticker area in the lower middle
+    image_or_video_prompt: ''
+    motion: hold
+    on_screen_text_hr: Kako vi pijete **kolagen**? Smoothie ili voda?
+    product: none
+  end_card: &id001
+    text_hr: RunCollg® kolagen, okus naranče. Link u bio
+    logo: gymbeam-logo-white.svg, bottom-center
+    legal_hr: ''
+  cover_frame: Shot 1, title 'Jutro koje miriše na naranču'
+  caption_hr: 'Jutro koje miriše na naranču 🍊
+
+    Hidrolizirani kolagen RunCollg® s okusom naranče lako ćete uklopiti u jutarnji smoothie.
+
+    Probajte ga uz voće, jogurt ili samo s vodom.
+
+    🛒 Link u bio
+
+    '
+  hashtags: &id002
+  - '#gymbeamhr'
+  - '#gbwomen'
+  - '#gbhealthy'
+  goal_fit: Shows the product in use step by step, which lowers the barrier to buying; the poll gets a
+    tap, the end card sends to the link.
+  self_check: &id003
+    facts_verified: true
+    no_invented_prices_quotes: true
+    claims_compliant: true
+    vi_form_and_diacritics: true
+    prompt_has_no_text_or_logo: true
+    hook_in_first_2s: true
+    text_in_safe_zone: true
+- id: R2
+  name: Morning timeline
+  idea: Same scenes, but every frame is time-stamped (07:00, 07:05, 07:10) like a routine diary, which
+    makes it feel quick and doable.
+  duration_s: 15
+  production: motion-graphics
+  audio: soft upbeat acoustic morning track from the Instagram library
+  voiceover_hr: ''
+  shots:
+  - t: 0.0–3.0
+    visual: pouch on a sunny kitchen counter with orange halves
+    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning
+      window light from the left, white counter, two fresh orange halves and a wooden cutting board, clear
+      empty space on the right half of the counter for a stand-up pouch, colour palette white, warm orange
+      #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging,
+      9:16'
+    motion: slow push-in
+    on_screen_text_hr: '**07:00** Jutro počinje u kuhinji'
+    product: composited cut-out, right, 40% frame height
+  - t: 3.0–6.0
+    visual: blender with orange slices and ice, ready to blend
+    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning
+      window light from the left, white counter, glass blender jar with orange slices and ice cubes, a
+      measuring scoop resting beside it, clear empty space on the left for a pouch, colour palette white,
+      warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos,
+      no packaging, 9:16'
+    motion: gentle pan right
+    on_screen_text_hr: '**07:05** RunCollg® u smoothie'
+    product: composited cut-out, left, 32% frame height
+  - t: 6.0–10.0
+    visual: finished orange smoothie in a tall glass next to the pouch
+    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning
+      window light from the left, white counter, tall glass of creamy orange smoothie with a paper straw
+      and an orange slice on the rim, clear empty space on the right for a pouch, colour palette white,
+      warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos,
+      no packaging, 9:16'
+    motion: slow zoom out
+    on_screen_text_hr: '**07:10** Okus naranče u čaši'
+    product: composited cut-out, right, 36% frame height
+  - t: 10.0–13.0
+    visual: same glass, poll sticker area in the lower middle
+    image_or_video_prompt: ''
+    motion: hold
+    on_screen_text_hr: Kada je vaše **jutro**? Prije ili poslije 7?
+    product: none
+  end_card: *id001
+  cover_frame: Shot 1, title '07:00'
+  caption_hr: 'Jutarnja rutina u 10 minuta ⏰
+
+    Hidrolizirani kolagen RunCollg® s okusom naranče, 500 g, lako se uklopi u smoothie.
+
+    Probajte ga uz voće ili jogurt.
+
+    🛒 Link u bio
+
+    '
+  hashtags: *id002
+  goal_fit: The timeline makes the routine feel effortless; the poll is about the viewer's morning, so
+    it is less product-focused than R1.
+  self_check: *id003
+- id: R3
+  name: Orange close-ups
+  idea: Tight macro shots (juicy orange cut, smoothie swirl, pouch detail) with minimal text, for a sensory,
+    appetising feel.
+  duration_s: 15
+  production: motion-graphics
+  audio: soft upbeat acoustic morning track from the Instagram library
+  voiceover_hr: ''
+  shots:
+  - t: 0.0–2.5
+    visual: macro of an orange being cut, juice droplets
+    image_or_video_prompt: 'Macro photo, vertical 9:16, fresh orange cut in half on a white board, juice
+      droplets, bright morning light, clear empty space in the upper right for a pouch, colour palette
+      white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no
+      logos, no packaging, 9:16'
+    motion: fast push-in
+    on_screen_text_hr: '**Naranča** za jutro'
+    product: composited cut-out, right, 30% frame height
+  - t: 2.5–6.0
+    visual: macro of orange smoothie swirling in a glass
+    image_or_video_prompt: 'Macro photo, vertical 9:16, creamy orange smoothie swirling in a clear glass,
+      soft window light, white background, colour palette white, warm orange #FF8C32 and soft grey, 35mm
+      photography, shallow depth of field, no text, no logos, no packaging, 9:16'
+    motion: slow rotate
+    on_screen_text_hr: RunCollg® kolagen, okus naranče
+    product: none
+  - t: 6.0–10.0
+    visual: pouch on white counter with orange slices around it
+    image_or_video_prompt: 'Realistic product-lifestyle photo, vertical 9:16, white counter with orange
+      slices arranged in a loose arc, clear empty space in the centre for a stand-up pouch, colour palette
+      white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no
+      logos, no packaging, 9:16'
+    motion: slow zoom out
+    on_screen_text_hr: '**500 g** u pakiranju'
+    product: composited cut-out, center, 45% frame height
+  - t: 10.0–13.0
+    visual: same scene, poll sticker area
+    image_or_video_prompt: ''
+    motion: hold
+    on_screen_text_hr: Smoothie ili **voda**?
+    product: none
+  end_card: *id001
+  cover_frame: Shot 1, title 'Naranča za jutro'
+  caption_hr: 'Naranča za jutro 🍊
+
+    Hidrolizirani kolagen RunCollg® s okusom naranče, 500 g.
+
+    Probajte ga u smoothieju ili samo s vodom.
+
+    🛒 Link u bio
+
+    '
+  hashtags: *id002
+  goal_fit: Very appetising and strong for the flavour, but it explains the routine less clearly than
+    R1.
+  self_check: *id003
+recommendation:
+  pick: R1
+  reason: Clearest how-to for the product, kitchen setting matches the feed, short text per frame and
+    a poll that is about the product itself.

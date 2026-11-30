@@ -1,0 +1,99 @@
+brief:
+  product: MOXY Power+ energetski napitak 330 ml - GymBeam, Wild Berries
+  type: post
+  goal: engagement/comments
+  audience: Studenti i uredski radnici 20–35 kojima treba energija za trening nakon posla
+  season: studeni 2026., kraj godine i ulazak u prosinac
+  notes: '''This or that'' / relatable humour pitanje koje traži komentar (npr. kad ti treba energija:
+    jutarnji sastanak ili večernji trening?). Label činjenice: 2500 mg BCAA, 400 mg L-karnitina, 180 mg
+    kofeina, 0 šećera. Obavezno upozorenje: ''Visok udio kofeina. Ne preporučuje se djeci, trudnicama
+    i dojiljama.'' Ne prikazivati djecu ni alkohol, ne poticati više limenki.'
+concepts:
+- id: C1
+  title: Meeting or workout?
+  angle: engagement
+  concept: 'A split ''this or that'' image: left half a 9 am office meeting, right half a 6 pm gym session,
+    with the real MOXY can composited in the centre. The headline asks which moment the viewer needs energy
+    for, so answering is a one-word comment.'
+  highlights:
+    hook_hr: Jutarnji sastanak ili večernji trening?
+    key_message_hr: Kofein doprinosi povećanju budnosti, za trenutak koji vama treba.
+    product_facts:
+    - fact: 2500 mg BCAA
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: 400 mg L-karnitina
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: 180 mg kofeina
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: 0 šećera
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: 330 ml, okus šumskog voća
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: Kofein doprinosi povećanju budnosti
+      source: guidelines.md 4.4 (EU Reg. 432/2012)
+    visual_idea: Two photographic halves (bright office, moody industrial gym), thin mauve divider, can
+      centred with soft shadow, 'ILI' in an orange circle, ruled spec list echoing the can at the bottom,
+      caffeine warning in small Inter. Logo bottom-left.
+    cta_hr: 'Napišite nam u komentarima: sastanak ili trening? 💬'
+    why_it_fits: The engagement pattern for MOXY in guidelines.md 8 ('this or that', 'when do you need
+      energy?'); gym and office settings match the feed's two photo styles.
+  goal_fit: A binary question with two labelled sides makes commenting effortless; an A/B answer is the
+    highest-volume comment format.
+  risks: Caffeine warning must be legible on image or in caption. No people drinking more than one can,
+    no kids. The can must be the real cut-out, not regenerated.
+- id: C2
+  title: 'POV: 17:30 slump'
+  angle: meme
+  concept: 'A POV meme: a desk at 17:30, laptop still open, gym bag by the chair, and the MOXY can on
+    the desk. The rounded dark pill overlay reads like the feed''s ''POV: ISKORISTIO BLACK FRIDAY'' post.
+    The caption asks followers what their 17:30 looks like.'
+  highlights:
+    hook_hr: 'POV: 17:30 je, a trening je u 18:00'
+    key_message_hr: 'Za trening nakon posla: 180 mg kofeina i 0 šećera.'
+    product_facts:
+    - fact: 180 mg kofeina
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: 0 šećera
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: 2500 mg BCAA
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: Kofein doprinosi povećanju budnosti
+      source: guidelines.md 4.4 (EU Reg. 432/2012)
+    visual_idea: Phone-shot office desk in late-afternoon light, gym bag and the can, dark rounded pill
+      with white text and a red '!' badge (feed-1.png style). No faces needed.
+    cta_hr: Je li i vaš trening nakon posla? Napišite nam u komentarima 💬
+    why_it_fits: Copies a proven feed format (POV pill overlay, feed-1.png) and the brand's light relatable
+      humour.
+  goal_fit: Relatable memes get comments ('ovo sam ja') and tags; the question invites people to describe
+    their own routine.
+  risks: POV humour must not glorify exhaustion or replacing sleep with caffeine. Caffeine warning required.
+- id: C3
+  title: December energy calendar
+  angle: seasonal
+  concept: A December planner page with packed days (deadline, team dinner, leg day, gift shopping) and
+    the can resting on the planner. The headline asks which December day needs the most energy, using
+    the calendar as a comment prompt.
+  highlights:
+    hook_hr: Koji vam je dan u prosincu najnaporniji?
+    key_message_hr: Prosinac je pun, a MOXY Power+ ima 180 mg kofeina i 0 šećera.
+    product_facts:
+    - fact: 180 mg kofeina
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: 0 šećera
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: 330 ml, okus šumskog voća
+      source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+    - fact: Kofein doprinosi povećanju budnosti
+      source: guidelines.md 4.4 (EU Reg. 432/2012)
+    visual_idea: Flat-lay of a paper planner on a wooden desk, orange sticky notes, small fairy lights,
+      can label to camera. Warm holiday palette with mauve accent.
+    cta_hr: Napišite nam svoj najnaporniji dan u komentarima 💬
+    why_it_fits: Seasonal hook like the feed's 'Merry Fitmas' and holiday captions; MOXY as a practical
+      helper, not hype.
+  goal_fit: Open questions get longer comments but fewer of them than a binary choice.
+  risks: Do not pair the can with the 'team dinner' in a way that suggests alcohol. Caffeine warning required.
+    No dates or promos.
+recommendation:
+  pick: C1
+  reason: A binary 'this or that' is the easiest possible comment and is the exact pattern guidelines.md
+    8 suggests for MOXY; the split layout also shows both brand photo styles and the full spec list.

@@ -1,0 +1,85 @@
+[
+  {
+    "at": "2026-11-30T15:31:14.000Z",
+    "phase": "brief",
+    "kind": "human",
+    "detail": {
+      "choice": "brief approved by Kazinaki"
+    }
+  },
+  {
+    "at": "2026-11-30T15:45:00.000Z",
+    "phase": "analysis",
+    "kind": "llm",
+    "detail": {
+      "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+      "prompt": "Phase 2: Brand analysis.\nUsing the input files and the attached @gymbeamhr feed screenshots, write a concise brand analysis\nfor the brief below (Markdown, max ~450 words, English with Croatian examples quoted as-is).\nCover: tone of voice, audience, recurring themes, visual style and colours, how products and people\nare shown, and 3–5 concrete implications for this brief. Mark each point [V] (verified, cite the file\nor URL) or [A] (assumption). List any source you could not access.\n\nBrief:\nProduct: Magnezijev kelat - GymBeam (180 kapsula)\nFormat type: carousel\nGoal: education/saves\nAudience: Zaposleni rekreativci 25–40 koji treniraju 3–4x tjedno i osjećaju umor krajem godine\nSeason / date: studeni 2026., kraj godine i ulazak u prosinac\nLinks / sources: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/ · https://gymbeam.hr/bestselleri\nExtra notes: Myth vs fact / '3 stvari koje niste znali' format. Ključna poruka: bisglicinat (kelat) oblik magnezija. Koristi samo odobrene tvrdnje iz guidelines 4.4 (umor i iscrpljenost, funkcija mišića). Bez tvrdnji o snu i bez doza po porciji. Numeriraj slajdove, zadnji slajd CTA 'spremi za kasnije' + logo.",
+      "inputs": "system context files + 6 feed screenshots + product packshot"
+    }
+  },
+  {
+    "at": "2026-11-30T15:55:00.000Z",
+    "phase": "plan",
+    "kind": "llm",
+    "detail": {
+      "template": "01-concepts.md",
+      "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+      "prompt": "You are a senior social media creative for GymBeam Hrvatska (@gymbeamhr).\nRead the input files listed above first. guidelines.md is binding: any concept\nthat breaks section 1 (non-negotiables) is invalid.\n\nBrief\n- Product: Magnezijev kelat - GymBeam (180 kapsula)\n- Format type: carousel\n- Goal: education/saves\n- Audience: Zaposleni rekreativci 25–40 koji treniraju 3–4x tjedno i osjećaju umor krajem godine\n- Season / date: studeni 2026., kraj godine i ulazak u prosinac\n- Extra notes: Myth vs fact / '3 stvari koje niste znali' format. Ključna poruka: bisglicinat (kelat) oblik magnezija. Koristi samo odobrene tvrdnje iz guidelines 4.4 (umor i iscrpljenost, funkcija mišića). Bez tvrdnji o snu i bez doza po porciji. Numeriraj slajdove, zadnji slajd CTA 'spremi za kasnije' + logo.\nLinks: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/ · https://gymbeam.hr/bestselleri\n\nTask\nPropose exactly 3 concept variants for one Instagram carousel that serves the goal.\nMake the 3 clearly different in angle (e.g. one educational, one humorous/relatable,\none lifestyle/aspirational), not three wordings of the same idea.\n\nRules\n- Use only product facts you can see on the label or in the input files. List each\n  fact you use with its source. If a fact is not verified, do not use it.\n- Health claims only with the wording in guidelines.md 4.4. Collagen: no health claims.\n  MOXY: caffeine warning required.\n- No prices, discounts, codes, dates or real-person quotes unless given in Extra notes.\n- Copy snippets in Croatian, formal \"vi\". Everything else in English.\n- Each concept must be producible with: an image model for the scene, the real\n  product cut-out composited in, and text/logo added in layout.\n\nOutput\nReturn ONLY the YAML below, no prose before or after. Save it as\nruns/2026-11-30_demo1/01-concepts.yaml.\nFollow exactly this YAML schema:\n```yaml\nbrief:\n  product: \"\"\n  type: \"\"            # post | carousel | reel | story\n  goal: \"\"\n  audience: \"\"\n  season: \"\"\n  notes: \"\"\nconcepts:\n  - id: C1\n    title: \"\"                 # 2–5 words, English\n    angle: \"\"                 # educational | humour | lifestyle | seasonal | meme | ...\n    concept: \"\"               # 2–3 sentences: what the viewer sees and why they care\n    highlights:\n      hook_hr: \"\"             # first line / first frame text, Croatian, ≤ 80 chars\n      key_message_hr: \"\"      # one sentence the viewer should remember\n      product_facts:          # only verified facts\n        - fact: \"\"\n          source: \"\"          # e.g. \"label: assets/products/moxy-...png\" or a URL\n      visual_idea: \"\"         # setting, product placement, people (if any), palette\n      cta_hr: \"\"              # matched to goal, using guidelines.md section 3 phrasings\n      why_it_fits: \"\"         # 1–2 sentences linking to brand evidence (feed/research)\n    goal_fit: \"\"              # how it moves the stated goal (saves, comments, clicks...)\n    risks: \"\"                 # compliance or production risks and how to avoid them\n  - id: C2\n    # same fields\n  - id: C3\n    # same fields\nrecommendation:\n  pick: C1                   # the model's pick\n  reason: \"\"\n```"
+    }
+  },
+  {
+    "at": "2026-11-30T15:35:56.000Z",
+    "phase": "plan",
+    "kind": "human",
+    "detail": {
+      "pick": "C1",
+      "edits": "",
+      "modelPick": "C1"
+    }
+  },
+  {
+    "at": "2026-11-30T16:10:00.000Z",
+    "phase": "copy",
+    "kind": "llm",
+    "detail": {
+      "template": "recipe/templates/02-carousel.md",
+      "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+      "prompt": "You are a senior social media creative and art director for GymBeam Hrvatska (@gymbeamhr).\nRead the input files first. guidelines.md is binding.\n\nChosen concept:\nid: C1\ntitle: 'Magnesium: myth vs fact'\nangle: educational\nconcept: A 6-slide myth-vs-fact carousel on the black feed template. Each middle slide busts one common\n  belief about magnesium with a label fact or an authorised claim, and the real tub appears on slide 1\n  and 5. Viewers save it as a quick reference before stocking up for winter.\nhighlights:\n  hook_hr: 3 mita o magneziju koja i dalje slušamo\n  key_message_hr: 'Magnezij doprinosi smanjenju umora i iscrpljenosti, a oblik je važan: ovaj je bisglicinat.'\n  product_facts:\n  - fact: 'Magnesium Chelate, form: bisglycinate'\n    source: 'label: assets/products/magnesium-chelate-180-caps.png'\n  - fact: 180 kapsula, net wt. 162 g\n    source: 'label: assets/products/magnesium-chelate-180-caps.png'\n  - fact: Magnezij doprinosi smanjenju umora i iscrpljenosti\n    source: guidelines.md 4.4 (EU Reg. 432/2012)\n  - fact: Magnezij doprinosi normalnoj funkciji mišića\n    source: guidelines.md 4.4 (EU Reg. 432/2012)\n  - fact: Magnezij doprinosi normalnoj funkciji živčanog sustava\n    source: guidelines.md 4.4 (EU Reg. 432/2012)\n  visual_idea: Black background with subtle grid, kicker 'MIT ILI ČINJENICA' top-left, white logo top-right,\n    heavy condensed headlines with orange key words, MIT in grey strikethrough vs ČINJENICA in an orange-red\n    label-style box echoing 'BISGLYCINATE'. Real tub cut-out on a tilted white card on slides 1 and 5.\n    Counter 01 / 06. No people.\n  cta_hr: Spremite objavu za kasnije 📌\n  why_it_fits: Reuses the feed's own educational carousel template (Horoskopski znakovi, feed-5.png) and\n    the brand's benefit-plus-proof voice; magnesium is a top-5 bestseller.\ngoal_fit: Myth-busting lists are reference content people save; the counter and 'spremite' CTA make saving\n  the obvious action.\nrisks: Myths must be framed as habits or beliefs, never as competitor claims. No absorption or 'better\n  than' claims about bisglycinate (not verified). No sleep claim. Use only 4.4 wording.\n\nExtra suggestions from the user:\n(not given)\n\nTask\nTurn the chosen concept into 3 carousel variants of 6 slides each\n(1080×1350). Slide 1 is the hook and must work alone in the feed. The last slide\nis the CTA with the logo. Every slide uses one shared template so the set looks\nlike one piece. Reuse one scene/background across slides where possible to keep\ngeneration cheap and consistent; packshots on cards are fine.\n\nRules\n- Propose exactly 3 content variants that all execute the chosen concept but differ\n  in hook, visual composition and copy angle.\n- All on-image text and captions in Croatian, formal \"vi\", correct diacritics,\n  numbers with a space before units (\"180 mg\", \"do 80 %\").\n- Captions follow guidelines.md section 3: hook line with end emoji, 1–2 fact\n  sentences, optional ✅ list, one CTA matched to the goal, 2–6 lowercase hashtags\n  starting with #gymbeamhr and a #gb… segment tag.\n- Only verified product facts; health claims only per guidelines.md 4.4.\n- Image prompts describe the SCENE ONLY (guidelines.md 6.2): English, no text,\n  no logos, no packaging. Mark exactly where the real product cut-out goes.\n- Text and logo are placed in layout, so specify them in the layout fields,\n  never inside image prompts.\n- Fill in the self-check honestly. If any item fails, fix the variant before output.\n- Return ONLY the YAML, no prose.\n\nFollow exactly this YAML schema:\n```yaml\nformat: carousel\nconcept_id: C1\nvariants:\n  - id: K1\n    name: \"\"\n    idea: \"\"\n    template:                       # shared by all slides\n      background: \"\"                # e.g. \"solid #111, or scene photo with 60% dark overlay\"\n      grid: \"\"                      # margins, kicker top-left, logo top-right, counter bottom-right\n      fonts: \"\"\n      colours: \"\"\n      logo: \"\"                      # file + position + width\n    slides:\n      - n: 1\n        role: hook                  # hook | point | fact | example | summary | cta\n        kicker_hr: \"\"               # small uppercase, optional\n        headline_hr: \"\"             # orange keywords in **double asterisks**\n        body_hr: \"\"                 # ≤ 25 words\n        visual: \"\"                  # what's on the slide: product cut-out, icon, scene crop\n        image_prompt: \"\"            # only if this slide needs a new generated scene; else \"\"\n        footer_hr: \"\"               # e.g. \"LISTAJTE →\"\n      - n: 2\n      # ... up to 6\n    caption_hr: |\n      ...\n    hashtags: [\"#gymbeamhr\", \"#gb...\"]\n    alt_text_hr: \"\"\n    goal_fit: \"\"\n    self_check:\n      facts_verified: true\n      no_invented_prices_quotes: true\n      claims_compliant: true\n      vi_form_and_diacritics: true\n      prompt_has_no_text_or_logo: true\n      slide1_works_alone: true\n  - id: K2\n  - id: K3\nrecommendation:\n  pick: K1\n  reason: \"\"\n```"
+    }
+  },
+  {
+    "at": "2026-11-30T15:38:54.000Z",
+    "phase": "copy",
+    "kind": "human",
+    "detail": {
+      "pick": "K1",
+      "edits": "",
+      "modelPick": "K1"
+    }
+  },
+  {
+    "at": "2026-11-30T16:25:00.000Z",
+    "phase": "visuals",
+    "kind": "human",
+    "detail": {
+      "edit": "slide 2: hide product (visual says no product)"
+    }
+  },
+  {
+    "at": "2026-11-30T16:40:00.000Z",
+    "phase": "qa",
+    "kind": "human",
+    "detail": {
+      "edit": "slide 1 body proofreading: 'koliko ih vi još vjerujete' -> 'u koliko njih još vjerujete'"
+    }
+  },
+  {
+    "at": "2026-11-30T16:45:00.000Z",
+    "phase": "qa",
+    "kind": "llm",
+    "detail": {
+      "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+      "prompt": "Phase 6: QA. You are a strict reviewer for GymBeam HR.\nCheck the attached final rendered slides and the caption below against guidelines.md section 9\n(and sections 1–4). Also proofread the Croatian (spelling, diacritics, formal \"vi\") without rewriting style.\n\nPost format: carousel\nGoal: education/saves\nProduct: Magnezijev kelat - GymBeam (180 kapsula)\nCaption:\n3 mita o magneziju koja i dalje slušamo 💪\nMagnezij doprinosi smanjenju umora i iscrpljenosti te normalnoj funkciji mišića.\nGymBeam Magnesium Chelate je magnezij u obliku bisglicinata, 180 kapsula u pakiranju.\n✅ provjerite oblik magnezija na etiketi\n✅ uvedite ga u svoju dnevnu rutinu\n📌 Spremite objavu za kasnije\n\n#gymbeamhr #gbhealthy #gbfit\n\nReturn ONLY YAML:\nchecks:\n  - item: \"\"        # checklist item, shortened\n    result: pass    # pass | fail | n/a\n    note: \"\"        # what you saw; for fail, the exact fix\nproofreading:\n  - original: \"\"\n    fix: \"\"\n    why: \"\"\nverdict: ready      # ready | fix-needed\nsummary: \"\""
+    }
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "frames": [
+    {
+      "w": 1080,
+      "h": 1350,
+      "bg": "scene",
+      "overlay": 0.55,
+      "product": {
+        "file": "assets/products/moxy-power-wild-berries-330ml-transparent.png",
+        "show": true,
+        "x": 64,
+        "y": 92,
+        "h": 38
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "bottom-left",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "Sastanak **ili** trening?",
+      "body": "Kada vama treba više budnosti?",
+      "specs": [
+        "2500 mg BCAA",
+        "400 mg L-karnitina",
+        "180 mg kofeina",
+        "0 šećera",
+        "330 ml"
+      ],
+      "badge": "",
+      "footer": "",
+      "legal": "Visok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.",
+      "counter": "",
+      "sceneId": "S1"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "prompt": "Realistic photo diptych split vertically down the middle, left half: bright modern office meeting table with an open laptop, notebook and a coffee cup in cool daylight, right half: industrial gym with dumbbells on a rubber floor in warm evening light, clear empty space at the centre bottom on the seam for a slim drink can, colour palette white, charcoal, warm orange #FF8C32 and muted mauve accents, 35mm photography, shallow depth of field, no people, no text, no logos, no packaging, 4:5",
+      "negative": "text, letters, logos, labels, product packaging, extra fingers, distorted hands, plastic skin, impossible proportions, airbrushed abs, overly sexualised poses, stock-photo smiles, neon cyberpunk, other brand logos, alcohol, children",
+      "aspect": "4:5",
+      "attempts": [
+        "uploaded:scenes/S1.png"
+      ],
+      "selected": 0
+    }
+  ]
+}

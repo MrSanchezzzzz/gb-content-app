@@ -1,0 +1,12 @@
+{
+  "anthropicKey": "",
+  "anthropicModel": "claude-opus-5-5",
+  "effort": "high",
+  "includeScreenshots": true,
+  "imageProvider": "openai",
+  "openaiKey": "",
+  "openaiModel": "gpt-image-2",
+  "openaiQuality": "high",
+  "geminiKey": "",
+  "geminiModel": "gemini-3.1-flash-image-preview"
+}

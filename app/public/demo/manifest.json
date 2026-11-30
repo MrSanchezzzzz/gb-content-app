@@ -1,0 +1,39 @@
+{
+  "note": "Pre-baked demo runs: the recipe executed phase by phase in a Claude chat (claude-opus-5-5) with human picks; scenes generated in ChatGPT. Loaded into localStorage/IndexedDB on first launch.",
+  "runs": [
+    {
+      "id": "2026-11-30_demo1",
+      "run": "2026-11-30_demo1/run.json",
+      "blobs": {
+        "run/2026-11-30_demo1/final/0": "2026-11-30_demo1/post-1_carousel_01.png",
+        "run/2026-11-30_demo1/final/1": "2026-11-30_demo1/post-1_carousel_02.png",
+        "run/2026-11-30_demo1/final/2": "2026-11-30_demo1/post-1_carousel_03.png",
+        "run/2026-11-30_demo1/final/3": "2026-11-30_demo1/post-1_carousel_04.png",
+        "run/2026-11-30_demo1/final/4": "2026-11-30_demo1/post-1_carousel_05.png",
+        "run/2026-11-30_demo1/final/5": "2026-11-30_demo1/post-1_carousel_06.png"
+      }
+    },
+    {
+      "id": "2026-11-30_demo2",
+      "run": "2026-11-30_demo2/run.json",
+      "blobs": {
+        "run/2026-11-30_demo2/scene/S1/demo": "2026-11-30_demo2/scene-S1.png",
+        "run/2026-11-30_demo2/final/0": "2026-11-30_demo2/post-2_image_01.png"
+      }
+    },
+    {
+      "id": "2026-11-30_demo3",
+      "run": "2026-11-30_demo3/run.json",
+      "blobs": {
+        "run/2026-11-30_demo3/scene/S1/demo": "2026-11-30_demo3/scene-S1.png",
+        "run/2026-11-30_demo3/scene/S2/demo": "2026-11-30_demo3/scene-S2.png",
+        "run/2026-11-30_demo3/scene/S3/demo": "2026-11-30_demo3/scene-S3.png",
+        "run/2026-11-30_demo3/final/0": "2026-11-30_demo3/post-3_story_01.png",
+        "run/2026-11-30_demo3/final/1": "2026-11-30_demo3/post-3_story_02.png",
+        "run/2026-11-30_demo3/final/2": "2026-11-30_demo3/post-3_story_03.png",
+        "run/2026-11-30_demo3/final/3": "2026-11-30_demo3/post-3_story_04.png",
+        "run/2026-11-30_demo3/final/4": "2026-11-30_demo3/post-3_story_05.png"
+      }
+    }
+  ]
+}

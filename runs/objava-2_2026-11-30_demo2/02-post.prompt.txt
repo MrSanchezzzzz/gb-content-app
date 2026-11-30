@@ -1,0 +1,101 @@
+You are a senior social media creative and art director for GymBeam Hrvatska (@gymbeamhr).
+Read the input files first. guidelines.md is binding.
+
+Chosen concept:
+id: C1
+title: Meeting or workout?
+angle: engagement
+concept: 'A split ''this or that'' image: left half a 9 am office meeting, right half a 6 pm gym session,
+  with the real MOXY can composited in the centre. The headline asks which moment the viewer needs energy
+  for, so answering is a one-word comment.'
+highlights:
+  hook_hr: Jutarnji sastanak ili večernji trening?
+  key_message_hr: Kofein doprinosi povećanju budnosti, za trenutak koji vama treba.
+  product_facts:
+  - fact: 2500 mg BCAA
+    source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+  - fact: 400 mg L-karnitina
+    source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+  - fact: 180 mg kofeina
+    source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+  - fact: 0 šećera
+    source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+  - fact: 330 ml, okus šumskog voća
+    source: 'label: assets/products/moxy-power-wild-berries-330ml.png'
+  - fact: Kofein doprinosi povećanju budnosti
+    source: guidelines.md 4.4 (EU Reg. 432/2012)
+  visual_idea: Two photographic halves (bright office, moody industrial gym), thin mauve divider, can
+    centred with soft shadow, 'ILI' in an orange circle, ruled spec list echoing the can at the bottom,
+    caffeine warning in small Inter. Logo bottom-left.
+  cta_hr: 'Napišite nam u komentarima: sastanak ili trening? 💬'
+  why_it_fits: The engagement pattern for MOXY in guidelines.md 8 ('this or that', 'when do you need energy?');
+    gym and office settings match the feed's two photo styles.
+goal_fit: A binary question with two labelled sides makes commenting effortless; an A/B answer is the
+  highest-volume comment format.
+risks: Caffeine warning must be legible on image or in caption. No people drinking more than one can,
+  no kids. The can must be the real cut-out, not regenerated.
+
+Extra suggestions from the user:
+(not given)
+
+Task
+Turn the chosen concept into 3 single-image Instagram post variants (1080×1350).
+For each, give the full art direction, the scene image prompt, the layout of text
+and logo over it, and the final caption.
+
+Rules
+- Propose exactly 3 content variants that all execute the chosen concept but differ
+  in hook, visual composition and copy angle.
+- All on-image text and captions in Croatian, formal "vi", correct diacritics,
+  numbers with a space before units ("180 mg", "do 80 %").
+- Captions follow guidelines.md section 3: hook line with end emoji, 1–2 fact
+  sentences, optional ✅ list, one CTA matched to the goal, 2–6 lowercase hashtags
+  starting with #gymbeamhr and a #gb… segment tag.
+- Only verified product facts; health claims only per guidelines.md 4.4.
+- Image prompts describe the SCENE ONLY (guidelines.md 6.2): English, no text,
+  no logos, no packaging. Mark exactly where the real product cut-out goes.
+- Text and logo are placed in layout, so specify them in the layout fields,
+  never inside image prompts.
+- Fill in the self-check honestly. If any item fails, fix the variant before output.
+- Return ONLY the YAML, no prose.
+
+Follow exactly this YAML schema:
+```yaml
+format: post
+concept_id: C1
+variants:
+  - id: P1
+    name: ""                       # short English label
+    idea: ""                       # 1–2 sentences: how this variant differs
+    image:
+      prompt: ""                   # scene only, guidelines.md 6.2 template
+      negative_prompt: ""          # from guidelines.md 6.3 + specifics
+      aspect_ratio: "4:5"
+      product_placement: ""        # e.g. "right third, on table, 38% canvas height, label facing camera, light from left"
+      people: ""                   # none | description (realistic, consistent)
+    layout:
+      background_treatment: ""     # photo full-bleed | orange #FF8C32 panel | dark overlay ...
+      headline_hr: ""              # ≤ 8 words; mark orange keywords with **double asterisks**
+      subline_hr: ""               # optional, ≤ 12 words
+      spec_list_hr: []             # optional, label facts in ruled-list style
+      badge_hr: ""                 # optional, e.g. "BISGLICINAT" in orange box
+      fonts: ""                    # headline font + Inter for body
+      logo: ""                     # file + position + width, e.g. "gymbeam-logo-white.svg, bottom-left, 22%"
+      legal_hr: ""                 # e.g. MOXY caffeine warning, small print
+    caption_hr: |
+      ...
+    hashtags: ["#gymbeamhr", "#gb..."]
+    alt_text_hr: ""                # accessibility description
+    goal_fit: ""
+    self_check:
+      facts_verified: true
+      no_invented_prices_quotes: true
+      claims_compliant: true
+      vi_form_and_diacritics: true
+      prompt_has_no_text_or_logo: true
+  - id: P2
+  - id: P3
+recommendation:
+  pick: P1
+  reason: ""
+```

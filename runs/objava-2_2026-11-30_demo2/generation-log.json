@@ -1,0 +1,97 @@
+[
+  {
+    "at": "2026-11-30T15:31:14.000Z",
+    "phase": "brief",
+    "kind": "human",
+    "detail": {
+      "choice": "brief approved by Kazinaki"
+    }
+  },
+  {
+    "at": "2026-11-30T15:45:00.000Z",
+    "phase": "analysis",
+    "kind": "llm",
+    "detail": {
+      "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+      "prompt": "Phase 2: Brand analysis.\nUsing the input files and the attached @gymbeamhr feed screenshots, write a concise brand analysis\nfor the brief below (Markdown, max ~450 words, English with Croatian examples quoted as-is).\nCover: tone of voice, audience, recurring themes, visual style and colours, how products and people\nare shown, and 3–5 concrete implications for this brief. Mark each point [V] (verified, cite the file\nor URL) or [A] (assumption). List any source you could not access.\n\nBrief:\nProduct: MOXY Power+ energetski napitak 330 ml - GymBeam, Wild Berries\nFormat type: post\nGoal: engagement/comments\nAudience: Studenti i uredski radnici 20–35 kojima treba energija za trening nakon posla\nSeason / date: studeni 2026., kraj godine i ulazak u prosinac\nLinks / sources: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/\nExtra notes: 'This or that' / relatable humour pitanje koje traži komentar (npr. kad ti treba energija: jutarnji sastanak ili večernji trening?). Label činjenice: 2500 mg BCAA, 400 mg L-karnitina, 180 mg kofeina, 0 šećera. Obavezno upozorenje: 'Visok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.' Ne prikazivati djecu ni alkohol, ne poticati više limenki.",
+      "inputs": "system context files + 6 feed screenshots + product packshot"
+    }
+  },
+  {
+    "at": "2026-11-30T15:55:00.000Z",
+    "phase": "plan",
+    "kind": "llm",
+    "detail": {
+      "template": "01-concepts.md",
+      "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+      "prompt": "You are a senior social media creative for GymBeam Hrvatska (@gymbeamhr).\nRead the input files listed above first. guidelines.md is binding: any concept\nthat breaks section 1 (non-negotiables) is invalid.\n\nBrief\n- Product: MOXY Power+ energetski napitak 330 ml - GymBeam, Wild Berries\n- Format type: post\n- Goal: engagement/comments\n- Audience: Studenti i uredski radnici 20–35 kojima treba energija za trening nakon posla\n- Season / date: studeni 2026., kraj godine i ulazak u prosinac\n- Extra notes: 'This or that' / relatable humour pitanje koje traži komentar (npr. kad ti treba energija: jutarnji sastanak ili večernji trening?). Label činjenice: 2500 mg BCAA, 400 mg L-karnitina, 180 mg kofeina, 0 šećera. Obavezno upozorenje: 'Visok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.' Ne prikazivati djecu ni alkohol, ne poticati više limenki.\nLinks: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/\n\nTask\nPropose exactly 3 concept variants for one Instagram post that serves the goal.\nMake the 3 clearly different in angle (e.g. one educational, one humorous/relatable,\none lifestyle/aspirational), not three wordings of the same idea.\n\nRules\n- Use only product facts you can see on the label or in the input files. List each\n  fact you use with its source. If a fact is not verified, do not use it.\n- Health claims only with the wording in guidelines.md 4.4. Collagen: no health claims.\n  MOXY: caffeine warning required.\n- No prices, discounts, codes, dates or real-person quotes unless given in Extra notes.\n- Copy snippets in Croatian, formal \"vi\". Everything else in English.\n- Each concept must be producible with: an image model for the scene, the real\n  product cut-out composited in, and text/logo added in layout.\n\nOutput\nReturn ONLY the YAML below, no prose before or after. Save it as\nruns/2026-11-30_demo2/01-concepts.yaml.\nFollow exactly this YAML schema:\n```yaml\nbrief:\n  product: \"\"\n  type: \"\"            # post | carousel | reel | story\n  goal: \"\"\n  audience: \"\"\n  season: \"\"\n  notes: \"\"\nconcepts:\n  - id: C1\n    title: \"\"                 # 2–5 words, English\n    angle: \"\"                 # educational | humour | lifestyle | seasonal | meme | ...\n    concept: \"\"               # 2–3 sentences: what the viewer sees and why they care\n    highlights:\n      hook_hr: \"\"             # first line / first frame text, Croatian, ≤ 80 chars\n      key_message_hr: \"\"      # one sentence the viewer should remember\n      product_facts:          # only verified facts\n        - fact: \"\"\n          source: \"\"          # e.g. \"label: assets/products/moxy-...png\" or a URL\n      visual_idea: \"\"         # setting, product placement, people (if any), palette\n      cta_hr: \"\"              # matched to goal, using guidelines.md section 3 phrasings\n      why_it_fits: \"\"         # 1–2 sentences linking to brand evidence (feed/research)\n    goal_fit: \"\"              # how it moves the stated goal (saves, comments, clicks...)\n    risks: \"\"                 # compliance or production risks and how to avoid them\n  - id: C2\n    # same fields\n  - id: C3\n    # same fields\nrecommendation:\n  pick: C1                   # the model's pick\n  reason: \"\"\n```"
+    }
+  },
+  {
+    "at": "2026-11-30T15:35:56.000Z",
+    "phase": "plan",
+    "kind": "human",
+    "detail": {
+      "pick": "C1",
+      "edits": "",
+      "modelPick": "C1"
+    }
+  },
+  {
+    "at": "2026-11-30T16:10:00.000Z",
+    "phase": "copy",
+    "kind": "llm",
+    "detail": {
+      "template": "recipe/templates/02-post.md",
+      "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+      "prompt": "You are a senior social media creative and art director for GymBeam Hrvatska (@gymbeamhr).\nRead the input files first. guidelines.md is binding.\n\nChosen concept:\nid: C1\ntitle: Meeting or workout?\nangle: engagement\nconcept: 'A split ''this or that'' image: left half a 9 am office meeting, right half a 6 pm gym session,\n  with the real MOXY can composited in the centre. The headline asks which moment the viewer needs energy\n  for, so answering is a one-word comment.'\nhighlights:\n  hook_hr: Jutarnji sastanak ili večernji trening?\n  key_message_hr: Kofein doprinosi povećanju budnosti, za trenutak koji vama treba.\n  product_facts:\n  - fact: 2500 mg BCAA\n    source: 'label: assets/products/moxy-power-wild-berries-330ml.png'\n  - fact: 400 mg L-karnitina\n    source: 'label: assets/products/moxy-power-wild-berries-330ml.png'\n  - fact: 180 mg kofeina\n    source: 'label: assets/products/moxy-power-wild-berries-330ml.png'\n  - fact: 0 šećera\n    source: 'label: assets/products/moxy-power-wild-berries-330ml.png'\n  - fact: 330 ml, okus šumskog voća\n    source: 'label: assets/products/moxy-power-wild-berries-330ml.png'\n  - fact: Kofein doprinosi povećanju budnosti\n    source: guidelines.md 4.4 (EU Reg. 432/2012)\n  visual_idea: Two photographic halves (bright office, moody industrial gym), thin mauve divider, can\n    centred with soft shadow, 'ILI' in an orange circle, ruled spec list echoing the can at the bottom,\n    caffeine warning in small Inter. Logo bottom-left.\n  cta_hr: 'Napišite nam u komentarima: sastanak ili trening? 💬'\n  why_it_fits: The engagement pattern for MOXY in guidelines.md 8 ('this or that', 'when do you need energy?');\n    gym and office settings match the feed's two photo styles.\ngoal_fit: A binary question with two labelled sides makes commenting effortless; an A/B answer is the\n  highest-volume comment format.\nrisks: Caffeine warning must be legible on image or in caption. No people drinking more than one can,\n  no kids. The can must be the real cut-out, not regenerated.\n\nExtra suggestions from the user:\n(not given)\n\nTask\nTurn the chosen concept into 3 single-image Instagram post variants (1080×1350).\nFor each, give the full art direction, the scene image prompt, the layout of text\nand logo over it, and the final caption.\n\nRules\n- Propose exactly 3 content variants that all execute the chosen concept but differ\n  in hook, visual composition and copy angle.\n- All on-image text and captions in Croatian, formal \"vi\", correct diacritics,\n  numbers with a space before units (\"180 mg\", \"do 80 %\").\n- Captions follow guidelines.md section 3: hook line with end emoji, 1–2 fact\n  sentences, optional ✅ list, one CTA matched to the goal, 2–6 lowercase hashtags\n  starting with #gymbeamhr and a #gb… segment tag.\n- Only verified product facts; health claims only per guidelines.md 4.4.\n- Image prompts describe the SCENE ONLY (guidelines.md 6.2): English, no text,\n  no logos, no packaging. Mark exactly where the real product cut-out goes.\n- Text and logo are placed in layout, so specify them in the layout fields,\n  never inside image prompts.\n- Fill in the self-check honestly. If any item fails, fix the variant before output.\n- Return ONLY the YAML, no prose.\n\nFollow exactly this YAML schema:\n```yaml\nformat: post\nconcept_id: C1\nvariants:\n  - id: P1\n    name: \"\"                       # short English label\n    idea: \"\"                       # 1–2 sentences: how this variant differs\n    image:\n      prompt: \"\"                   # scene only, guidelines.md 6.2 template\n      negative_prompt: \"\"          # from guidelines.md 6.3 + specifics\n      aspect_ratio: \"4:5\"\n      product_placement: \"\"        # e.g. \"right third, on table, 38% canvas height, label facing camera, light from left\"\n      people: \"\"                   # none | description (realistic, consistent)\n    layout:\n      background_treatment: \"\"     # photo full-bleed | orange #FF8C32 panel | dark overlay ...\n      headline_hr: \"\"              # ≤ 8 words; mark orange keywords with **double asterisks**\n      subline_hr: \"\"               # optional, ≤ 12 words\n      spec_list_hr: []             # optional, label facts in ruled-list style\n      badge_hr: \"\"                 # optional, e.g. \"BISGLICINAT\" in orange box\n      fonts: \"\"                    # headline font + Inter for body\n      logo: \"\"                     # file + position + width, e.g. \"gymbeam-logo-white.svg, bottom-left, 22%\"\n      legal_hr: \"\"                 # e.g. MOXY caffeine warning, small print\n    caption_hr: |\n      ...\n    hashtags: [\"#gymbeamhr\", \"#gb...\"]\n    alt_text_hr: \"\"                # accessibility description\n    goal_fit: \"\"\n    self_check:\n      facts_verified: true\n      no_invented_prices_quotes: true\n      claims_compliant: true\n      vi_form_and_diacritics: true\n      prompt_has_no_text_or_logo: true\n  - id: P2\n  - id: P3\nrecommendation:\n  pick: P1\n  reason: \"\"\n```"
+    }
+  },
+  {
+    "at": "2026-11-30T15:38:54.000Z",
+    "phase": "copy",
+    "kind": "human",
+    "detail": {
+      "pick": "P1",
+      "edits": "",
+      "modelPick": "P1"
+    }
+  },
+  {
+    "at": "2026-11-30T15:51:09.000Z",
+    "phase": "visuals",
+    "kind": "image",
+    "detail": {
+      "scene": "S1",
+      "provider": "ChatGPT (GPT image, generated manually by Kazinaki)",
+      "prompt_file": "03-scene-S1.prompt.txt",
+      "attempts": 1,
+      "picked": 1
+    }
+  },
+  {
+    "at": "2026-11-30T16:55:00.000Z",
+    "phase": "visuals",
+    "kind": "human",
+    "detail": {
+      "edit": "can moved from x=28 to x=64, height 40%->38%: the parser read 'light from left' as the position and the can covered the spec list"
+    }
+  },
+  {
+    "at": "2026-11-30T16:56:00.000Z",
+    "phase": "visuals",
+    "kind": "human",
+    "detail": {
+      "edit": "removed 'ILI' badge: duplicated the orange ILI in the headline"
+    }
+  },
+  {
+    "at": "2026-11-30T16:45:00.000Z",
+    "phase": "qa",
+    "kind": "llm",
+    "detail": {
+      "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+      "prompt": "Phase 6: QA. You are a strict reviewer for GymBeam HR.\nCheck the attached final rendered slides and the caption below against guidelines.md section 9\n(and sections 1–4). Also proofread the Croatian (spelling, diacritics, formal \"vi\") without rewriting style.\n\nPost format: post\nGoal: engagement/comments\nProduct: MOXY Power+ energetski napitak 330 ml - GymBeam, Wild Berries\nCaption:\nSastanak ili trening: kad vama treba energija? ⚡\nMOXY Power+ s okusom šumskog voća ima 180 mg kofeina, 2500 mg BCAA i 400 mg L-karnitina, bez šećera.\nKofein doprinosi povećanju budnosti, a trenutak birate vi.\nNapišite nam u komentarima: sastanak ili trening? 💬\n\nVisok udio kofeina. Ne preporučuje se djeci, trudnicama i dojiljama.\n\n#gymbeamhr #gbfit #gbig\n\nReturn ONLY YAML:\nchecks:\n  - item: \"\"        # checklist item, shortened\n    result: pass    # pass | fail | n/a\n    note: \"\"        # what you saw; for fail, the exact fix\nproofreading:\n  - original: \"\"\n    fix: \"\"\n    why: \"\"\nverdict: ready      # ready | fix-needed\nsummary: \"\""
+    }
+  }
+]

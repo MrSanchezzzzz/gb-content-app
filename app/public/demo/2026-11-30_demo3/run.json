@@ -1,0 +1,674 @@
+{
+  "id": "2026-11-30_demo3",
+  "createdAt": "2026-11-30T15:35:00.000Z",
+  "updatedAt": "2026-11-30T16:45:00.000Z",
+  "brief": {
+    "postNumber": "3",
+    "product": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+    "productName": "Hidrolizirani kolagen RunCollg® - GymBeam, okus naranče (500 g)",
+    "type": "story",
+    "goal": "product interest",
+    "audience": "Aktivne žene 25–40 koje paze na prehranu i vole jednostavne jutarnje rutine",
+    "season": "studeni 2026., kraj godine i ulazak u prosinac",
+    "notes": "Jutarnja rutina / smoothie s okusom naranče u 4–5 story kadrova, završni kadar sa stickerom (poll ili link na proizvod). Kolagen nema odobrenu zdravstvenu tvrdnju: bez obećanja za kožu, zglobove ili kosu; govori o rutini, okusu i 'uz aktivan život'. Max ~15 riječi po kadru.",
+    "links": "https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/",
+    "slides": "6",
+    "duration": "15",
+    "production": "motion-graphics",
+    "references": []
+  },
+  "briefConfirmed": true,
+  "log": [
+    {
+      "at": "2026-11-30T15:31:14.000Z",
+      "phase": "brief",
+      "kind": "human",
+      "detail": {
+        "choice": "brief approved by Kazinaki"
+      }
+    },
+    {
+      "at": "2026-11-30T15:45:00.000Z",
+      "phase": "analysis",
+      "kind": "llm",
+      "detail": {
+        "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+        "prompt": "Phase 2: Brand analysis.\nUsing the input files and the attached @gymbeamhr feed screenshots, write a concise brand analysis\nfor the brief below (Markdown, max ~450 words, English with Croatian examples quoted as-is).\nCover: tone of voice, audience, recurring themes, visual style and colours, how products and people\nare shown, and 3–5 concrete implications for this brief. Mark each point [V] (verified, cite the file\nor URL) or [A] (assumption). List any source you could not access.\n\nBrief:\nProduct: Hidrolizirani kolagen RunCollg® - GymBeam, okus naranče (500 g)\nFormat type: story\nGoal: product interest\nAudience: Aktivne žene 25–40 koje paze na prehranu i vole jednostavne jutarnje rutine\nSeason / date: studeni 2026., kraj godine i ulazak u prosinac\nLinks / sources: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/\nExtra notes: Jutarnja rutina / smoothie s okusom naranče u 4–5 story kadrova, završni kadar sa stickerom (poll ili link na proizvod). Kolagen nema odobrenu zdravstvenu tvrdnju: bez obećanja za kožu, zglobove ili kosu; govori o rutini, okusu i 'uz aktivan život'. Max ~15 riječi po kadru.",
+        "inputs": "system context files + 6 feed screenshots + product packshot"
+      }
+    },
+    {
+      "at": "2026-11-30T15:55:00.000Z",
+      "phase": "plan",
+      "kind": "llm",
+      "detail": {
+        "template": "01-concepts.md",
+        "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+        "prompt": "You are a senior social media creative for GymBeam Hrvatska (@gymbeamhr).\nRead the input files listed above first. guidelines.md is binding: any concept\nthat breaks section 1 (non-negotiables) is invalid.\n\nBrief\n- Product: Hidrolizirani kolagen RunCollg® - GymBeam, okus naranče (500 g)\n- Format type: story\n- Goal: product interest\n- Audience: Aktivne žene 25–40 koje paze na prehranu i vole jednostavne jutarnje rutine\n- Season / date: studeni 2026., kraj godine i ulazak u prosinac\n- Extra notes: Jutarnja rutina / smoothie s okusom naranče u 4–5 story kadrova, završni kadar sa stickerom (poll ili link na proizvod). Kolagen nema odobrenu zdravstvenu tvrdnju: bez obećanja za kožu, zglobove ili kosu; govori o rutini, okusu i 'uz aktivan život'. Max ~15 riječi po kadru.\nLinks: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/\n\nTask\nPropose exactly 3 concept variants for one Instagram story that serves the goal.\nMake the 3 clearly different in angle (e.g. one educational, one humorous/relatable,\none lifestyle/aspirational), not three wordings of the same idea.\n\nRules\n- Use only product facts you can see on the label or in the input files. List each\n  fact you use with its source. If a fact is not verified, do not use it.\n- Health claims only with the wording in guidelines.md 4.4. Collagen: no health claims.\n  MOXY: caffeine warning required.\n- No prices, discounts, codes, dates or real-person quotes unless given in Extra notes.\n- Copy snippets in Croatian, formal \"vi\". Everything else in English.\n- Each concept must be producible with: an image model for the scene, the real\n  product cut-out composited in, and text/logo added in layout.\n\nOutput\nReturn ONLY the YAML below, no prose before or after. Save it as\nruns/2026-11-30_demo3/01-concepts.yaml.\nFollow exactly this YAML schema:\n```yaml\nbrief:\n  product: \"\"\n  type: \"\"            # post | carousel | reel | story\n  goal: \"\"\n  audience: \"\"\n  season: \"\"\n  notes: \"\"\nconcepts:\n  - id: C1\n    title: \"\"                 # 2–5 words, English\n    angle: \"\"                 # educational | humour | lifestyle | seasonal | meme | ...\n    concept: \"\"               # 2–3 sentences: what the viewer sees and why they care\n    highlights:\n      hook_hr: \"\"             # first line / first frame text, Croatian, ≤ 80 chars\n      key_message_hr: \"\"      # one sentence the viewer should remember\n      product_facts:          # only verified facts\n        - fact: \"\"\n          source: \"\"          # e.g. \"label: assets/products/moxy-...png\" or a URL\n      visual_idea: \"\"         # setting, product placement, people (if any), palette\n      cta_hr: \"\"              # matched to goal, using guidelines.md section 3 phrasings\n      why_it_fits: \"\"         # 1–2 sentences linking to brand evidence (feed/research)\n    goal_fit: \"\"              # how it moves the stated goal (saves, comments, clicks...)\n    risks: \"\"                 # compliance or production risks and how to avoid them\n  - id: C2\n    # same fields\n  - id: C3\n    # same fields\nrecommendation:\n  pick: C1                   # the model's pick\n  reason: \"\"\n```"
+      }
+    },
+    {
+      "at": "2026-11-30T15:35:56.000Z",
+      "phase": "plan",
+      "kind": "human",
+      "detail": {
+        "pick": "C1",
+        "edits": "",
+        "modelPick": "C1"
+      }
+    },
+    {
+      "at": "2026-11-30T16:10:00.000Z",
+      "phase": "copy",
+      "kind": "llm",
+      "detail": {
+        "template": "recipe/templates/02-reel.md",
+        "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+        "prompt": "You are a senior social media creative and art director for GymBeam Hrvatska (@gymbeamhr).\nRead the input files first. guidelines.md is binding.\n\nChosen concept:\nid: C1\ntitle: Orange morning smoothie\nangle: lifestyle\nconcept: 'A 5-frame morning story in a bright kitchen: the pouch on the counter in sunlight, a scoop going\n  into a blender with orange slices, the finished orange smoothie next to the pouch, then a poll sticker.\n  Simple, appetising and easy to copy.'\nhighlights:\n  hook_hr: Jutro koje miriše na naranču 🍊\n  key_message_hr: RunCollg® kolagen s okusom naranče lako se uklopi u vašu jutarnju rutinu.\n  product_facts:\n  - fact: Hidrolizirani kolagen RunCollg®\n    source: 'label: assets/products/runcollg-collagen-orange-500g.png + source filename ''hydrolyzed_collagen'''\n  - fact: Okus naranče\n    source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n  - fact: 500 g\n    source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n  visual_idea: Bright home kitchen, morning window light, white counter, fresh orange halves, glass blender,\n    the real pouch cut-out label to camera. Text in dark rounded pills; final frame on solid brand orange\n    with poll sticker area.\n  cta_hr: 'Anketa: smoothie ili voda s kolagenom? · 🛒 Link u bio'\n  why_it_fits: 'Matches the feed''s bright-kitchen product-in-use shots (feed-2.png) and the ''Probajte\n    ga u…'' usage-idea captions; #gbwomen audience.'\ngoal_fit: Showing exactly how to use the product lowers the barrier to buying; the poll and link sticker\n  turn interest into taps.\nrisks: No skin/joint/hair promises and no 'za mladoliku kožu'. No serving size (not verified). Pouch must\n  be the real cut-out; liquids should not cover the label.\n\nExtra suggestions from the user:\nThis is a STORY: treat each shot as a story frame (max ~15 words per frame, sticker CTA).\n\nTask\nTurn the chosen concept into 3 Reel variants of about 15 s, produced as\nmotion-graphics. Give a timed shot list. The hook must land in the first 1–2 s.\nFor any AI-generated clip, the product must be composited from the real cut-out\nor shown as a static packshot, never generated. If a person speaks to camera,\ncasual spoken Croatian (\"ekipa\") is allowed on screen, but the caption stays\nformal \"vi\" (guidelines.md section 2).\n\nRules\n- Propose exactly 3 content variants that all execute the chosen concept but differ\n  in hook, visual composition and copy angle.\n- All on-image text and captions in Croatian, formal \"vi\", correct diacritics,\n  numbers with a space before units (\"180 mg\", \"do 80 %\").\n- Captions follow guidelines.md section 3: hook line with end emoji, 1–2 fact\n  sentences, optional ✅ list, one CTA matched to the goal, 2–6 lowercase hashtags\n  starting with #gymbeamhr and a #gb… segment tag.\n- Only verified product facts; health claims only per guidelines.md 4.4.\n- Image prompts describe the SCENE ONLY (guidelines.md 6.2): English, no text,\n  no logos, no packaging. Mark exactly where the real product cut-out goes.\n- Text and logo are placed in layout, so specify them in the layout fields,\n  never inside image prompts.\n- Fill in the self-check honestly. If any item fails, fix the variant before output.\n- Return ONLY the YAML, no prose.\n\nFollow exactly this YAML schema:\n```yaml\nformat: reel\nconcept_id: C1\nvariants:\n  - id: R1\n    name: \"\"\n    idea: \"\"\n    duration_s: 15\n    production: motion-graphics\n    audio: \"\"                      # trending-style description or IG library; no named copyrighted tracks\n    voiceover_hr: \"\"               # optional full VO script\n    shots:\n      - t: \"0.0–1.5\"\n        visual: \"\"                 # what is on screen\n        image_or_video_prompt: \"\"  # scene only, no text/logo/packaging; \"\" if packshot/graphic\n        motion: \"\"                 # camera move / animation\n        on_screen_text_hr: \"\"      # inside safe zone\n        product: \"\"                # none | composited cut-out (where, size) | static packshot\n      - t: \"1.5–4.0\"\n      # ...\n    end_card:\n      text_hr: \"\"\n      logo: \"\"                     # file + position\n      legal_hr: \"\"                 # e.g. MOXY caffeine warning\n    cover_frame: \"\"                # which shot + title text for the grid\n    caption_hr: |\n      ...\n    hashtags: [\"#gymbeamhr\", \"#gb...\"]\n    goal_fit: \"\"\n    self_check:\n      facts_verified: true\n      no_invented_prices_quotes: true\n      claims_compliant: true\n      vi_form_and_diacritics: true\n      prompt_has_no_text_or_logo: true\n      hook_in_first_2s: true\n      text_in_safe_zone: true\n  - id: R2\n  - id: R3\nrecommendation:\n  pick: R1\n  reason: \"\"\n```"
+      }
+    },
+    {
+      "at": "2026-11-30T15:38:54.000Z",
+      "phase": "copy",
+      "kind": "human",
+      "detail": {
+        "pick": "R1",
+        "edits": "",
+        "modelPick": "R1"
+      }
+    },
+    {
+      "at": "2026-11-30T15:51:09.000Z",
+      "phase": "visuals",
+      "kind": "image",
+      "detail": {
+        "scene": "S1",
+        "provider": "ChatGPT (GPT image, generated manually by Kazinaki)",
+        "prompt_file": "03-scene-S1.prompt.txt",
+        "attempts": 1,
+        "picked": 1
+      }
+    },
+    {
+      "at": "2026-11-30T15:51:09.000Z",
+      "phase": "visuals",
+      "kind": "image",
+      "detail": {
+        "scene": "S3",
+        "provider": "ChatGPT (GPT image, generated manually by Kazinaki)",
+        "prompt_file": "03-scene-S3.prompt.txt",
+        "attempts": 1,
+        "picked": 1
+      }
+    },
+    {
+      "at": "2026-11-30T15:54:10.000Z",
+      "phase": "visuals",
+      "kind": "image",
+      "detail": {
+        "scene": "S2",
+        "provider": "ChatGPT (GPT image, generated manually by Kazinaki)",
+        "prompt_file": "03-scene-S2.prompt.txt",
+        "attempts": 1,
+        "picked": 1
+      }
+    },
+    {
+      "at": "2026-11-30T17:05:00.000Z",
+      "phase": "visuals",
+      "kind": "human",
+      "detail": {
+        "edit": "frame 3: non-breaking space in '500 g'; frame 4: '?' inside the orange keyword and reuse scene S3 behind the poll instead of plain dark; all frames: removed shot-timing footers (story, not reel storyboard)"
+      }
+    },
+    {
+      "at": "2026-11-30T17:08:00.000Z",
+      "phase": "visuals",
+      "kind": "human",
+      "detail": {
+        "edit": "frame 3 headline reworded to '500 g s okusom naranče' so '500 g' never splits across lines"
+      }
+    },
+    {
+      "at": "2026-11-30T16:45:00.000Z",
+      "phase": "qa",
+      "kind": "llm",
+      "detail": {
+        "model": "claude-opus-5-5 (run in Claude chat, not via API)",
+        "prompt": "Phase 6: QA. You are a strict reviewer for GymBeam HR.\nCheck the attached final rendered slides and the caption below against guidelines.md section 9\n(and sections 1–4). Also proofread the Croatian (spelling, diacritics, formal \"vi\") without rewriting style.\n\nPost format: story\nGoal: product interest\nProduct: Hidrolizirani kolagen RunCollg® - GymBeam, okus naranče (500 g)\nCaption:\nJutro koje miriše na naranču 🍊\nHidrolizirani kolagen RunCollg® s okusom naranče lako ćete uklopiti u jutarnji smoothie.\nProbajte ga uz voće, jogurt ili samo s vodom.\n🛒 Link u bio\n\n#gymbeamhr #gbwomen #gbhealthy\n\nReturn ONLY YAML:\nchecks:\n  - item: \"\"        # checklist item, shortened\n    result: pass    # pass | fail | n/a\n    note: \"\"        # what you saw; for fail, the exact fix\nproofreading:\n  - original: \"\"\n    fix: \"\"\n    why: \"\"\nverdict: ready      # ready | fix-needed\nsummary: \"\""
+      }
+    }
+  ],
+  "analysis": {
+    "text": "# Brand analysis: Post 3, RunCollg® Collagen Orange story (product interest)\n\n**Tone of voice**\n- [V] Brand copy in formal \"vi\" with practical usage ideas: \"Probajte ga u kavi, kaši, smoothieju ili proteinskom shakeu. Link je u opisu profila! 🛒\" (research/feed-captions.md #6, almond drink).\n- [V] Flavours are named like desserts and kept in Croatian: \"naranča\" (guidelines.md §2).\n- [V] Stories need max ~15 words per frame and a sticker CTA (guidelines.md §7).\n\n**Audience**\n- [V] Women are an explicit growth segment (BeastPink, women-focused creatine campaign, #gbwomen tag) (https://www.mediaguru.cz/gymbeam-stavi-zeny-do-centra-kampane-na-kreatin; feed-captions.md #2, #4, #6).\n- [V] RunCollg® is a top-5 bestseller, and interest in healthy ageing is growing (https://gymbeam.hr/bestselleri; gymbeam-hr-style-and-audience.md §4).\n- [A] Active women aged 25 to 40 who like simple morning routines match the persona in the brief.\n\n**Recurring themes**\n- [V] Routines (\"Uvedite vitamine u svoju rutinu\"), healthy food ideas, and the season (\"u hladnijim mjesecima\") (feed-captions.md #3, #4).\n\n**Visual style and colours**\n- [V] Pouch: white stand-up pouch, vertical \"GymBeam\" wordmark, orange-red and grey diagonal swooshes top and bottom, \"RunCollg® Collagen NET WT. 500 g Orange\" (packshot).\n- [V feed] Bright home kitchens with window light and the product on the table or in hand (feed-2.png, BOX NOW post); warm orange-gradient studio hero with reflective floor (feed-3.png, Manuka honey). Both suit an orange-flavoured product.\n- [V] Story text sits in a rounded dark pill or on solid orange, Inter body text, heavy condensed headline (guidelines.md §5).\n\n**How products and people are shown**\n- [V feed] Product in use: pouch on the counter, a shaker or glass being filled. A person is optional; if shown, same face and outfit in every frame (guidelines.md §5, People).\n\n**Implications for this brief**\n1. Build a 4 to 5 frame morning sequence: hook → pouch on a sunny kitchen counter → scoop into an orange smoothie → glass and pouch together → sticker CTA. [A]\n2. Use orange slices and warm window light so the flavour and the brand orange read together; avoid a second, competing orange in the same element (guidelines.md §5). [V]\n3. Collagen has no authorised EU claim: talk about routine, taste and \"uz aktivan život\"; no skin, joints or hair, no \"pomlađuje\" (guidelines.md §4.3). [R]\n4. Label facts only: \"hidrolizirani kolagen RunCollg®, okus naranče, 500 g\"; no serving size or vitamin C (not checked, §10). [V]\n5. End with a poll sticker (\"Smoothie ili kava?\") or a link sticker to the product; caption CTA \"🛒 Link u bio\"; hashtags #gymbeamhr #gbwomen #gbhealthy. [V feed]\n\n**Sources not accessible**\n- Instagram cannot be scraped; read from 6 screenshots and 8 captions. The RunCollg product page and back label (serving size, added vitamins) were not checked.\n",
+    "source": "generated"
+  },
+  "concepts": {
+    "raw": "brief:\n  product: Hidrolizirani kolagen RunCollg® - GymBeam, okus naranče (500 g)\n  type: story\n  goal: product interest\n  audience: Aktivne žene 25–40 koje paze na prehranu i vole jednostavne jutarnje rutine\n  season: studeni 2026., kraj godine i ulazak u prosinac\n  notes: 'Jutarnja rutina / smoothie s okusom naranče u 4–5 story kadrova, završni kadar sa stickerom\n    (poll ili link na proizvod). Kolagen nema odobrenu zdravstvenu tvrdnju: bez obećanja za kožu, zglobove\n    ili kosu; govori o rutini, okusu i ''uz aktivan život''. Max ~15 riječi po kadru.'\nconcepts:\n- id: C1\n  title: Orange morning smoothie\n  angle: lifestyle\n  concept: 'A 5-frame morning story in a bright kitchen: the pouch on the counter in sunlight, a scoop\n    going into a blender with orange slices, the finished orange smoothie next to the pouch, then a poll\n    sticker. Simple, appetising and easy to copy.'\n  highlights:\n    hook_hr: Jutro koje miriše na naranču 🍊\n    key_message_hr: RunCollg® kolagen s okusom naranče lako se uklopi u vašu jutarnju rutinu.\n    product_facts:\n    - fact: Hidrolizirani kolagen RunCollg®\n      source: 'label: assets/products/runcollg-collagen-orange-500g.png + source filename ''hydrolyzed_collagen'''\n    - fact: Okus naranče\n      source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n    - fact: 500 g\n      source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n    visual_idea: Bright home kitchen, morning window light, white counter, fresh orange halves, glass\n      blender, the real pouch cut-out label to camera. Text in dark rounded pills; final frame on solid\n      brand orange with poll sticker area.\n    cta_hr: 'Anketa: smoothie ili voda s kolagenom? · 🛒 Link u bio'\n    why_it_fits: 'Matches the feed''s bright-kitchen product-in-use shots (feed-2.png) and the ''Probajte\n      ga u…'' usage-idea captions; #gbwomen audience.'\n  goal_fit: Showing exactly how to use the product lowers the barrier to buying; the poll and link sticker\n    turn interest into taps.\n  risks: No skin/joint/hair promises and no 'za mladoliku kožu'. No serving size (not verified). Pouch\n    must be the real cut-out; liquids should not cover the label.\n- id: C2\n  title: What's in the pouch?\n  angle: educational\n  concept: 'A short quiz story: ''Što znači hidrolizirani?'' with a quiz sticker, then a plain explanation\n    (protein broken into smaller pieces, dissolves easily in drinks), then the orange flavour and 500\n    g pouch, ending on the link sticker.'\n  highlights:\n    hook_hr: 'Kviz: što znači „hidrolizirani“ kolagen?'\n    key_message_hr: Hidrolizirani kolagen RunCollg® lako se miješa u napitke, s okusom naranče.\n    product_facts:\n    - fact: Hidrolizirani kolagen RunCollg®\n      source: 'label: assets/products/runcollg-collagen-orange-500g.png + source filename ''hydrolyzed_collagen'''\n    - fact: Okus naranče\n      source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n    - fact: 500 g\n      source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n    visual_idea: Clean orange-gradient studio with reflective floor (feed-3.png Manuka style), pouch hero,\n      quiz sticker area, Inter explainer text.\n    cta_hr: Odgovorite u kvizu 👆 · 🛒 Link u bio\n    why_it_fits: Uses the brand's educational, explain-the-ingredient tone (beta glucan post) and the\n      orange studio hero from the feed.\n  goal_fit: Quiz stickers drive taps, but the explainer is more education than purchase intent.\n  risks: '''Dissolves easily'' is an [A] product property; would need checking or softer wording. Any\n    benefit wording risks an unauthorised collagen claim.'\n- id: C3\n  title: Cosy winter morning\n  angle: seasonal\n  concept: 'A cosy December morning: snow light at the window, a warm mug of tea, and an orange smoothie\n    as the ''summer in a glass'' contrast, with the pouch on a wooden table. Frames move from cold outside\n    to bright orange inside.'\n  highlights:\n    hook_hr: Vani prosinac, u čaši ljeto 🍊\n    key_message_hr: Okus naranče za zimska jutra uz aktivan život.\n    product_facts:\n    - fact: Okus naranče\n      source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n    - fact: Hidrolizirani kolagen RunCollg®\n      source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n    - fact: 500 g\n      source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n    visual_idea: Wintry window with soft blue light, warm interior, wooden table, knitted textures, orange\n      accents, pouch label to camera.\n    cta_hr: 'Anketa: ljeto u čaši ili topli čaj? · 🛒 Link u bio'\n    why_it_fits: Seasonal mood like the feed's holiday posts and the 'hladniji mjeseci' captions.\n  goal_fit: Strong mood and seasonality, but a weaker how-to, so less direct path to purchase than C1.\n  risks: Must not imply the smoothie warms or protects in winter. Keep the orange colours from clashing\n    with the packaging orange-red.\nrecommendation:\n  pick: C1\n  reason: It shows the product in use exactly like the feed's home-kitchen posts, makes the orange flavour\n    the hero, and has the clearest path from interest to the link sticker without any risky claims.\n",
+    "parsed": {
+      "brief": {
+        "product": "Hidrolizirani kolagen RunCollg® - GymBeam, okus naranče (500 g)",
+        "type": "story",
+        "goal": "product interest",
+        "audience": "Aktivne žene 25–40 koje paze na prehranu i vole jednostavne jutarnje rutine",
+        "season": "studeni 2026., kraj godine i ulazak u prosinac",
+        "notes": "Jutarnja rutina / smoothie s okusom naranče u 4–5 story kadrova, završni kadar sa stickerom (poll ili link na proizvod). Kolagen nema odobrenu zdravstvenu tvrdnju: bez obećanja za kožu, zglobove ili kosu; govori o rutini, okusu i 'uz aktivan život'. Max ~15 riječi po kadru."
+      },
+      "concepts": [
+        {
+          "id": "C1",
+          "title": "Orange morning smoothie",
+          "angle": "lifestyle",
+          "concept": "A 5-frame morning story in a bright kitchen: the pouch on the counter in sunlight, a scoop going into a blender with orange slices, the finished orange smoothie next to the pouch, then a poll sticker. Simple, appetising and easy to copy.",
+          "highlights": {
+            "hook_hr": "Jutro koje miriše na naranču 🍊",
+            "key_message_hr": "RunCollg® kolagen s okusom naranče lako se uklopi u vašu jutarnju rutinu.",
+            "product_facts": [
+              {
+                "fact": "Hidrolizirani kolagen RunCollg®",
+                "source": "label: assets/products/runcollg-collagen-orange-500g.png + source filename 'hydrolyzed_collagen'"
+              },
+              {
+                "fact": "Okus naranče",
+                "source": "label: assets/products/runcollg-collagen-orange-500g.png"
+              },
+              {
+                "fact": "500 g",
+                "source": "label: assets/products/runcollg-collagen-orange-500g.png"
+              }
+            ],
+            "visual_idea": "Bright home kitchen, morning window light, white counter, fresh orange halves, glass blender, the real pouch cut-out label to camera. Text in dark rounded pills; final frame on solid brand orange with poll sticker area.",
+            "cta_hr": "Anketa: smoothie ili voda s kolagenom? · 🛒 Link u bio",
+            "why_it_fits": "Matches the feed's bright-kitchen product-in-use shots (feed-2.png) and the 'Probajte ga u…' usage-idea captions; #gbwomen audience."
+          },
+          "goal_fit": "Showing exactly how to use the product lowers the barrier to buying; the poll and link sticker turn interest into taps.",
+          "risks": "No skin/joint/hair promises and no 'za mladoliku kožu'. No serving size (not verified). Pouch must be the real cut-out; liquids should not cover the label."
+        },
+        {
+          "id": "C2",
+          "title": "What's in the pouch?",
+          "angle": "educational",
+          "concept": "A short quiz story: 'Što znači hidrolizirani?' with a quiz sticker, then a plain explanation (protein broken into smaller pieces, dissolves easily in drinks), then the orange flavour and 500 g pouch, ending on the link sticker.",
+          "highlights": {
+            "hook_hr": "Kviz: što znači „hidrolizirani“ kolagen?",
+            "key_message_hr": "Hidrolizirani kolagen RunCollg® lako se miješa u napitke, s okusom naranče.",
+            "product_facts": [
+              {
+                "fact": "Hidrolizirani kolagen RunCollg®",
+                "source": "label: assets/products/runcollg-collagen-orange-500g.png + source filename 'hydrolyzed_collagen'"
+              },
+              {
+                "fact": "Okus naranče",
+                "source": "label: assets/products/runcollg-collagen-orange-500g.png"
+              },
+              {
+                "fact": "500 g",
+                "source": "label: assets/products/runcollg-collagen-orange-500g.png"
+              }
+            ],
+            "visual_idea": "Clean orange-gradient studio with reflective floor (feed-3.png Manuka style), pouch hero, quiz sticker area, Inter explainer text.",
+            "cta_hr": "Odgovorite u kvizu 👆 · 🛒 Link u bio",
+            "why_it_fits": "Uses the brand's educational, explain-the-ingredient tone (beta glucan post) and the orange studio hero from the feed."
+          },
+          "goal_fit": "Quiz stickers drive taps, but the explainer is more education than purchase intent.",
+          "risks": "'Dissolves easily' is an [A] product property; would need checking or softer wording. Any benefit wording risks an unauthorised collagen claim."
+        },
+        {
+          "id": "C3",
+          "title": "Cosy winter morning",
+          "angle": "seasonal",
+          "concept": "A cosy December morning: snow light at the window, a warm mug of tea, and an orange smoothie as the 'summer in a glass' contrast, with the pouch on a wooden table. Frames move from cold outside to bright orange inside.",
+          "highlights": {
+            "hook_hr": "Vani prosinac, u čaši ljeto 🍊",
+            "key_message_hr": "Okus naranče za zimska jutra uz aktivan život.",
+            "product_facts": [
+              {
+                "fact": "Okus naranče",
+                "source": "label: assets/products/runcollg-collagen-orange-500g.png"
+              },
+              {
+                "fact": "Hidrolizirani kolagen RunCollg®",
+                "source": "label: assets/products/runcollg-collagen-orange-500g.png"
+              },
+              {
+                "fact": "500 g",
+                "source": "label: assets/products/runcollg-collagen-orange-500g.png"
+              }
+            ],
+            "visual_idea": "Wintry window with soft blue light, warm interior, wooden table, knitted textures, orange accents, pouch label to camera.",
+            "cta_hr": "Anketa: ljeto u čaši ili topli čaj? · 🛒 Link u bio",
+            "why_it_fits": "Seasonal mood like the feed's holiday posts and the 'hladniji mjeseci' captions."
+          },
+          "goal_fit": "Strong mood and seasonality, but a weaker how-to, so less direct path to purchase than C1.",
+          "risks": "Must not imply the smoothie warms or protects in winter. Keep the orange colours from clashing with the packaging orange-red."
+        }
+      ],
+      "recommendation": {
+        "pick": "C1",
+        "reason": "It shows the product in use exactly like the feed's home-kitchen posts, makes the orange flavour the hero, and has the clearest path from interest to the link sticker without any risky claims."
+      }
+    },
+    "prompt": "You are a senior social media creative for GymBeam Hrvatska (@gymbeamhr).\nRead the input files listed above first. guidelines.md is binding: any concept\nthat breaks section 1 (non-negotiables) is invalid.\n\nBrief\n- Product: Hidrolizirani kolagen RunCollg® - GymBeam, okus naranče (500 g)\n- Format type: story\n- Goal: product interest\n- Audience: Aktivne žene 25–40 koje paze na prehranu i vole jednostavne jutarnje rutine\n- Season / date: studeni 2026., kraj godine i ulazak u prosinac\n- Extra notes: Jutarnja rutina / smoothie s okusom naranče u 4–5 story kadrova, završni kadar sa stickerom (poll ili link na proizvod). Kolagen nema odobrenu zdravstvenu tvrdnju: bez obećanja za kožu, zglobove ili kosu; govori o rutini, okusu i 'uz aktivan život'. Max ~15 riječi po kadru.\nLinks: https://gymbeam.hr/ · https://www.instagram.com/gymbeamhr/\n\nTask\nPropose exactly 3 concept variants for one Instagram story that serves the goal.\nMake the 3 clearly different in angle (e.g. one educational, one humorous/relatable,\none lifestyle/aspirational), not three wordings of the same idea.\n\nRules\n- Use only product facts you can see on the label or in the input files. List each\n  fact you use with its source. If a fact is not verified, do not use it.\n- Health claims only with the wording in guidelines.md 4.4. Collagen: no health claims.\n  MOXY: caffeine warning required.\n- No prices, discounts, codes, dates or real-person quotes unless given in Extra notes.\n- Copy snippets in Croatian, formal \"vi\". Everything else in English.\n- Each concept must be producible with: an image model for the scene, the real\n  product cut-out composited in, and text/logo added in layout.\n\nOutput\nReturn ONLY the YAML below, no prose before or after. Save it as\nruns/2026-11-30_demo3/01-concepts.yaml.\nFollow exactly this YAML schema:\n```yaml\nbrief:\n  product: \"\"\n  type: \"\"            # post | carousel | reel | story\n  goal: \"\"\n  audience: \"\"\n  season: \"\"\n  notes: \"\"\nconcepts:\n  - id: C1\n    title: \"\"                 # 2–5 words, English\n    angle: \"\"                 # educational | humour | lifestyle | seasonal | meme | ...\n    concept: \"\"               # 2–3 sentences: what the viewer sees and why they care\n    highlights:\n      hook_hr: \"\"             # first line / first frame text, Croatian, ≤ 80 chars\n      key_message_hr: \"\"      # one sentence the viewer should remember\n      product_facts:          # only verified facts\n        - fact: \"\"\n          source: \"\"          # e.g. \"label: assets/products/moxy-...png\" or a URL\n      visual_idea: \"\"         # setting, product placement, people (if any), palette\n      cta_hr: \"\"              # matched to goal, using guidelines.md section 3 phrasings\n      why_it_fits: \"\"         # 1–2 sentences linking to brand evidence (feed/research)\n    goal_fit: \"\"              # how it moves the stated goal (saves, comments, clicks...)\n    risks: \"\"                 # compliance or production risks and how to avoid them\n  - id: C2\n    # same fields\n  - id: C3\n    # same fields\nrecommendation:\n  pick: C1                   # the model's pick\n  reason: \"\"\n```"
+  },
+  "conceptChoice": {
+    "id": "C1",
+    "edits": ""
+  },
+  "variants": {
+    "raw": "format: reel\nconcept_id: C1\nvariants:\n- id: R1\n  name: Step-by-step smoothie\n  idea: 'Four calm frames that show exactly how the pouch fits into a morning: counter, blender, glass,\n    poll.'\n  duration_s: 15\n  production: motion-graphics\n  audio: soft upbeat acoustic morning track from the Instagram library\n  voiceover_hr: ''\n  shots:\n  - t: 0.0–3.0\n    visual: pouch on a sunny kitchen counter with orange halves\n    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning\n      window light from the left, white counter, two fresh orange halves and a wooden cutting board, clear\n      empty space on the right half of the counter for a stand-up pouch, colour palette white, warm orange\n      #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging,\n      9:16'\n    motion: slow push-in\n    on_screen_text_hr: Jutro koje miriše na **naranču**\n    product: composited cut-out, right, 40% frame height\n  - t: 3.0–6.0\n    visual: blender with orange slices and ice, ready to blend\n    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning\n      window light from the left, white counter, glass blender jar with orange slices and ice cubes, a\n      measuring scoop resting beside it, clear empty space on the left for a pouch, colour palette white,\n      warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos,\n      no packaging, 9:16'\n    motion: gentle pan right\n    on_screen_text_hr: Dodajte RunCollg® kolagen u **smoothie**\n    product: composited cut-out, left, 32% frame height\n  - t: 6.0–10.0\n    visual: finished orange smoothie in a tall glass next to the pouch\n    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning\n      window light from the left, white counter, tall glass of creamy orange smoothie with a paper straw\n      and an orange slice on the rim, clear empty space on the right for a pouch, colour palette white,\n      warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos,\n      no packaging, 9:16'\n    motion: slow zoom out\n    on_screen_text_hr: Okus naranče, **500 g** u pakiranju\n    product: composited cut-out, right, 36% frame height\n  - t: 10.0–13.0\n    visual: same glass, poll sticker area in the lower middle\n    image_or_video_prompt: ''\n    motion: hold\n    on_screen_text_hr: Kako vi pijete **kolagen**? Smoothie ili voda?\n    product: none\n  end_card: &id001\n    text_hr: RunCollg® kolagen, okus naranče. Link u bio\n    logo: gymbeam-logo-white.svg, bottom-center\n    legal_hr: ''\n  cover_frame: Shot 1, title 'Jutro koje miriše na naranču'\n  caption_hr: 'Jutro koje miriše na naranču 🍊\n\n    Hidrolizirani kolagen RunCollg® s okusom naranče lako ćete uklopiti u jutarnji smoothie.\n\n    Probajte ga uz voće, jogurt ili samo s vodom.\n\n    🛒 Link u bio\n\n    '\n  hashtags: &id002\n  - '#gymbeamhr'\n  - '#gbwomen'\n  - '#gbhealthy'\n  goal_fit: Shows the product in use step by step, which lowers the barrier to buying; the poll gets a\n    tap, the end card sends to the link.\n  self_check: &id003\n    facts_verified: true\n    no_invented_prices_quotes: true\n    claims_compliant: true\n    vi_form_and_diacritics: true\n    prompt_has_no_text_or_logo: true\n    hook_in_first_2s: true\n    text_in_safe_zone: true\n- id: R2\n  name: Morning timeline\n  idea: Same scenes, but every frame is time-stamped (07:00, 07:05, 07:10) like a routine diary, which\n    makes it feel quick and doable.\n  duration_s: 15\n  production: motion-graphics\n  audio: soft upbeat acoustic morning track from the Instagram library\n  voiceover_hr: ''\n  shots:\n  - t: 0.0–3.0\n    visual: pouch on a sunny kitchen counter with orange halves\n    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning\n      window light from the left, white counter, two fresh orange halves and a wooden cutting board, clear\n      empty space on the right half of the counter for a stand-up pouch, colour palette white, warm orange\n      #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging,\n      9:16'\n    motion: slow push-in\n    on_screen_text_hr: '**07:00** Jutro počinje u kuhinji'\n    product: composited cut-out, right, 40% frame height\n  - t: 3.0–6.0\n    visual: blender with orange slices and ice, ready to blend\n    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning\n      window light from the left, white counter, glass blender jar with orange slices and ice cubes, a\n      measuring scoop resting beside it, clear empty space on the left for a pouch, colour palette white,\n      warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos,\n      no packaging, 9:16'\n    motion: gentle pan right\n    on_screen_text_hr: '**07:05** RunCollg® u smoothie'\n    product: composited cut-out, left, 32% frame height\n  - t: 6.0–10.0\n    visual: finished orange smoothie in a tall glass next to the pouch\n    image_or_video_prompt: 'Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning\n      window light from the left, white counter, tall glass of creamy orange smoothie with a paper straw\n      and an orange slice on the rim, clear empty space on the right for a pouch, colour palette white,\n      warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos,\n      no packaging, 9:16'\n    motion: slow zoom out\n    on_screen_text_hr: '**07:10** Okus naranče u čaši'\n    product: composited cut-out, right, 36% frame height\n  - t: 10.0–13.0\n    visual: same glass, poll sticker area in the lower middle\n    image_or_video_prompt: ''\n    motion: hold\n    on_screen_text_hr: Kada je vaše **jutro**? Prije ili poslije 7?\n    product: none\n  end_card: *id001\n  cover_frame: Shot 1, title '07:00'\n  caption_hr: 'Jutarnja rutina u 10 minuta ⏰\n\n    Hidrolizirani kolagen RunCollg® s okusom naranče, 500 g, lako se uklopi u smoothie.\n\n    Probajte ga uz voće ili jogurt.\n\n    🛒 Link u bio\n\n    '\n  hashtags: *id002\n  goal_fit: The timeline makes the routine feel effortless; the poll is about the viewer's morning, so\n    it is less product-focused than R1.\n  self_check: *id003\n- id: R3\n  name: Orange close-ups\n  idea: Tight macro shots (juicy orange cut, smoothie swirl, pouch detail) with minimal text, for a sensory,\n    appetising feel.\n  duration_s: 15\n  production: motion-graphics\n  audio: soft upbeat acoustic morning track from the Instagram library\n  voiceover_hr: ''\n  shots:\n  - t: 0.0–2.5\n    visual: macro of an orange being cut, juice droplets\n    image_or_video_prompt: 'Macro photo, vertical 9:16, fresh orange cut in half on a white board, juice\n      droplets, bright morning light, clear empty space in the upper right for a pouch, colour palette\n      white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no\n      logos, no packaging, 9:16'\n    motion: fast push-in\n    on_screen_text_hr: '**Naranča** za jutro'\n    product: composited cut-out, right, 30% frame height\n  - t: 2.5–6.0\n    visual: macro of orange smoothie swirling in a glass\n    image_or_video_prompt: 'Macro photo, vertical 9:16, creamy orange smoothie swirling in a clear glass,\n      soft window light, white background, colour palette white, warm orange #FF8C32 and soft grey, 35mm\n      photography, shallow depth of field, no text, no logos, no packaging, 9:16'\n    motion: slow rotate\n    on_screen_text_hr: RunCollg® kolagen, okus naranče\n    product: none\n  - t: 6.0–10.0\n    visual: pouch on white counter with orange slices around it\n    image_or_video_prompt: 'Realistic product-lifestyle photo, vertical 9:16, white counter with orange\n      slices arranged in a loose arc, clear empty space in the centre for a stand-up pouch, colour palette\n      white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no\n      logos, no packaging, 9:16'\n    motion: slow zoom out\n    on_screen_text_hr: '**500 g** u pakiranju'\n    product: composited cut-out, center, 45% frame height\n  - t: 10.0–13.0\n    visual: same scene, poll sticker area\n    image_or_video_prompt: ''\n    motion: hold\n    on_screen_text_hr: Smoothie ili **voda**?\n    product: none\n  end_card: *id001\n  cover_frame: Shot 1, title 'Naranča za jutro'\n  caption_hr: 'Naranča za jutro 🍊\n\n    Hidrolizirani kolagen RunCollg® s okusom naranče, 500 g.\n\n    Probajte ga u smoothieju ili samo s vodom.\n\n    🛒 Link u bio\n\n    '\n  hashtags: *id002\n  goal_fit: Very appetising and strong for the flavour, but it explains the routine less clearly than\n    R1.\n  self_check: *id003\nrecommendation:\n  pick: R1\n  reason: Clearest how-to for the product, kitchen setting matches the feed, short text per frame and\n    a poll that is about the product itself.\n",
+    "parsed": {
+      "format": "reel",
+      "concept_id": "C1",
+      "variants": [
+        {
+          "id": "R1",
+          "name": "Step-by-step smoothie",
+          "idea": "Four calm frames that show exactly how the pouch fits into a morning: counter, blender, glass, poll.",
+          "duration_s": 15,
+          "production": "motion-graphics",
+          "audio": "soft upbeat acoustic morning track from the Instagram library",
+          "voiceover_hr": "",
+          "shots": [
+            {
+              "t": "0.0–3.0",
+              "visual": "pouch on a sunny kitchen counter with orange halves",
+              "image_or_video_prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, two fresh orange halves and a wooden cutting board, clear empty space on the right half of the counter for a stand-up pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+              "motion": "slow push-in",
+              "on_screen_text_hr": "Jutro koje miriše na **naranču**",
+              "product": "composited cut-out, right, 40% frame height"
+            },
+            {
+              "t": "3.0–6.0",
+              "visual": "blender with orange slices and ice, ready to blend",
+              "image_or_video_prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, glass blender jar with orange slices and ice cubes, a measuring scoop resting beside it, clear empty space on the left for a pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+              "motion": "gentle pan right",
+              "on_screen_text_hr": "Dodajte RunCollg® kolagen u **smoothie**",
+              "product": "composited cut-out, left, 32% frame height"
+            },
+            {
+              "t": "6.0–10.0",
+              "visual": "finished orange smoothie in a tall glass next to the pouch",
+              "image_or_video_prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, tall glass of creamy orange smoothie with a paper straw and an orange slice on the rim, clear empty space on the right for a pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+              "motion": "slow zoom out",
+              "on_screen_text_hr": "Okus naranče, **500 g** u pakiranju",
+              "product": "composited cut-out, right, 36% frame height"
+            },
+            {
+              "t": "10.0–13.0",
+              "visual": "same glass, poll sticker area in the lower middle",
+              "image_or_video_prompt": "",
+              "motion": "hold",
+              "on_screen_text_hr": "Kako vi pijete **kolagen**? Smoothie ili voda?",
+              "product": "none"
+            }
+          ],
+          "end_card": {
+            "text_hr": "RunCollg® kolagen, okus naranče. Link u bio",
+            "logo": "gymbeam-logo-white.svg, bottom-center",
+            "legal_hr": ""
+          },
+          "cover_frame": "Shot 1, title 'Jutro koje miriše na naranču'",
+          "caption_hr": "Jutro koje miriše na naranču 🍊\nHidrolizirani kolagen RunCollg® s okusom naranče lako ćete uklopiti u jutarnji smoothie.\nProbajte ga uz voće, jogurt ili samo s vodom.\n🛒 Link u bio\n",
+          "hashtags": [
+            "#gymbeamhr",
+            "#gbwomen",
+            "#gbhealthy"
+          ],
+          "goal_fit": "Shows the product in use step by step, which lowers the barrier to buying; the poll gets a tap, the end card sends to the link.",
+          "self_check": {
+            "facts_verified": true,
+            "no_invented_prices_quotes": true,
+            "claims_compliant": true,
+            "vi_form_and_diacritics": true,
+            "prompt_has_no_text_or_logo": true,
+            "hook_in_first_2s": true,
+            "text_in_safe_zone": true
+          }
+        },
+        {
+          "id": "R2",
+          "name": "Morning timeline",
+          "idea": "Same scenes, but every frame is time-stamped (07:00, 07:05, 07:10) like a routine diary, which makes it feel quick and doable.",
+          "duration_s": 15,
+          "production": "motion-graphics",
+          "audio": "soft upbeat acoustic morning track from the Instagram library",
+          "voiceover_hr": "",
+          "shots": [
+            {
+              "t": "0.0–3.0",
+              "visual": "pouch on a sunny kitchen counter with orange halves",
+              "image_or_video_prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, two fresh orange halves and a wooden cutting board, clear empty space on the right half of the counter for a stand-up pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+              "motion": "slow push-in",
+              "on_screen_text_hr": "**07:00** Jutro počinje u kuhinji",
+              "product": "composited cut-out, right, 40% frame height"
+            },
+            {
+              "t": "3.0–6.0",
+              "visual": "blender with orange slices and ice, ready to blend",
+              "image_or_video_prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, glass blender jar with orange slices and ice cubes, a measuring scoop resting beside it, clear empty space on the left for a pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+              "motion": "gentle pan right",
+              "on_screen_text_hr": "**07:05** RunCollg® u smoothie",
+              "product": "composited cut-out, left, 32% frame height"
+            },
+            {
+              "t": "6.0–10.0",
+              "visual": "finished orange smoothie in a tall glass next to the pouch",
+              "image_or_video_prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, tall glass of creamy orange smoothie with a paper straw and an orange slice on the rim, clear empty space on the right for a pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+              "motion": "slow zoom out",
+              "on_screen_text_hr": "**07:10** Okus naranče u čaši",
+              "product": "composited cut-out, right, 36% frame height"
+            },
+            {
+              "t": "10.0–13.0",
+              "visual": "same glass, poll sticker area in the lower middle",
+              "image_or_video_prompt": "",
+              "motion": "hold",
+              "on_screen_text_hr": "Kada je vaše **jutro**? Prije ili poslije 7?",
+              "product": "none"
+            }
+          ],
+          "end_card": {
+            "text_hr": "RunCollg® kolagen, okus naranče. Link u bio",
+            "logo": "gymbeam-logo-white.svg, bottom-center",
+            "legal_hr": ""
+          },
+          "cover_frame": "Shot 1, title '07:00'",
+          "caption_hr": "Jutarnja rutina u 10 minuta ⏰\nHidrolizirani kolagen RunCollg® s okusom naranče, 500 g, lako se uklopi u smoothie.\nProbajte ga uz voće ili jogurt.\n🛒 Link u bio\n",
+          "hashtags": [
+            "#gymbeamhr",
+            "#gbwomen",
+            "#gbhealthy"
+          ],
+          "goal_fit": "The timeline makes the routine feel effortless; the poll is about the viewer's morning, so it is less product-focused than R1.",
+          "self_check": {
+            "facts_verified": true,
+            "no_invented_prices_quotes": true,
+            "claims_compliant": true,
+            "vi_form_and_diacritics": true,
+            "prompt_has_no_text_or_logo": true,
+            "hook_in_first_2s": true,
+            "text_in_safe_zone": true
+          }
+        },
+        {
+          "id": "R3",
+          "name": "Orange close-ups",
+          "idea": "Tight macro shots (juicy orange cut, smoothie swirl, pouch detail) with minimal text, for a sensory, appetising feel.",
+          "duration_s": 15,
+          "production": "motion-graphics",
+          "audio": "soft upbeat acoustic morning track from the Instagram library",
+          "voiceover_hr": "",
+          "shots": [
+            {
+              "t": "0.0–2.5",
+              "visual": "macro of an orange being cut, juice droplets",
+              "image_or_video_prompt": "Macro photo, vertical 9:16, fresh orange cut in half on a white board, juice droplets, bright morning light, clear empty space in the upper right for a pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+              "motion": "fast push-in",
+              "on_screen_text_hr": "**Naranča** za jutro",
+              "product": "composited cut-out, right, 30% frame height"
+            },
+            {
+              "t": "2.5–6.0",
+              "visual": "macro of orange smoothie swirling in a glass",
+              "image_or_video_prompt": "Macro photo, vertical 9:16, creamy orange smoothie swirling in a clear glass, soft window light, white background, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+              "motion": "slow rotate",
+              "on_screen_text_hr": "RunCollg® kolagen, okus naranče",
+              "product": "none"
+            },
+            {
+              "t": "6.0–10.0",
+              "visual": "pouch on white counter with orange slices around it",
+              "image_or_video_prompt": "Realistic product-lifestyle photo, vertical 9:16, white counter with orange slices arranged in a loose arc, clear empty space in the centre for a stand-up pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+              "motion": "slow zoom out",
+              "on_screen_text_hr": "**500 g** u pakiranju",
+              "product": "composited cut-out, center, 45% frame height"
+            },
+            {
+              "t": "10.0–13.0",
+              "visual": "same scene, poll sticker area",
+              "image_or_video_prompt": "",
+              "motion": "hold",
+              "on_screen_text_hr": "Smoothie ili **voda**?",
+              "product": "none"
+            }
+          ],
+          "end_card": {
+            "text_hr": "RunCollg® kolagen, okus naranče. Link u bio",
+            "logo": "gymbeam-logo-white.svg, bottom-center",
+            "legal_hr": ""
+          },
+          "cover_frame": "Shot 1, title 'Naranča za jutro'",
+          "caption_hr": "Naranča za jutro 🍊\nHidrolizirani kolagen RunCollg® s okusom naranče, 500 g.\nProbajte ga u smoothieju ili samo s vodom.\n🛒 Link u bio\n",
+          "hashtags": [
+            "#gymbeamhr",
+            "#gbwomen",
+            "#gbhealthy"
+          ],
+          "goal_fit": "Very appetising and strong for the flavour, but it explains the routine less clearly than R1.",
+          "self_check": {
+            "facts_verified": true,
+            "no_invented_prices_quotes": true,
+            "claims_compliant": true,
+            "vi_form_and_diacritics": true,
+            "prompt_has_no_text_or_logo": true,
+            "hook_in_first_2s": true,
+            "text_in_safe_zone": true
+          }
+        }
+      ],
+      "recommendation": {
+        "pick": "R1",
+        "reason": "Clearest how-to for the product, kitchen setting matches the feed, short text per frame and a poll that is about the product itself."
+      }
+    },
+    "prompt": "You are a senior social media creative and art director for GymBeam Hrvatska (@gymbeamhr).\nRead the input files first. guidelines.md is binding.\n\nChosen concept:\nid: C1\ntitle: Orange morning smoothie\nangle: lifestyle\nconcept: 'A 5-frame morning story in a bright kitchen: the pouch on the counter in sunlight, a scoop going\n  into a blender with orange slices, the finished orange smoothie next to the pouch, then a poll sticker.\n  Simple, appetising and easy to copy.'\nhighlights:\n  hook_hr: Jutro koje miriše na naranču 🍊\n  key_message_hr: RunCollg® kolagen s okusom naranče lako se uklopi u vašu jutarnju rutinu.\n  product_facts:\n  - fact: Hidrolizirani kolagen RunCollg®\n    source: 'label: assets/products/runcollg-collagen-orange-500g.png + source filename ''hydrolyzed_collagen'''\n  - fact: Okus naranče\n    source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n  - fact: 500 g\n    source: 'label: assets/products/runcollg-collagen-orange-500g.png'\n  visual_idea: Bright home kitchen, morning window light, white counter, fresh orange halves, glass blender,\n    the real pouch cut-out label to camera. Text in dark rounded pills; final frame on solid brand orange\n    with poll sticker area.\n  cta_hr: 'Anketa: smoothie ili voda s kolagenom? · 🛒 Link u bio'\n  why_it_fits: 'Matches the feed''s bright-kitchen product-in-use shots (feed-2.png) and the ''Probajte\n    ga u…'' usage-idea captions; #gbwomen audience.'\ngoal_fit: Showing exactly how to use the product lowers the barrier to buying; the poll and link sticker\n  turn interest into taps.\nrisks: No skin/joint/hair promises and no 'za mladoliku kožu'. No serving size (not verified). Pouch must\n  be the real cut-out; liquids should not cover the label.\n\nExtra suggestions from the user:\nThis is a STORY: treat each shot as a story frame (max ~15 words per frame, sticker CTA).\n\nTask\nTurn the chosen concept into 3 Reel variants of about 15 s, produced as\nmotion-graphics. Give a timed shot list. The hook must land in the first 1–2 s.\nFor any AI-generated clip, the product must be composited from the real cut-out\nor shown as a static packshot, never generated. If a person speaks to camera,\ncasual spoken Croatian (\"ekipa\") is allowed on screen, but the caption stays\nformal \"vi\" (guidelines.md section 2).\n\nRules\n- Propose exactly 3 content variants that all execute the chosen concept but differ\n  in hook, visual composition and copy angle.\n- All on-image text and captions in Croatian, formal \"vi\", correct diacritics,\n  numbers with a space before units (\"180 mg\", \"do 80 %\").\n- Captions follow guidelines.md section 3: hook line with end emoji, 1–2 fact\n  sentences, optional ✅ list, one CTA matched to the goal, 2–6 lowercase hashtags\n  starting with #gymbeamhr and a #gb… segment tag.\n- Only verified product facts; health claims only per guidelines.md 4.4.\n- Image prompts describe the SCENE ONLY (guidelines.md 6.2): English, no text,\n  no logos, no packaging. Mark exactly where the real product cut-out goes.\n- Text and logo are placed in layout, so specify them in the layout fields,\n  never inside image prompts.\n- Fill in the self-check honestly. If any item fails, fix the variant before output.\n- Return ONLY the YAML, no prose.\n\nFollow exactly this YAML schema:\n```yaml\nformat: reel\nconcept_id: C1\nvariants:\n  - id: R1\n    name: \"\"\n    idea: \"\"\n    duration_s: 15\n    production: motion-graphics\n    audio: \"\"                      # trending-style description or IG library; no named copyrighted tracks\n    voiceover_hr: \"\"               # optional full VO script\n    shots:\n      - t: \"0.0–1.5\"\n        visual: \"\"                 # what is on screen\n        image_or_video_prompt: \"\"  # scene only, no text/logo/packaging; \"\" if packshot/graphic\n        motion: \"\"                 # camera move / animation\n        on_screen_text_hr: \"\"      # inside safe zone\n        product: \"\"                # none | composited cut-out (where, size) | static packshot\n      - t: \"1.5–4.0\"\n      # ...\n    end_card:\n      text_hr: \"\"\n      logo: \"\"                     # file + position\n      legal_hr: \"\"                 # e.g. MOXY caffeine warning\n    cover_frame: \"\"                # which shot + title text for the grid\n    caption_hr: |\n      ...\n    hashtags: [\"#gymbeamhr\", \"#gb...\"]\n    goal_fit: \"\"\n    self_check:\n      facts_verified: true\n      no_invented_prices_quotes: true\n      claims_compliant: true\n      vi_form_and_diacritics: true\n      prompt_has_no_text_or_logo: true\n      hook_in_first_2s: true\n      text_in_safe_zone: true\n  - id: R2\n  - id: R3\nrecommendation:\n  pick: R1\n  reason: \"\"\n```"
+  },
+  "variantChoice": {
+    "id": "R1",
+    "edits": ""
+  },
+  "frames": [
+    {
+      "w": 1080,
+      "h": 1920,
+      "bg": "scene",
+      "overlay": 0.55,
+      "product": {
+        "file": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+        "show": true,
+        "x": 72,
+        "y": 78,
+        "h": 40
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-left",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "Jutro koje miriše na **naranču**",
+      "body": "",
+      "specs": [],
+      "badge": "",
+      "footer": "",
+      "legal": "",
+      "counter": "1/5",
+      "sceneId": "S1"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "bg": "scene",
+      "overlay": 0.55,
+      "product": {
+        "file": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+        "show": true,
+        "x": 28,
+        "y": 78,
+        "h": 32
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-left",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "Dodajte RunCollg® kolagen u **smoothie**",
+      "body": "",
+      "specs": [],
+      "badge": "",
+      "footer": "",
+      "legal": "",
+      "counter": "2/5",
+      "sceneId": "S2"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "bg": "scene",
+      "overlay": 0.55,
+      "product": {
+        "file": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+        "show": true,
+        "x": 72,
+        "y": 78,
+        "h": 36
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-left",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "**500 g** s okusom naranče",
+      "body": "",
+      "specs": [],
+      "badge": "",
+      "footer": "",
+      "legal": "",
+      "counter": "3/5",
+      "sceneId": "S3"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "bg": "scene",
+      "overlay": 0.7,
+      "product": {
+        "file": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+        "show": false,
+        "x": 50,
+        "y": 78,
+        "h": 32
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "top-left",
+        "width": 20
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "Kako vi pijete **kolagen?** Smoothie ili voda?",
+      "body": "",
+      "specs": [],
+      "badge": "",
+      "footer": "",
+      "legal": "",
+      "counter": "4/5",
+      "sceneId": "S3"
+    },
+    {
+      "w": 1080,
+      "h": 1920,
+      "bg": "orange",
+      "overlay": 0,
+      "product": {
+        "file": "assets/products/runcollg-collagen-orange-500g-transparent.png",
+        "show": true,
+        "x": 50,
+        "y": 70,
+        "h": 34
+      },
+      "logo": {
+        "variant": "white",
+        "pos": "bottom-center",
+        "width": 40
+      },
+      "textPos": "top",
+      "upper": true,
+      "kicker": "",
+      "headline": "RunCollg® kolagen, okus naranče. Link u bio",
+      "body": "",
+      "specs": [],
+      "badge": "",
+      "footer": "",
+      "legal": "",
+      "counter": "5/5"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, two fresh orange halves and a wooden cutting board, clear empty space on the right half of the counter for a stand-up pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+      "negative": "",
+      "aspect": "9:16",
+      "attempts": [
+        "run/2026-11-30_demo3/scene/S1/demo"
+      ],
+      "selected": 0
+    },
+    {
+      "id": "S2",
+      "prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, glass blender jar with orange slices and ice cubes, a measuring scoop resting beside it, clear empty space on the left for a pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+      "negative": "",
+      "aspect": "9:16",
+      "attempts": [
+        "run/2026-11-30_demo3/scene/S2/demo"
+      ],
+      "selected": 0
+    },
+    {
+      "id": "S3",
+      "prompt": "Realistic lifestyle photo, vertical 9:16, bright home kitchen in soft morning window light from the left, white counter, tall glass of creamy orange smoothie with a paper straw and an orange slice on the rim, clear empty space on the right for a pouch, colour palette white, warm orange #FF8C32 and soft grey, 35mm photography, shallow depth of field, no text, no logos, no packaging, 9:16",
+      "negative": "",
+      "aspect": "9:16",
+      "attempts": [
+        "run/2026-11-30_demo3/scene/S3/demo"
+      ],
+      "selected": 0
+    }
+  ],
+  "caption": "Jutro koje miriše na naranču 🍊\nHidrolizirani kolagen RunCollg® s okusom naranče lako ćete uklopiti u jutarnji smoothie.\nProbajte ga uz voće, jogurt ili samo s vodom.\n🛒 Link u bio\n\n#gymbeamhr #gbwomen #gbhealthy",
+  "qa": {
+    "checks": {
+      "Every number and claim matches the label table (4.1) or a cited source": true,
+      "No prices, discounts, codes, dates or quotes not given in the brief": true,
+      "Health claims use only 4.4 wording; no medical, sleep, skin or weight-loss promises": true,
+      "MOXY caffeine warning present if MOXY appears": true,
+      "Product cut-out and logo are the original asset files, unaltered (compare side by side at 100%)": true,
+      "People look photographically real; no AI artefacts (hands, teeth, eyes, warped objects, gibberish text)": true,
+      "Colours from section 5; one dominant orange per element": true,
+      "Logo placement, size and clear space OK; one logo per slide": true,
+      "Light direction and shadow on the composited product match the scene": true,
+      "Person identity consistent across slides/frames (if any)": true,
+      "Standard Croatian, correct diacritics, formal \"vi\" throughout": true,
+      "Hook ≤ ~80 characters with an end emoji; one CTA matching the goal; 2–6 lowercase hashtags starting with #gymbeamhr + a #gb… segment tag": true,
+      "Spelling and grammar checked (read aloud once; second-pass with a model asked only to find errors, not rewrite)": true,
+      "On-image text matches caption facts exactly": true,
+      "Correct size and aspect ratio (section 7); text inside safe zones": true,
+      "Files named `post-<n>_<format>_<slide>.png` (e.g. `post-1_carousel_03.png`), PNG or JPG ≥ 1080 px wide": true,
+      "Caption saved as `post-<n>_caption.txt`; goal, format and rationale noted": true,
+      "Generation log (6.4) saved with the post": true
+    },
+    "notes": "Scenes S1–S3 generated in ChatGPT by Kazinaki (1 attempt each). Poll sticker (frame 4: 'Smoothie' / 'Voda') and link sticker (frame 5) are added in Instagram when publishing.",
+    "review": "checks:\n  - item: Numbers and claims match label table 4.1\n    result: pass\n    note: \"Only 'hidrolizirani kolagen RunCollg®', 'okus naranče', '500 g'; no serving size or vitamin claims.\"\n  - item: No prices, discounts, codes, dates or quotes\n    result: pass\n    note: None present.\n  - item: Health claims only in 4.4 wording\n    result: pass\n    note: \"No health claim at all (collagen has none, 4.3); copy is about routine and taste only.\"\n  - item: MOXY caffeine warning\n    result: n/a\n    note: MOXY not shown.\n  - item: Product cut-out and logo are original files\n    result: pass\n    note: \"Original runcollg-collagen-orange-500g-transparent.png and white logo, unaltered; faint white fringe on the pouch's lower edge (asset matting), accepted.\"\n  - item: People real, no AI artefacts\n    result: pass\n    note: \"No people. Scenes checked - no text, logos or packaging; oranges, ice, scoop and glassware look natural. The scoop of white powder in S2 is generic and not presented as the product.\"\n  - item: Colours from section 5\n    result: pass\n    note: \"#FF8C32 keywords and end card; the pouch's own orange-red stays only on the pouch.\"\n  - item: Logo placement and size, one per slide\n    result: pass\n    note: White logo top-left on frames 1–4, large bottom-centre on the end card; one per frame.\n  - item: Light and shadow on composited product\n    result: pass\n    note: \"Scenes are back/left-lit by a window; the evenly lit packshot reads slightly flat and a bit large next to the blender in frame 2, acceptable for a story.\"\n  - item: Person identity consistent\n    result: n/a\n    note: No people.\n  - item: Standard Croatian, diacritics, formal vi\n    result: pass\n    note: \"'Dodajte', 'Kako vi pijete', 'Probajte ga', 'lako ćete uklopiti' formal; diacritics correct.\"\n  - item: Hook, CTA, hashtags\n    result: pass\n    note: \"Hook 30 chars with 🍊; CTA '🛒 Link u bio' plus poll; #gymbeamhr #gbwomen #gbhealthy.\"\n  - item: Spelling and grammar\n    result: pass\n    note: No errors found.\n  - item: On-image text matches caption facts\n    result: pass\n    note: RunCollg®, okus naranče, 500 g consistent across frames and caption.\n  - item: Size, aspect ratio, safe zones\n    result: pass\n    note: \"5 × 1080×1920; text starts below 250 px and ends above the bottom 340 px; frame 4 leaves the lower middle free for the poll sticker.\"\n  - item: File naming\n    result: pass\n    note: post-3_story_01.png … post-3_story_05.png.\n  - item: Caption file and rationale\n    result: pass\n    note: post-3_caption.txt and README.\n  - item: Generation log saved\n    result: pass\n    note: 3 scenes from ChatGPT image generation, 1 attempt each; logged with prompts.\nproofreading: []\nverdict: ready\nsummary: \"Compliant, no collagen claims, clear how-to flow ending in a poll and link. Edits: '500 g' line-break fix, poll frame reuses the smoothie scene, timing footers removed. The poll and link stickers are added in Instagram when publishing (frames 4 and 5).\"\n"
+  },
+  "demo": true
+}
